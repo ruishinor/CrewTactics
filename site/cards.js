@@ -330,6 +330,40 @@ const CARDS = [
     ]
   },
   {
+    "id": "ritual-11",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 11,
+    "title": "First Block Easy",
+    "duration": "3–8 min",
+    "durationSource": "3–8 min",
+    "subtype": "",
+    "image": "assets/ritual-11.svg",
+    "preview": "Make the opening section of the session a deliberate settling period. People need time to find their stride, settle their pack, judge clothing, and see how the group is moving that day. Starting under control makes it easier to increase effort later if that is part of the session.",
+    "transcript": "“Settle first. Build later.”\nIntroduction\nMake the opening section of the session a deliberate settling period. People need time to find their stride, settle their pack, judge clothing, and see how the group is moving that day. Starting under control makes it easier to increase effort later if that is part of the session.\nWhen to use\nMost loaded sessions, especially mixed fitness levels, colder starts or unfamiliar equipment. After leaving the meeting point.\nSteps\n1. Start at an intentionally manageable pace.\n2. Let the group settle into movement.\n3. Allow small strap or clothing adjustments where practical.\n4. Watch whether the crew is naturally staying together.\n5. After the first section, move into the planned session pace or activity.\nTips\nEasy is relative to the group. This is a settling ritual, not a performance test or prescribed warm-up. Speak up if something is wrong. The exact time or distance can vary.\nOrigin\nCrewTactics — restored from the original Ritual deck.",
+    "search": "First Block Easy ritual 3–8 min “Settle first. Build later.”\nIntroduction\nMake the opening section of the session a deliberate settling period. People need time to find their stride, settle their pack, judge clothing, and see how the group is moving that day. Starting under control makes it easier to increase effort later if that is part of the session.\nWhen to use\nMost loaded sessions, especially mixed fitness levels, colder starts or unfamiliar equipment. After leaving the meeting point.\nSteps\n1. Start at an intentionally manageable pace.\n2. Let the group settle into movement.\n3. Allow small strap or clothing adjustments where practical.\n4. Watch whether the crew is naturally staying together.\n5. After the first section, move into the planned session pace or activity.\nTips\nEasy is relative to the group. This is a settling ritual, not a performance test or prescribed warm-up. Speak up if something is wrong. The exact time or distance can vary.\nOrigin\nCrewTactics — restored from the original Ritual deck.",
+    "related": [
+      {
+        "id": "ritual-1",
+        "number": 1,
+        "title": "Ready in 60"
+      },
+      {
+        "id": "ritual-3",
+        "number": 3,
+        "title": "First Five Quiet"
+      },
+      {
+        "id": "safeguard-2",
+        "number": 2,
+        "title": "Load Check"
+      }
+    ]
+  },
+  {
     "id": "leadership-1",
     "category": "Leadership",
     "catKey": "leadership",
@@ -891,6 +925,278 @@ const CARDS = [
     ]
   },
   {
+    "id": "leadership-18",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 18,
+    "title": "Listen First",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-18.svg",
+    "preview": "When a real task becomes unclear, a leader can miss useful information by immediately explaining what should happen.",
+    "transcript": "“Understand before you take over.”\nIntroduction\nWhen a real task becomes unclear, a leader can miss useful information by immediately explaining what should happen.\nWhen to use\nBefore deciding how to handle a small problem or a new task.\nSteps\n1. Ask the people closest to the task what they have noticed.\n2. Listen without interrupting or preparing a rebuttal.\n3. Summarise the useful facts and ask what you missed.\n4. Decide or ask for the next piece of information.\nTips\nListening is not waiting indefinitely. Act immediately when safety requires it. Notice whether the information changed the plan.\nOrigin\nCrewTactics — adapted from ct-lead-1.",
+    "search": "Listen First leadership 3–5 min “Understand before you take over.”\nIntroduction\nWhen a real task becomes unclear, a leader can miss useful information by immediately explaining what should happen.\nWhen to use\nBefore deciding how to handle a small problem or a new task.\nSteps\n1. Ask the people closest to the task what they have noticed.\n2. Listen without interrupting or preparing a rebuttal.\n3. Summarise the useful facts and ask what you missed.\n4. Decide or ask for the next piece of information.\nTips\nListening is not waiting indefinitely. Act immediately when safety requires it. Notice whether the information changed the plan.\nOrigin\nCrewTactics — adapted from ct-lead-1.",
+    "related": [
+      {
+        "id": "leadership-9",
+        "number": 9,
+        "title": "Decide Or Ask"
+      },
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      },
+      {
+        "id": "leadership-16",
+        "number": 16,
+        "title": "Raise It Clearly"
+      }
+    ]
+  },
+  {
+    "id": "leadership-19",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 19,
+    "title": "Ask Before Helping",
+    "duration": "2–5 min",
+    "durationSource": "2–5 min",
+    "subtype": "",
+    "image": "assets/leadership-19.svg",
+    "preview": "A well-meant offer can create more work if it ignores what the other person needs.",
+    "transcript": "“Find out what would actually help.”\nIntroduction\nA well-meant offer can create more work if it ignores what the other person needs.\nWhen to use\nA teammate is working on a task, adjusting equipment or asking for support.\nSteps\n1. Ask: What would help right now?\n2. Listen to the answer without assuming.\n3. Agree what you will do, if anything.\n4. Check afterwards whether the help was useful.\nTips\nAccept no for an answer. Do not ask for personal details or delay urgent assistance.\nOrigin\nCrewTactics — adapted from ct-lead-4.",
+    "search": "Ask Before Helping leadership 2–5 min “Find out what would actually help.”\nIntroduction\nA well-meant offer can create more work if it ignores what the other person needs.\nWhen to use\nA teammate is working on a task, adjusting equipment or asking for support.\nSteps\n1. Ask: What would help right now?\n2. Listen to the answer without assuming.\n3. Agree what you will do, if anything.\n4. Check afterwards whether the help was useful.\nTips\nAccept no for an answer. Do not ask for personal details or delay urgent assistance.\nOrigin\nCrewTactics — adapted from ct-lead-4.",
+    "related": [
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      },
+      {
+        "id": "leadership-17",
+        "number": 17,
+        "title": "Let Them Lead"
+      },
+      {
+        "id": "safeguard-2",
+        "number": 2,
+        "title": "Load Check"
+      }
+    ]
+  },
+  {
+    "id": "leadership-20",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 20,
+    "title": "Own the Mistake",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-20.svg",
+    "preview": "When a small mistake affects the crew, taking responsibility helps others understand what needs correcting.",
+    "transcript": "“Name it. Fix it. Move on.”\nIntroduction\nWhen a small mistake affects the crew, taking responsibility helps others understand what needs correcting.\nWhen to use\nAfter a real, low-stakes mistake in a shared task.\nSteps\n1. State what you did or missed in plain language.\n2. Explain the practical effect without shifting blame.\n3. Agree one immediate correction.\n4. Check whether the correction worked.\nTips\nNo forced confession or public shaming. Separate what happened from assumptions about intent.\nOrigin\nCrewTactics — adapted from ct-lead-3.",
+    "search": "Own the Mistake leadership 3–5 min “Name it. Fix it. Move on.”\nIntroduction\nWhen a small mistake affects the crew, taking responsibility helps others understand what needs correcting.\nWhen to use\nAfter a real, low-stakes mistake in a shared task.\nSteps\n1. State what you did or missed in plain language.\n2. Explain the practical effect without shifting blame.\n3. Agree one immediate correction.\n4. Check whether the correction worked.\nTips\nNo forced confession or public shaming. Separate what happened from assumptions about intent.\nOrigin\nCrewTactics — adapted from ct-lead-3.",
+    "related": [
+      {
+        "id": "leadership-13",
+        "number": 13,
+        "title": "Reset"
+      },
+      {
+        "id": "leadership-16",
+        "number": 16,
+        "title": "Raise It Clearly"
+      },
+      {
+        "id": "ritual-7",
+        "number": 7,
+        "title": "One Useful Thing"
+      }
+    ]
+  },
+  {
+    "id": "leadership-21",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 21,
+    "title": "Useful Feedback",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-21.svg",
+    "preview": "Feedback is useful when it describes a specific action, its effect, and a realistic improvement.",
+    "transcript": "“Give someone something they can use.”\nIntroduction\nFeedback is useful when it describes a specific action, its effect, and a realistic improvement.\nWhen to use\nAfter a bounded task, with the other person's agreement.\nSteps\n1. Ask whether they want feedback now.\n2. Describe one thing you actually observed.\n3. Explain the effect on the shared task.\n4. Agree one practical thing to keep or try next time.\nTips\nDiscuss behavior rather than personality. Keep it specific and allow disagreement. Choose a private setting when appropriate.\nOrigin\nCrewTactics — adapted from ct-lead-7.",
+    "search": "Useful Feedback leadership 3–5 min “Give someone something they can use.”\nIntroduction\nFeedback is useful when it describes a specific action, its effect, and a realistic improvement.\nWhen to use\nAfter a bounded task, with the other person's agreement.\nSteps\n1. Ask whether they want feedback now.\n2. Describe one thing you actually observed.\n3. Explain the effect on the shared task.\n4. Agree one practical thing to keep or try next time.\nTips\nDiscuss behavior rather than personality. Keep it specific and allow disagreement. Choose a private setting when appropriate.\nOrigin\nCrewTactics — adapted from ct-lead-7.",
+    "related": [
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      },
+      {
+        "id": "leadership-17",
+        "number": 17,
+        "title": "Let Them Lead"
+      },
+      {
+        "id": "ritual-7",
+        "number": 7,
+        "title": "One Useful Thing"
+      }
+    ]
+  },
+  {
+    "id": "leadership-22",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 22,
+    "title": "Make Yourself Understood",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-22.svg",
+    "preview": "Wind, distance, movement and ordinary background noise can make a simple message difficult to hear.",
+    "transcript": "“Change how you communicate, not just how loudly.”\nIntroduction\nWind, distance, movement and ordinary background noise can make a simple message difficult to hear.\nWhen to use\nA safe moving section or a noisy meeting point.\nSteps\n1. Choose one useful message for a teammate.\n2. Get their attention, face them when practical and use plain words.\n3. Agree a simple acknowledgement if speech is difficult.\n4. Ask them to repeat the essential point; adjust if it was missed.\nTips\nDo not distract people from safe footing or traffic. No special codes are needed.\nOrigin\nCrewTactics — adapted from ct-comm-3 and ct-comm-4.",
+    "search": "Make Yourself Understood leadership 3–5 min “Change how you communicate, not just how loudly.”\nIntroduction\nWind, distance, movement and ordinary background noise can make a simple message difficult to hear.\nWhen to use\nA safe moving section or a noisy meeting point.\nSteps\n1. Choose one useful message for a teammate.\n2. Get their attention, face them when practical and use plain words.\n3. Agree a simple acknowledgement if speech is difficult.\n4. Ask them to repeat the essential point; adjust if it was missed.\nTips\nDo not distract people from safe footing or traffic. No special codes are needed.\nOrigin\nCrewTactics — adapted from ct-comm-3 and ct-comm-4.",
+    "related": [
+      {
+        "id": "leadership-2",
+        "number": 2,
+        "title": "Thirty-Second Brief"
+      },
+      {
+        "id": "leadership-3",
+        "number": 3,
+        "title": "Say It Back"
+      },
+      {
+        "id": "leadership-7",
+        "number": 7,
+        "title": "Keep Everyone In"
+      }
+    ]
+  },
+  {
+    "id": "leadership-23",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 23,
+    "title": "What Did We Assume?",
+    "duration": "5–8 min",
+    "durationSource": "5–8 min",
+    "subtype": "",
+    "image": "assets/leadership-23.svg",
+    "preview": "A plan can look sensible while depending on a fact nobody checked.",
+    "transcript": "“Find the assumption, not the person to blame.”\nIntroduction\nA plan can look sensible while depending on a fact nobody checked.\nWhen to use\nAfter an ordinary decision with a surprising result.\nSteps\n1. Recall what the group expected to happen.\n2. Separate what was known from what was assumed.\n3. Identify one assumption that mattered.\n4. Agree how to check it next time.\nTips\nKeep this about learning, not hindsight blame. Do not turn a small debrief into a formal investigation.\nOrigin\nCrewTactics — adapted from ct-comm-10.",
+    "search": "What Did We Assume? leadership 5–8 min “Find the assumption, not the person to blame.”\nIntroduction\nA plan can look sensible while depending on a fact nobody checked.\nWhen to use\nAfter an ordinary decision with a surprising result.\nSteps\n1. Recall what the group expected to happen.\n2. Separate what was known from what was assumed.\n3. Identify one assumption that mattered.\n4. Agree how to check it next time.\nTips\nKeep this about learning, not hindsight blame. Do not turn a small debrief into a formal investigation.\nOrigin\nCrewTactics — adapted from ct-comm-10.",
+    "related": [
+      {
+        "id": "leadership-9",
+        "number": 9,
+        "title": "Decide Or Ask"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      },
+      {
+        "id": "leadership-13",
+        "number": 13,
+        "title": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "leadership-24",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 24,
+    "title": "What Could Go Wrong?",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-24.svg",
+    "preview": "A short look at foreseeable problems can make an ordinary shared task easier to complete.",
+    "transcript": "“Find the likely problem before starting.”\nIntroduction\nA short look at foreseeable problems can make an ordinary shared task easier to complete.\nWhen to use\nBefore a real, low-risk activity with a clear objective.\nSteps\n1. Describe what a successful task looks like.\n2. Ask what realistic problem could prevent it.\n3. Choose one useful prevention or fallback.\n4. Confirm who will act if the problem occurs.\nTips\nChoose plausible problems, not imagined disasters. This is not a replacement for proper safety planning.\nOrigin\nCrewTactics — adapted from ct-dec-4.",
+    "search": "What Could Go Wrong? leadership 3–5 min “Find the likely problem before starting.”\nIntroduction\nA short look at foreseeable problems can make an ordinary shared task easier to complete.\nWhen to use\nBefore a real, low-risk activity with a clear objective.\nSteps\n1. Describe what a successful task looks like.\n2. Ask what realistic problem could prevent it.\n3. Choose one useful prevention or fallback.\n4. Confirm who will act if the problem occurs.\nTips\nChoose plausible problems, not imagined disasters. This is not a replacement for proper safety planning.\nOrigin\nCrewTactics — adapted from ct-dec-4.",
+    "related": [
+      {
+        "id": "leadership-5",
+        "number": 5,
+        "title": "Three Jobs, One Goal"
+      },
+      {
+        "id": "leadership-10",
+        "number": 10,
+        "title": "What Comes First?"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      }
+    ]
+  },
+  {
+    "id": "leadership-25",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 25,
+    "title": "Have We Seen This Before?",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-25.svg",
+    "preview": "An earlier experience may suggest a useful response, but conditions and people change.",
+    "transcript": "“Use experience without assuming the situations are identical.”\nIntroduction\nAn earlier experience may suggest a useful response, but conditions and people change.\nWhen to use\nA familiar-looking obstacle or coordination problem appears.\nSteps\n1. Ask whether anyone has handled something similar.\n2. Describe what worked or failed last time.\n3. Identify at least one relevant difference this time.\n4. Choose a small useful action and check the result.\nTips\nDo not assume experience makes a plan safe. Ask for other perspectives and change course if needed.\nOrigin\nCrewTactics — adapted from ct-adapt-8.",
+    "search": "Have We Seen This Before? leadership 3–5 min “Use experience without assuming the situations are identical.”\nIntroduction\nAn earlier experience may suggest a useful response, but conditions and people change.\nWhen to use\nA familiar-looking obstacle or coordination problem appears.\nSteps\n1. Ask whether anyone has handled something similar.\n2. Describe what worked or failed last time.\n3. Identify at least one relevant difference this time.\n4. Choose a small useful action and check the result.\nTips\nDo not assume experience makes a plan safe. Ask for other perspectives and change course if needed.\nOrigin\nCrewTactics — adapted from ct-adapt-8.",
+    "related": [
+      {
+        "id": "leadership-9",
+        "number": 9,
+        "title": "Decide Or Ask"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      },
+      {
+        "id": "leadership-23",
+        "number": 23,
+        "title": "What Did We Assume?"
+      }
+    ]
+  },
+  {
     "id": "safeguard-1",
     "category": "Safeguard",
     "catKey": "safeguard",
@@ -936,9 +1242,9 @@ const CARDS = [
     "duration": "3–5 min",
     "durationSource": "3–5 MIN",
     "subtype": "",
-    "search": "2 load check safeguard 3–5 min walk first. adjust second. a ruck can feel fine while standing still and become uncomfortable once weight starts moving. use the first part of the session to find poor fit, shifting weight, rubbing, or load that is already becoming harder to manage than expected. best with: the first 10–20 minutes of a session. especially useful: new equipment, changed load, unfamiliar participants. trigger: someone repeatedly adjusting their pack while walking. walk normally for several minutes before checking. stop somewhere sensible. ask participants to notice whether anything is rubbing, shifting, pulling, bouncing, or creating unusual pressure. adjust straps, load position, clothing, or pack setup as appropriate. walk again and check whether the change actually helped. if the load itself is the problem, move to #10 load down. do not assume tighter straps automatically mean better fit. small adjustments are easier before fatigue builds. avoid turning the stop into an equipment lecture. people have different body shapes and load tolerances; there is no single perfect setup. persistent or worsening discomfort deserves more than repeated strap adjustment.",
-    "image": "assets/safeguard-2.svg",
-    "preview": "Walk first. Adjust second. A ruck can feel fine while standing still and become uncomfortable once weight starts moving. Use the first part of the session to find poor fit, shifting weight, rubbing, or load that is already becoming harder to manage than expected. Best with: the first 10–20 minutes of a session. Especially useful: new equipment, changed load,",
+    "search": "Load Check safeguard “Walk first. Adjust second.”\nIntroduction\nA ruck can feel fine while standing still and become uncomfortable once weight starts moving. Check for rubbing, shifting, pulling, bouncing or unusual pressure before fatigue builds.\nWhen to use\nPlan a short stop around the first 5–15 minutes when useful, especially with new equipment, borrowed gear or unfamiliar participants. Do not wait if something already needs attention.\nSteps\n1. Walk normally for several minutes.\n2. Stop somewhere suitable and give everyone a short adjustment window.\n3. Check straps, layers, shoes, water access and load position. Each person decides what needs adjusting on their own equipment.\n4. Finish adjustments before restarting together.\n5. Walk again and check whether the changes helped. If load itself is the problem, use Load Down.\nTips\nKeep the stop short if nothing needs fixing. Avoid inspections and equipment lectures. Persistent or worsening discomfort, pain or equipment failure needs attention when it appears. Tighter straps are not always better.\nOrigin\nCrewTactics — Load Check and Ten-Minute Reset consolidated.",
+    "image": "assets/safeguard-2-revised.svg",
+    "preview": "A ruck can feel fine while standing still and become uncomfortable once weight starts moving. Check for rubbing, shifting, pulling, bouncing or unusual pressure before fatigue builds.",
     "related": [
       {
         "id": "safeguard-3",
@@ -956,7 +1262,7 @@ const CARDS = [
         "title": "Pace Reset"
       }
     ],
-    "transcript": "‹\n2 / 16\n›\n×\n#2 Load Check\nSAFEGUARD   3–5 MIN\n“Walk first. Adjust second.”\nIntroduction\nA ruck can feel fine while standing still and become\nuncomfortable once weight starts moving.\nUse the first part of the session to find poor fit, shifting\nweight, rubbing, or load that is already becoming harder to\nmanage than expected.\nWhen To Use\n–\nBest with: The first 10–20 minutes of a session.\n–\nEspecially useful: New equipment, changed load, unfamiliar\n\nparticipants.\n–\nTrigger: Someone repeatedly adjusting their pack while\n\nwalking.\nSteps\n1.\nWalk normally for several minutes before checking.\n2.\nStop somewhere sensible.\n3.\nAsk participants to notice whether anything is rubbing,\nshifting, pulling, bouncing, or creating unusual pressure.\n4.\nAdjust straps, load position, clothing, or pack setup as\nappropriate.\n5.\nWalk again and check whether the change actually helped.\n6.\nIf the load itself is the problem, move to #10 Load Down.\nTips\n–\nDo not assume tighter straps automatically mean better fit.\n–\nSmall adjustments are easier before fatigue builds.\n–\nAvoid turning the stop into an equipment lecture.\n–\nPeople have different body shapes and load tolerances;\n\nthere is no single perfect setup.\n–\nPersistent or worsening discomfort deserves more than\n\nrepeated strap adjustment.\nOrigin\nCrewTactics\nRelated Cards\n#3 Fix It Small\n#10 Load Down\n#11 Pace Reset\n← Swipe to navigate →"
+    "transcript": "“Walk first. Adjust second.”\nIntroduction\nA ruck can feel fine while standing still and become uncomfortable once weight starts moving. Check for rubbing, shifting, pulling, bouncing or unusual pressure before fatigue builds.\nWhen to use\nPlan a short stop around the first 5–15 minutes when useful, especially with new equipment, borrowed gear or unfamiliar participants. Do not wait if something already needs attention.\nSteps\n1. Walk normally for several minutes.\n2. Stop somewhere suitable and give everyone a short adjustment window.\n3. Check straps, layers, shoes, water access and load position. Each person decides what needs adjusting on their own equipment.\n4. Finish adjustments before restarting together.\n5. Walk again and check whether the changes helped. If load itself is the problem, use Load Down.\nTips\nKeep the stop short if nothing needs fixing. Avoid inspections and equipment lectures. Persistent or worsening discomfort, pain or equipment failure needs attention when it appears. Tighter straps are not always better.\nOrigin\nCrewTactics — Load Check and Ten-Minute Reset consolidated."
   },
   {
     "id": "safeguard-3",
@@ -2052,128 +2358,6 @@ const CARDS = [
     ]
   },
   {
-    "id": "social-5",
-    "category": "Social",
-    "catKey": "social",
-    "symbol": "◇",
-    "color": "#1D4ED8",
-    "dark": "#173BA3",
-    "number": 5,
-    "title": "Something I Learned Late",
-    "duration": "20 min",
-    "durationSource": "20 min",
-    "subtype": "REFLECTION",
-    "search": "5 something i learned late social reflection 20 minutes",
-    "image": "assets/social-5.webp",
-    "preview": "\"What do you know now that you wish you had understood earlier?” Some lessons arrive long after we could have used them. They can be serious or completely ordinary: sleep matters, asking for help works, friendships need maintenance, good shoes are worth paying for. This is about something life taught you eventually.",
-    "related": [
-      {
-        "id": "social-2",
-        "number": 2,
-        "title": "A Message Back"
-      },
-      {
-        "id": "social-3",
-        "number": 3,
-        "title": "Things We Changed Our Minds About"
-      },
-      {
-        "id": "social-13",
-        "number": 13,
-        "title": "Something Someone Taught Me"
-      }
-    ]
-  },
-  {
-    "id": "social-6",
-    "category": "Social",
-    "catKey": "social",
-    "symbol": "◇",
-    "color": "#1D4ED8",
-    "dark": "#173BA3",
-    "number": 6,
-    "title": "People Who Left a Mark",
-    "duration": "20 min",
-    "durationSource": "20 min",
-    "subtype": "CONNECTION",
-    "search": "6 people who left a mark social connection 20 minutes",
-    "image": "assets/social-6.webp",
-    "preview": "\"Who changed something in you without necessarily knowing it?\" Not everyone who influences us is a mentor or lifelong friend. Sometimes it is a teacher, neighbour, colleague, stranger or someone we knew only briefly. The point is not whether you admired them. It is what stayed with you.",
-    "related": [
-      {
-        "id": "social-2",
-        "number": 2,
-        "title": "A Message Back"
-      },
-      {
-        "id": "social-5",
-        "number": 5,
-        "title": "Something I Learned Late"
-      },
-      {
-        "id": "social-13",
-        "number": 13,
-        "title": "Something Someone Taught Me"
-      }
-    ]
-  },
-  {
-    "id": "social-7",
-    "category": "Social",
-    "catKey": "social",
-    "symbol": "◇",
-    "color": "#1D4ED8",
-    "dark": "#173BA3",
-    "number": 7,
-    "title": "Something Worth Keeping",
-    "duration": "20 min",
-    "durationSource": "20 min",
-    "subtype": "REFLECTION",
-    "search": "7 something worth keeping social reflection 20 minutes",
-    "image": "assets/social-7.webp",
-    "preview": "\"What is something from the past that we should keep doing?\" Newer is not automatically better. Some habits, skills, traditions and ways of treating people disappear simply because nobody keeps doing them. This card asks what might actually be worth carrying forward.",
-    "related": [
-      {
-        "id": "social-4",
-        "number": 4,
-        "title": "Things That Endure"
-      },
-      {
-        "id": "social-13",
-        "number": 13,
-        "title": "Something Someone Taught Me"
-      }
-    ]
-  },
-  {
-    "id": "social-8",
-    "category": "Social",
-    "catKey": "social",
-    "symbol": "◇",
-    "color": "#1D4ED8",
-    "dark": "#173BA3",
-    "number": 8,
-    "title": "A Small Thing That Matters",
-    "duration": "15 min",
-    "durationSource": "15 min",
-    "subtype": "CONNECTION",
-    "search": "8 a small thing that matters social connection 15 minutes",
-    "image": "assets/social-8.webp",
-    "preview": "\"What small thing makes more difference to you than people might expect?” Not everything important looks important. A cup of coffee before anyone else wakes up. Clean sheets. Someone remembering your name. Walking home. Ten quiet minutes. Sometimes small things carry a surprising amount of weight.",
-    "related": [
-      {
-        "id": "social-4",
-        "number": 4,
-        "title": "Things That Endure"
-      },
-      {
-        "id": "social-14",
-        "number": 14,
-        "title": "What Deserves More Time?"
-      }
-    ]
-  },
-  {
     "id": "social-9",
     "category": "Social",
     "catKey": "social",
@@ -2195,42 +2379,9 @@ const CARDS = [
         "title": "Things We Changed Our Minds About"
       },
       {
-        "id": "social-5",
-        "number": 5,
+        "id": "social-16",
+        "number": 16,
         "title": "Something I Learned Late"
-      }
-    ]
-  },
-  {
-    "id": "social-10",
-    "category": "Social",
-    "catKey": "social",
-    "symbol": "◇",
-    "color": "#1D4ED8",
-    "dark": "#173BA3",
-    "number": 10,
-    "title": "The Good Advice I Ignored",
-    "duration": "20 min",
-    "durationSource": "20 min",
-    "subtype": "REFLECTION",
-    "search": "10 the good advice i ignored social reflection 20 minutes",
-    "image": "assets/social-10.webp",
-    "preview": "\"What advice did someone give you that turned out to be right?\" Sometimes good advice reaches us before we are ready for it. We ignore it, dismiss it or think our situation is different. Then, eventually, we understand what they meant.",
-    "related": [
-      {
-        "id": "social-2",
-        "number": 2,
-        "title": "A Message Back"
-      },
-      {
-        "id": "social-5",
-        "number": 5,
-        "title": "Something I Learned Late"
-      },
-      {
-        "id": "social-13",
-        "number": 13,
-        "title": "Something Someone Taught Me"
       }
     ]
   },
@@ -2251,14 +2402,14 @@ const CARDS = [
     "preview": "\"What would you genuinely like to become a little better at?” This is not about your biggest weakness. Think smaller. Cooking. Listening. Remembering names. Fixing things. Asking for help. Running downhill. Saying no. Being on time. Something where being a little better would be useful. VWaihan Tea lian",
     "related": [
       {
-        "id": "social-5",
-        "number": 5,
+        "id": "social-16",
+        "number": 16,
         "title": "Something I Learned Late"
       },
       {
-        "id": "social-13",
-        "number": 13,
-        "title": "Something Someone Taught Me"
+        "id": "social-19",
+        "number": 19,
+        "title": "Pass It On"
       },
       {
         "id": "social-14",
@@ -2294,47 +2445,9 @@ const CARDS = [
         "title": "Things That Endure"
       },
       {
-        "id": "social-6",
-        "number": 6,
-        "title": "People Who Left a Mark"
-      }
-    ]
-  },
-  {
-    "id": "social-13",
-    "category": "Social",
-    "catKey": "social",
-    "symbol": "◇",
-    "color": "#1D4ED8",
-    "dark": "#173BA3",
-    "number": 13,
-    "title": "Something Someone Taught Me",
-    "duration": "20 min",
-    "durationSource": "20 min",
-    "subtype": "CONNECTION",
-    "search": "13 something someone taught me social connection 20 minutes",
-    "image": "assets/social-13.webp",
-    "preview": "\"What is something another person taught you that you still use?\" A lot of what we know came from somebody else. Not necessarily a teacher. Someone showed us how to repair something, listen properly, cook a meal, handle pressure, tie a knot, apologise or make good coffee. Some lessons keep travelling from person to person.",
-    "related": [
-      {
-        "id": "social-5",
-        "number": 5,
-        "title": "Something I Learned Late"
-      },
-      {
-        "id": "social-6",
-        "number": 6,
-        "title": "People Who Left a Mark"
-      },
-      {
-        "id": "social-7",
-        "number": 7,
-        "title": "Something Worth Keeping"
-      },
-      {
-        "id": "social-10",
-        "number": 10,
-        "title": "The Good Advice I Ignored"
+        "id": "social-17",
+        "number": 17,
+        "title": "Someone Who Left a Mark"
       }
     ]
   },
@@ -2360,8 +2473,8 @@ const CARDS = [
         "title": "Put the Glass Down"
       },
       {
-        "id": "social-8",
-        "number": 8,
+        "id": "social-15",
+        "number": 15,
         "title": "A Small Thing That Matters"
       },
       {
@@ -2370,8 +2483,8 @@ const CARDS = [
         "title": "Something I Want to Get Better At"
       },
       {
-        "id": "social-5",
-        "number": 5,
+        "id": "social-16",
+        "number": 16,
         "title": "Something I Learned Late"
       }
     ]
@@ -2401,6 +2514,11 @@ const CARDS = [
         "id": "social-4",
         "number": 4,
         "title": "Things That Endure"
+      },
+      {
+        "id": "social-14",
+        "number": 14,
+        "title": "What Deserves More Time?"
       }
     ]
   },
@@ -2429,6 +2547,11 @@ const CARDS = [
         "id": "social-3",
         "number": 3,
         "title": "Things We Changed Our Minds About"
+      },
+      {
+        "id": "social-19",
+        "number": 19,
+        "title": "Pass It On"
       }
     ]
   },
@@ -2457,6 +2580,16 @@ const CARDS = [
         "id": "social-19",
         "number": 19,
         "title": "Pass It On"
+      },
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-16",
+        "number": 16,
+        "title": "Something I Learned Late"
       }
     ]
   },
@@ -2485,6 +2618,16 @@ const CARDS = [
         "id": "social-16",
         "number": 16,
         "title": "Something I Learned Late"
+      },
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-19",
+        "number": 19,
+        "title": "Pass It On"
       }
     ]
   },
@@ -2513,6 +2656,21 @@ const CARDS = [
         "id": "social-17",
         "number": 17,
         "title": "Someone Who Left a Mark"
+      },
+      {
+        "id": "social-16",
+        "number": 16,
+        "title": "Something I Learned Late"
+      },
+      {
+        "id": "social-23",
+        "number": 23,
+        "title": "Something Worth Keeping"
+      },
+      {
+        "id": "social-18",
+        "number": 18,
+        "title": "The Good Advice I Ignored"
       }
     ]
   },
@@ -2657,3 +2815,13 @@ const CARDS = [
     ]
   }
 ];
+const CARD_ALIASES = {
+  "social-8": "social-15",
+  "social-5": "social-16",
+  "social-6": "social-17",
+  "social-10": "social-18",
+  "social-13": "social-19",
+  "social-7": "social-23",
+  "legacy-ritual-4": "ritual-11",
+  "legacy-ritual-5": "safeguard-2"
+};

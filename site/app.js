@@ -1,7 +1,7 @@
 const validIds = new Set(CARDS.map(c=>c.id));
 const readPreference = (key, fallback) => {try {return localStorage.getItem(key) ?? fallback;} catch {return fallback;}};
 const writePreference = (key,value) => {try {localStorage.setItem(key,value);} catch { /* preferences remain available for this session */ }};
-function loadFavorites(){try {const value=JSON.parse(readPreference("ct:favorites","[]"));return new Set(Array.isArray(value)?value.filter(id=>validIds.has(id)):[]);}catch{return new Set();}}
+function loadFavorites(){try {const value=JSON.parse(readPreference("ct:favorites","[]"));return new Set(Array.isArray(value)?value.map(id=>CARD_ALIASES[id]||id).filter(id=>validIds.has(id)):[]);}catch{return new Set();}}
 const CFG = {
  ritual:{name:"Ritual",symbol:"△",color:"#34424E"},
  leadership:{name:"Leadership",symbol:"⬡",color:"#223A53"},
@@ -34,7 +34,7 @@ function visibleCards(){
    if(!["all","favorites"].includes(state.cat) && c.catKey!==state.cat) return false;
    if(state.cat==="social" && state.subtype!=="all" && (c.subtype||"").toLowerCase()!==state.subtype) return false;
    if(q){
-     const hay=[c.title,c.category,c.duration,c.durationSource,c.subtype,c.search,c.preview].join(" ").toLowerCase();
+     const hay=[c.title,c.category,c.duration,c.durationSource,c.subtype,c.search,c.preview,c.transcript,...Object.keys(CARD_ALIASES).filter(id=>CARD_ALIASES[id]===c.id)].join(" ").toLowerCase();
      if(!hay.includes(q)) return false;
    }
    return true;
@@ -59,11 +59,11 @@ function renderSubtypeChips(){
  els.subchips.querySelectorAll(".subchip").forEach(b=>b.addEventListener("click",()=>{state.subtype=b.dataset.sub;renderAll()}));
 }
 function tileHTML(c){
- const fav=favorites.has(c.id), total=fixedCounts[c.catKey];
+ const fav=favorites.has(c.id);
  return `<article class="tile" aria-label="${c.category} card ${c.number}: ${escapeHTML(c.title)}" data-id="${c.id}" style="--family:${c.color};--family-dark:${c.dark}">
    <div class="grid-content">
      <div class="thumb-preview"><img loading="lazy" decoding="async" src="${c.image}" alt="" aria-hidden="true"><button class="favbtn thumb-fav ${fav?'isfav':''}" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove from':'Add to'} favorites">${starSVG(fav)}</button></div>
-     <div class="tile-footer"><div class="footer-kicker"><span class="footer-num">#${c.number}</span><span>${c.number} / ${total}</span></div><button class="open-card footer-title" type="button">${escapeHTML(c.title)}</button><div class="footer-tags"><span>${c.symbol} ${escapeHTML(c.category)}</span><span>${escapeHTML(c.duration)}</span>${c.subtype?`<span>${escapeHTML(c.subtype)}</span>`:""}</div></div>
+     <div class="tile-footer"><div class="footer-kicker"><span class="footer-num">#${c.number}</span><span>${escapeHTML(c.category)}</span></div><button class="open-card footer-title" type="button">${escapeHTML(c.title)}</button><div class="footer-tags"><span>${c.symbol} ${escapeHTML(c.category)}</span><span>${escapeHTML(c.duration)}</span>${c.subtype?`<span>${escapeHTML(c.subtype)}</span>`:""}</div></div>
    </div>
    <div class="list-content"><div class="tile-top"><div class="num">#${c.number}</div><button class="favbtn ${fav?'isfav':''}" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove from':'Add to'} favorites">${starSVG(fav)}</button></div><div class="meta"><span class="familytag">${c.symbol} ${c.category.toUpperCase()}</span><span class="duration">${escapeHTML(c.duration)}</span></div><div class="title">${escapeHTML(c.title)}</div>${c.subtype?`<div class="subtype">${escapeHTML(c.subtype)}</div>`:""}<div class="preview">${escapeHTML(c.preview||"")}</div><button class="open-card openline" type="button">Open card</button></div>
  </article>`;
@@ -94,10 +94,10 @@ function toggleFavorite(id){
 function escapeHTML(s){return String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}
 function currentList(){return visibleCards()}
 function openDetail(id){
- const c=CARDS.find(x=>x.id===id); if(!c)return;
+ id=CARD_ALIASES[id]||id; const c=CARDS.find(x=>x.id===id); if(!c)return;
  if(!els.modal.classList.contains("open")) lastFocus=document.activeElement;
  state.active=id; els.img.src=c.image; els.img.alt=`${c.category} card ${c.number}: ${c.title}`;
- document.getElementById("cardTextPreview").textContent=c.transcript||c.preview||""; document.getElementById("cardTextLabel").textContent=c.transcript?"Card text":"Card text preview (partial)"; renderRelatedLinks(c);
+ document.getElementById("cardTextPreview").textContent=(c.transcript||c.preview||"")+(c.catKey==="social"?"\n\nPassing is always allowed. Keep names and details private if you prefer.":""); document.getElementById("cardTextLabel").textContent=c.transcript?"Card text":"Card text preview (partial)"; renderRelatedLinks(c);
  els.modal.classList.add("open"); document.body.style.overflow="hidden"; updateDetailFavorite(); updateDock();
  setTimeout(()=>document.getElementById("hotClose").focus({preventScroll:true}),0);
 }

@@ -1,0 +1,195 @@
+[
+  {
+    "id": "social-5",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 5,
+    "title": "Something I Learned Late",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "5 something i learned late social reflection 20 minutes",
+    "image": "assets/social-5.webp",
+    "preview": "\"What do you know now that you wish you had understood earlier?” Some lessons arrive long after we could have used them. They can be serious or completely ordinary: sleep matters, asking for help works, friendships need maintenance, good shoes are worth paying for. This is about something life taught you eventually.",
+    "related": [
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-3",
+        "number": 3,
+        "title": "Things We Changed Our Minds About"
+      },
+      {
+        "id": "social-13",
+        "number": 13,
+        "title": "Something Someone Taught Me"
+      }
+    ]
+  },
+  {
+    "id": "social-6",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 6,
+    "title": "People Who Left a Mark",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "CONNECTION",
+    "search": "6 people who left a mark social connection 20 minutes",
+    "image": "assets/social-6.webp",
+    "preview": "\"Who changed something in you without necessarily knowing it?\" Not everyone who influences us is a mentor or lifelong friend. Sometimes it is a teacher, neighbour, colleague, stranger or someone we knew only briefly. The point is not whether you admired them. It is what stayed with you.",
+    "related": [
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-5",
+        "number": 5,
+        "title": "Something I Learned Late"
+      },
+      {
+        "id": "social-13",
+        "number": 13,
+        "title": "Something Someone Taught Me"
+      }
+    ]
+  },
+  {
+    "id": "social-7",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 7,
+    "title": "Something Worth Keeping",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "7 something worth keeping social reflection 20 minutes",
+    "image": "assets/social-7.webp",
+    "preview": "\"What is something from the past that we should keep doing?\" Newer is not automatically better. Some habits, skills, traditions and ways of treating people disappear simply because nobody keeps doing them. This card asks what might actually be worth carrying forward.",
+    "related": [
+      {
+        "id": "social-4",
+        "number": 4,
+        "title": "Things That Endure"
+      },
+      {
+        "id": "social-13",
+        "number": 13,
+        "title": "Something Someone Taught Me"
+      }
+    ]
+  },
+  {
+    "id": "social-8",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 8,
+    "title": "A Small Thing That Matters",
+    "duration": "15 min",
+    "durationSource": "15 min",
+    "subtype": "CONNECTION",
+    "search": "8 a small thing that matters social connection 15 minutes",
+    "image": "assets/social-8.webp",
+    "preview": "\"What small thing makes more difference to you than people might expect?” Not everything important looks important. A cup of coffee before anyone else wakes up. Clean sheets. Someone remembering your name. Walking home. Ten quiet minutes. Sometimes small things carry a surprising amount of weight.",
+    "related": [
+      {
+        "id": "social-4",
+        "number": 4,
+        "title": "Things That Endure"
+      },
+      {
+        "id": "social-14",
+        "number": 14,
+        "title": "What Deserves More Time?"
+      }
+    ]
+  },
+  {
+    "id": "social-10",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 10,
+    "title": "The Good Advice I Ignored",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "10 the good advice i ignored social reflection 20 minutes",
+    "image": "assets/social-10.webp",
+    "preview": "\"What advice did someone give you that turned out to be right?\" Sometimes good advice reaches us before we are ready for it. We ignore it, dismiss it or think our situation is different. Then, eventually, we understand what they meant.",
+    "related": [
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-5",
+        "number": 5,
+        "title": "Something I Learned Late"
+      },
+      {
+        "id": "social-13",
+        "number": 13,
+        "title": "Something Someone Taught Me"
+      }
+    ]
+  },
+  {
+    "id": "social-13",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 13,
+    "title": "Something Someone Taught Me",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "CONNECTION",
+    "search": "13 something someone taught me social connection 20 minutes",
+    "image": "assets/social-13.webp",
+    "preview": "\"What is something another person taught you that you still use?\" A lot of what we know came from somebody else. Not necessarily a teacher. Someone showed us how to repair something, listen properly, cook a meal, handle pressure, tie a knot, apologise or make good coffee. Some lessons keep travelling from person to person.",
+    "related": [
+      {
+        "id": "social-5",
+        "number": 5,
+        "title": "Something I Learned Late"
+      },
+      {
+        "id": "social-6",
+        "number": 6,
+        "title": "People Who Left a Mark"
+      },
+      {
+        "id": "social-7",
+        "number": 7,
+        "title": "Something Worth Keeping"
+      },
+      {
+        "id": "social-10",
+        "number": 10,
+        "title": "The Good Advice I Ignored"
+      }
+    ]
+  }
+]
