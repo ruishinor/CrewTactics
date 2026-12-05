@@ -13,7 +13,7 @@ concurrency:
 jobs:
   verify:
     name: Static, build and browser regression
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.57 supports this runner; 26.04 failed installation.
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
