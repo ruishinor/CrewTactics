@@ -26,7 +26,7 @@ jobs:
       - name: Validate inventory and application syntax
         run: |
           python tests/integrity.py
-          python -m py_compile scripts/build.py tests/integrity.py tests/smoke.py
+          python -m py_compile scripts/build.py tests/integrity.py tests/smoke.py tests/print_check.py
           node --check site/cards.js
           node --check site/app.js
       - name: Build offline and printable editions
@@ -39,6 +39,8 @@ jobs:
           python -m playwright install --with-deps chromium webkit
       - name: Test representative mobile interactions and offline reload
         run: python tests/smoke.py
+      - name: Validate physical card layout and render print PDFs
+        run: python tests/print_check.py
       - name: Upload static editions for review
         if: success()
         uses: actions/upload-artifact@v4

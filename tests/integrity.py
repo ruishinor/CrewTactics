@@ -46,4 +46,14 @@ for p in sorted(original):
     for ch in f"site/assets/{p.name}:{digest}\n": h = ((h ^ ord(ch))*16777619)&0xffffffff
 assert h == 0x1e1d9e1c, f"Original artwork fingerprint changed: {h:08x}"
 assert all(c.get("transcript") for c in cards if c["id"] in {"ritual-11","safeguard-2"} or c["catKey"] == "leadership" and c["number"] >= 18)
-print("PASS: 85 unique active IDs, original 82 artwork fingerprint, archives, aliases, references, generated SVGs")
+assert len({c["print"]["id"] for c in cards}) == 85
+for c in cards:
+    p=c["print"]
+    assert p["hook"] and p["contexts"] and p["steps"] and p["tips"] and p["source"]
+    assert all(x["label"] and x["text"] for x in p["contexts"])
+    assert all(isinstance(x,str) and x.strip() for x in p["steps"]+p["tips"])
+    if c["catKey"] == "social": assert any("passing is allowed" in x.lower() for x in p["tips"])
+assert any("informing the rest of the group" in x for x in by_id["safeguard-7"]["print"]["tips"])
+assert any("does not make the next section safer" in x for x in by_id["safeguard-12"]["print"]["tips"])
+assert any("guide them to the group" in x for x in by_id["safeguard-16"]["print"]["tips"])
+print("PASS: 85 active IDs, print instructions, original artwork, archives, aliases, references, generated SVGs")

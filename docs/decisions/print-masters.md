@@ -1,0 +1,7 @@
+# CT-D02 — accessible instructions and print masters
+
+Sources: owner-provided CrewTactics_CoreDeck_82_Fronts_v1.0.pdf (SHA-256 d6d1d31733438dfb892500ca67196e27aed358a500bf96c2a2fd18de5e00d449), CrewTactics_CoreDeck_82_Backs_v1.0.pdf (SHA-256 a940b4c98cdc92cf59c3d27b44d6d3c2247a682fa983518e7e257c5a4f5d5850). The original physical pages are 215.433 x 357.165 points (76 x 126 mm). Parsed 82 paired pages; matched source IDs and titles, using the current active/retired inventory. Corrected three clipped safety tips (SAFE-07, SAFE-12, SAFE-16) from the original full SVG text, not inference. Source print instructions preserved for existing cards; new/revised cards derive print instructions from their digital text. Social prompts explicitly allow passing. Historical print IDs are retained; no renumbering.
+
+Every active card now has searchable, readable print instructions (hook, contexts, steps, tips). Original full digital transcripts remain for 31 cards; the other 54 use the original print edition's practical text, not a claimed verbatim transcription of the full raster artwork. Preserve original images and complete digital content for future transcription. The prior PDF print masters had visible clipping; new print output is generated with an overflow check rather than copying the clipped PDF pages. Interleaved, fronts-only, backs-only and A4 full reference outputs are generated. PDF rendering is part of CI. Physical test printing and original raster transcription remain separate qualification.
+
+No external runtime service, Vercel operation or deployment.

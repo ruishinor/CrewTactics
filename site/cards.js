@@ -30,7 +30,33 @@ const CARDS = [
         "number": 4,
         "title": "Restart Together"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-01",
+      "hook": "Get sorted before the crew has to wait for you.",
+      "contexts": [
+        {
+          "label": "BEFORE",
+          "text": "Departure"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Most sessions"
+        }
+      ],
+      "steps": [
+        "Tell the crew: \"Ready in 60.\"",
+        "Check load, straps, clothing, shoes, water and essentials.",
+        "Fix anything obvious now.",
+        "Move to the departure point when ready.",
+        "Start once the crew is ready."
+      ],
+      "tips": [
+        "Do not turn it into a long checklist.",
+        "Keep it close to one minute."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-2",
@@ -63,7 +89,33 @@ const CARDS = [
         "number": 6,
         "title": "Finish Together"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-02",
+      "hook": "Give people enough information to start well.",
+      "contexts": [
+        {
+          "label": "AFTER",
+          "text": "People are mostly ready to leave"
+        },
+        {
+          "label": "USE WHEN",
+          "text": "New routes, new people or changed plans"
+        }
+      ],
+      "steps": [
+        "Get the crew's attention.",
+        "Give the approximate distance or duration and the broad route or session shape.",
+        "Mention important stops, changes or unusual features.",
+        "Take any essential questions.",
+        "Start together."
+      ],
+      "tips": [
+        "Do not explain every turn.",
+        "Give information people can use."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-3",
@@ -96,7 +148,33 @@ const CARDS = [
         "number": 6,
         "title": "Finish Together"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-03",
+      "hook": "Start moving before filling the space.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "An easy-to-follow opening section"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Busy meeting points, noisy days, longer sessions"
+        }
+      ],
+      "steps": [
+        "Explain the quiet start before leaving.",
+        "Start walking normally.",
+        "Keep necessary route and safety communication.",
+        "Let people settle into pace, load and surroundings.",
+        "Return naturally to normal conversation after a few minutes."
+      ],
+      "tips": [
+        "Do not police minor comments.",
+        "This is not meditation."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-4",
@@ -129,7 +207,33 @@ const CARDS = [
         "number": 8,
         "title": "Gear Home"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-04",
+      "hook": "Do not restart while half the crew is still stopped.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Longer stops or breaks where people unpack or spread out"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Larger groups"
+        }
+      ],
+      "steps": [
+        "Give a brief warning that the stop is ending.",
+        "Let people finish what they are doing.",
+        "Check that nobody is still packing or adjusting.",
+        "Bring the crew together.",
+        "Move off together."
+      ],
+      "tips": [
+        "Give people warning rather than suddenly leaving.",
+        "Anyone needing more time should say so."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-5",
@@ -162,7 +266,33 @@ const CARDS = [
         "number": 10,
         "title": "Milestone Mark"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-05",
+      "hook": "Notice it. Then move on.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "A demanding hill, carry, weather section or long push"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Something the crew experienced together"
+        }
+      ],
+      "steps": [
+        "Regroup somewhere sensible.",
+        "Let everyone arrive and settle.",
+        "Briefly acknowledge what was completed.",
+        "Check that people are ready.",
+        "Continue."
+      ],
+      "tips": [
+        "One sentence is enough.",
+        "If someone needs actual recovery or help, deal with that first."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-6",
@@ -195,7 +325,33 @@ const CARDS = [
         "number": 7,
         "title": "One Useful Thing"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-06",
+      "hook": "End as a crew, not as a collection of finish times.",
+      "contexts": [
+        {
+          "label": "BEFORE",
+          "text": "The agreed endpoint"
+        },
+        {
+          "label": "USE WHEN",
+          "text": "When the group has spread out"
+        }
+      ],
+      "steps": [
+        "Choose a practical regroup point near the finish.",
+        "Let the crew come back together.",
+        "Make any necessary adjustments.",
+        "Walk the final section at a shared pace.",
+        "Mark clearly when the session is finished."
+      ],
+      "tips": [
+        "Unloading or adapting is always allowed.",
+        "Do not make faster participants repeatedly race ahead and return."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-7",
@@ -228,7 +384,33 @@ const CARDS = [
         "number": 10,
         "title": "Milestone Mark"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-07",
+      "hook": "What from today is worth remembering?",
+      "contexts": [
+        {
+          "label": "AFTER",
+          "text": "The physical session is finished"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Sessions that produced something worth remembering"
+        }
+      ],
+      "steps": [
+        "Gather briefly.",
+        "Ask: \"One useful thing from today?\"",
+        "Keep answers to a sentence or two.",
+        "Passing is allowed.",
+        "Finish when the useful points have been heard."
+      ],
+      "tips": [
+        "Do not interrogate answers.",
+        "Do not turn every answer into a lesson."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-8",
@@ -261,7 +443,33 @@ const CARDS = [
         "number": 9,
         "title": "Leave It Better"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-08",
+      "hook": "Do not leave equipment to somebody else's memory.",
+      "contexts": [
+        {
+          "label": "AFTER",
+          "text": "The physical session"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Shared or borrowed equipment"
+        }
+      ],
+      "steps": [
+        "Gather equipment being put down or returned.",
+        "Return borrowed items.",
+        "Confirm who is taking shared gear.",
+        "Check the immediate area.",
+        "Flag damaged, wet or missing equipment before leaving."
+      ],
+      "tips": [
+        "Avoid \"someone probably has it.\"",
+        "Keep ownership obvious."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-9",
@@ -294,7 +502,33 @@ const CARDS = [
         "number": 10,
         "title": "Milestone Mark"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-09",
+      "hook": "When the crew leaves, it should not leave a mess behind.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "Stops, parks, trails and regular meeting points"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Places the crew uses repeatedly"
+        }
+      ],
+      "steps": [
+        "Look around before leaving.",
+        "Collect the crew's rubbish and belongings.",
+        "If sensible, pick up nearby ordinary litter.",
+        "Leave hazardous or suspicious material alone.",
+        "Dispose of collected waste properly."
+      ],
+      "tips": [
+        "Use gloves where appropriate.",
+        "Nobody should be pressured to handle waste."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-10",
@@ -327,7 +561,33 @@ const CARDS = [
         "number": 9,
         "title": "Leave It Better"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-10",
+      "hook": "Notice what matters without turning it into a leaderboard.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "A genuine first, return, anniversary or shared achievement"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Milestones that actually matter to the person or crew"
+        }
+      ],
+      "steps": [
+        "Identify the milestone.",
+        "If it concerns one person, check with them before acknowledging it publicly.",
+        "Name what happened plainly.",
+        "Give the crew a moment to acknowledge it.",
+        "Continue or close normally."
+      ],
+      "tips": [
+        "Do not compare milestones.",
+        "Keep it brief."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "ritual-11",
@@ -361,7 +621,28 @@ const CARDS = [
         "number": 2,
         "title": "Load Check"
       }
-    ]
+    ],
+    "print": {
+      "id": "RIT-11",
+      "hook": "Settle first. Build later.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Most loaded sessions, especially mixed fitness levels, colder starts or unfamiliar equipment. After leaving the meeting point."
+        }
+      ],
+      "steps": [
+        "Start at an intentionally manageable pace.",
+        "Let the group settle into movement.",
+        "Allow small strap or clothing adjustments where practical.",
+        "Watch whether the crew is naturally staying together.",
+        "After the first section, move into the planned session pace or activity."
+      ],
+      "tips": [
+        "Easy is relative to the group. This is a settling ritual, not a performance test or prescribed warm-up. Speak up if something is wrong. The exact time or distance can vary."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "leadership-1",
@@ -394,7 +675,33 @@ const CARDS = [
         "number": 17,
         "title": "Let Them Lead"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-01",
+      "hook": "Take one real job. Own it.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "Real session tasks rather than invented exercises"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Newer participants or first leadership opportunities"
+        }
+      ],
+      "steps": [
+        "Choose one useful task with a clear end point.",
+        "Give it to one participant and explain the desired outcome.",
+        "Make clear what they can decide themselves.",
+        "Let them handle it without unnecessary intervention.",
+        "Check the result; if responsibility continues, hand it over clearly."
+      ],
+      "tips": [
+        "Do not give detailed instructions and then call it ownership.",
+        "Start small: timekeeping, organising a regroup, managing one piece of shared equipment, or coordinating one short task."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-2",
@@ -427,7 +734,33 @@ const CARDS = [
         "number": 14,
         "title": "Handover In Sixty"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-02",
+      "hook": "Give people what they need to act.",
+      "contexts": [
+        {
+          "label": "BEFORE",
+          "text": "A route section, challenge, regroup or change"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Real instructions"
+        }
+      ],
+      "steps": [
+        "Give one participant something real to explain and a moment to organise their thoughts.",
+        "They brief the crew in roughly 30 seconds.",
+        "Make sure the objective, next action and important constraints are clear.",
+        "Clarify anything essential that was missed.",
+        "Continue the session."
+      ],
+      "tips": [
+        "Clear matters more than fast.",
+        "Leave out background information that does not change what people do."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-3",
@@ -460,7 +793,33 @@ const CARDS = [
         "number": 14,
         "title": "Handover In Sixty"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-03",
+      "hook": "Saying it is not the same as being understood.",
+      "contexts": [
+        {
+          "label": "AFTER",
+          "text": "A brief, change or multi-step instruction"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Short practical instructions"
+        }
+      ],
+      "steps": [
+        "One participant gives the instruction normally.",
+        "Ask another person to explain in their own words what happens next.",
+        "Compare their understanding with the intended plan.",
+        "Fix only the points that matter.",
+        "Start the task."
+      ],
+      "tips": [
+        "This is a check, not a memory test.",
+        "Ask \"What are we doing?\", not \"Were you listening?\""
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-4",
@@ -493,7 +852,33 @@ const CARDS = [
         "number": 14,
         "title": "Handover In Sixty"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-04",
+      "hook": "For the next section, you own what happens next.",
+      "contexts": [
+        {
+          "label": "DURING",
+          "text": "Ordinary movement"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "A straightforward section with manageable consequences"
+        }
+      ],
+      "steps": [
+        "Define where the participant's responsibility begins and ends.",
+        "Give them the information they genuinely need.",
+        "They coordinate the section and communicate route, pace or regroup changes when needed.",
+        "The established leader steps in for safety, significant consequences, or an unrecoverable task.",
+        "At the agreed point, responsibility ends or is handed over."
+      ],
+      "tips": [
+        "Avoid correcting every small imperfection.",
+        "This is not a navigation test."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-5",
@@ -526,7 +911,33 @@ const CARDS = [
         "number": 10,
         "title": "What Comes First?"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-05",
+      "hook": "One objective. Decide who owns what.",
+      "contexts": [
+        {
+          "label": "DURING",
+          "text": "A practical crew task or short challenge"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Three or more participants"
+        }
+      ],
+      "steps": [
+        "Give one participant a clear objective with two or three parts.",
+        "Let them decide what they will handle and what others should own.",
+        "They assign the work, confirm everyone understands, then start.",
+        "Halfway through, allow responsibility changes if the original allocation is not working.",
+        "Finish when the objective is complete."
+      ],
+      "tips": [
+        "Do not require equal work. Use people where they make sense.",
+        "The delegated tasks should be meaningful."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-6",
@@ -559,7 +970,33 @@ const CARDS = [
         "number": 14,
         "title": "Handover In Sixty"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-06",
+      "hook": "Share responsibility without assuming the other person handled it.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "Practical tasks containing several parts"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Participants ready for more than individual micro-tasks"
+        }
+      ],
+      "steps": [
+        "Give two participants one shared objective.",
+        "Give them a moment to organise and state who owns which parts.",
+        "Start the task.",
+        "They communicate changes between themselves as needed.",
+        "Finish when the objective is complete."
+      ],
+      "tips": [
+        "Shared leadership should not mean duplicated leadership.",
+        "Let the pair divide responsibility naturally."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-7",
@@ -592,7 +1029,33 @@ const CARDS = [
         "number": 15,
         "title": "Useful Input"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-07",
+      "hook": "Keep the whole crew inside the same plan.",
+      "contexts": [
+        {
+          "label": "DURING",
+          "text": "Moving sections where information can easily be missed"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Changes, instructions or decisions that affect the whole group"
+        }
+      ],
+      "steps": [
+        "Give one participant responsibility for keeping the crew informed during the section.",
+        "Define what information matters.",
+        "Notice who may have missed a change or instruction.",
+        "Use regrouping, direct communication or another participant to close the information gap.",
+        "Check the relevant people understand, then continue."
+      ],
+      "tips": [
+        "Do not force someone to maintain an unsuitable pace.",
+        "Keep traffic and route safety under normal leader oversight."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-8",
@@ -625,7 +1088,33 @@ const CARDS = [
         "number": 16,
         "title": "Raise It Clearly"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-08",
+      "hook": "Everyone can contribute. Someone still needs to own the decision.",
+      "contexts": [
+        {
+          "label": "DURING",
+          "text": "Tasks with several possible approaches"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Situations where participants have useful ideas"
+        }
+      ],
+      "steps": [
+        "Name one participant as the decision owner for the task.",
+        "Make clear that everyone may still provide relevant information.",
+        "The decision owner listens, decides and communicates what the group will do.",
+        "Move forward; reopen the decision only if important new information appears.",
+        "Responsibility ends with the task."
+      ],
+      "tips": [
+        "Useful challenge is allowed.",
+        "Avoid reopening minor decisions unless you have information that could materially change them."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-9",
@@ -658,7 +1147,33 @@ const CARDS = [
         "number": 15,
         "title": "Useful Input"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-09",
+      "hook": "Good judgement includes knowing when someone else should answer.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "Real low-consequence questions"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Judgement and confidence"
+        }
+      ],
+      "steps": [
+        "Give the participant responsibility for a small decision.",
+        "Identify what is known and choose: decide, find out, or ask.",
+        "Act on that choice.",
+        "Once enough information exists, make the decision.",
+        "Continue."
+      ],
+      "tips": [
+        "Do not reward speed by itself.",
+        "Avoid endless information gathering for small decisions."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-10",
@@ -691,7 +1206,33 @@ const CARDS = [
         "number": 12,
         "title": "Shrink The Plan"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-10",
+      "hook": "Not everything needs attention at the same time.",
+      "contexts": [
+        {
+          "label": "DURING",
+          "text": "A real activity where multiple needs naturally appear"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Two or three simple competing tasks"
+        }
+      ],
+      "steps": [
+        "Give the participant responsibility for the objective.",
+        "Present or identify two or three small demands.",
+        "Decide priority and state what happens now, later, or through someone else.",
+        "Start with the first priority.",
+        "Reassess if circumstances change."
+      ],
+      "tips": [
+        "More demands do not automatically make the exercise better.",
+        "There does not need to be one perfect order."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-11",
@@ -724,7 +1265,33 @@ const CARDS = [
         "number": 13,
         "title": "Reset"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-11",
+      "hook": "The original plan stopped working. Make another one.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "A genuine change during the session"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Problems where several reasonable alternatives exist"
+        }
+      ],
+      "steps": [
+        "State what has changed.",
+        "Give one participant responsibility for the adjustment.",
+        "Restate what the crew is trying to achieve and choose a workable alternative.",
+        "Communicate the new plan clearly.",
+        "Continue."
+      ],
+      "tips": [
+        "Keep established leader control over genuine safety decisions.",
+        "Preserve the objective when useful, not the original method."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-12",
@@ -757,7 +1324,33 @@ const CARDS = [
         "number": 13,
         "title": "Reset"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-12",
+      "hook": "If the full plan no longer fits, make it smaller.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "The original objective is becoming unrealistic"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Activities that can be shortened or simplified"
+        }
+      ],
+      "steps": [
+        "Identify what constraint has changed.",
+        "State the essential outcome.",
+        "Remove or simplify anything that is no longer worth the cost.",
+        "Tell the crew what is changing.",
+        "Use the smaller plan and finish cleanly without trying to recover every lost element."
+      ],
+      "tips": [
+        "Do not create avoidable time pressure to save a plan.",
+        "Smaller does not automatically mean worse."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-13",
@@ -790,7 +1383,33 @@ const CARDS = [
         "number": 12,
         "title": "Shrink The Plan"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-13",
+      "hook": "If the group is confused, stop adding more instructions.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Visible confusion or conflicting action"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Tasks where stopping is safe and easy"
+        }
+      ],
+      "steps": [
+        "Pause the task.",
+        "Restate the objective and identify what is currently unclear.",
+        "Clarify responsibilities or the next action.",
+        "Check that people understand.",
+        "Restart."
+      ],
+      "tips": [
+        "Do not turn the pause into a lecture.",
+        "Reset early rather than adding more instructions."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-14",
@@ -823,7 +1442,33 @@ const CARDS = [
         "number": 6,
         "title": "Pair Lead"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-14",
+      "hook": "Leave the next person with the information they actually need.",
+      "contexts": [
+        {
+          "label": "BEFORE",
+          "text": "Changing route lead, task owner, timekeeper or another session responsibility"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Real roles"
+        }
+      ],
+      "steps": [
+        "Identify the incoming participant.",
+        "The current owner explains what the crew is doing, where things stand, what happens next, and anything unresolved.",
+        "The incoming person asks any necessary questions.",
+        "Confirm who now owns the responsibility.",
+        "Continue."
+      ],
+      "tips": [
+        "Do not retell the whole history.",
+        "Aim for roughly one minute, not exactly sixty seconds."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-15",
@@ -856,7 +1501,33 @@ const CARDS = [
         "number": 16,
         "title": "Raise It Clearly"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-15",
+      "hook": "Help the person leading without trying to become the person leading.",
+      "contexts": [
+        {
+          "label": "DURING",
+          "text": "Planning, route choices or team tasks"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Situations where different people know different things"
+        }
+      ],
+      "steps": [
+        "Make responsibility for the task clear.",
+        "Notice useful information and ask whether it changes the decision or helps the task.",
+        "Give the information briefly.",
+        "Let the responsible person decide what to do with it.",
+        "Continue supporting the agreed plan."
+      ],
+      "tips": [
+        "Do not repeat the same point simply because your suggestion was not chosen.",
+        "Facts, observations and useful options usually help more than running commentary."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-16",
@@ -889,7 +1560,33 @@ const CARDS = [
         "number": 15,
         "title": "Useful Input"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-16",
+      "hook": "If something matters, make it easy for the group to understand why.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "Real low-stakes problems or observations"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Constructive challenge"
+        }
+      ],
+      "steps": [
+        "Identify the issue.",
+        "State what you observed and why it matters.",
+        "Add a practical suggestion if you have one.",
+        "Let the responsible person respond or decide.",
+        "If new information changes the situation, adapt."
+      ],
+      "tips": [
+        "If the matter is immediate safety, raise it directly rather than waiting for the exercise format.",
+        "Separate observation from assumption."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-17",
@@ -922,7 +1619,33 @@ const CARDS = [
         "number": 15,
         "title": "Useful Input"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-17",
+      "hook": "Do not solve every problem before someone else gets a chance.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "A newer or quieter participant holding a manageable responsibility"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Established crews with several confident regulars"
+        }
+      ],
+      "steps": [
+        "Give one participant ownership of a bounded task.",
+        "Tell experienced members to support rather than take over.",
+        "Let the participant make ordinary decisions while others provide useful information.",
+        "Step in for safety, significant consequences, or an unrecoverable task.",
+        "Finish the task under the assigned lead."
+      ],
+      "tips": [
+        "Do not manufacture failure to \"teach a lesson.\"",
+        "Silence is not the goal. Appropriate support is."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "leadership-18",
@@ -956,7 +1679,27 @@ const CARDS = [
         "number": 16,
         "title": "Raise It Clearly"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-18",
+      "hook": "Understand before you take over.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Before deciding how to handle a small problem or a new task."
+        }
+      ],
+      "steps": [
+        "Ask the people closest to the task what they have noticed.",
+        "Listen without interrupting or preparing a rebuttal.",
+        "Summarise the useful facts and ask what you missed.",
+        "Decide or ask for the next piece of information."
+      ],
+      "tips": [
+        "Listening is not waiting indefinitely. Act immediately when safety requires it. Notice whether the information changed the plan."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "leadership-19",
@@ -990,7 +1733,27 @@ const CARDS = [
         "number": 2,
         "title": "Load Check"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-19",
+      "hook": "Find out what would actually help.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "A teammate is working on a task, adjusting equipment or asking for support."
+        }
+      ],
+      "steps": [
+        "Ask: What would help right now?",
+        "Listen to the answer without assuming.",
+        "Agree what you will do, if anything.",
+        "Check afterwards whether the help was useful."
+      ],
+      "tips": [
+        "Accept no for an answer. Do not ask for personal details or delay urgent assistance."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "leadership-20",
@@ -1024,7 +1787,27 @@ const CARDS = [
         "number": 7,
         "title": "One Useful Thing"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-20",
+      "hook": "Name it. Fix it. Move on.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "After a real, low-stakes mistake in a shared task."
+        }
+      ],
+      "steps": [
+        "State what you did or missed in plain language.",
+        "Explain the practical effect without shifting blame.",
+        "Agree one immediate correction.",
+        "Check whether the correction worked."
+      ],
+      "tips": [
+        "No forced confession or public shaming. Separate what happened from assumptions about intent."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "leadership-21",
@@ -1058,7 +1841,27 @@ const CARDS = [
         "number": 7,
         "title": "One Useful Thing"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-21",
+      "hook": "Give someone something they can use.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "After a bounded task, with the other person's agreement."
+        }
+      ],
+      "steps": [
+        "Ask whether they want feedback now.",
+        "Describe one thing you actually observed.",
+        "Explain the effect on the shared task.",
+        "Agree one practical thing to keep or try next time."
+      ],
+      "tips": [
+        "Discuss behavior rather than personality. Keep it specific and allow disagreement. Choose a private setting when appropriate."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "leadership-22",
@@ -1092,7 +1895,27 @@ const CARDS = [
         "number": 7,
         "title": "Keep Everyone In"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-22",
+      "hook": "Change how you communicate, not just how loudly.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "A safe moving section or a noisy meeting point."
+        }
+      ],
+      "steps": [
+        "Choose one useful message for a teammate.",
+        "Get their attention, face them when practical and use plain words.",
+        "Agree a simple acknowledgement if speech is difficult.",
+        "Ask them to repeat the essential point; adjust if it was missed."
+      ],
+      "tips": [
+        "Do not distract people from safe footing or traffic. No special codes are needed."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "leadership-23",
@@ -1126,7 +1949,27 @@ const CARDS = [
         "number": 13,
         "title": "Reset"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-23",
+      "hook": "Find the assumption, not the person to blame.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "After an ordinary decision with a surprising result."
+        }
+      ],
+      "steps": [
+        "Recall what the group expected to happen.",
+        "Separate what was known from what was assumed.",
+        "Identify one assumption that mattered.",
+        "Agree how to check it next time."
+      ],
+      "tips": [
+        "Keep this about learning, not hindsight blame. Do not turn a small debrief into a formal investigation."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "leadership-24",
@@ -1160,7 +2003,27 @@ const CARDS = [
         "number": 11,
         "title": "Plan B"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-24",
+      "hook": "Find the likely problem before starting.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Before a real, low-risk activity with a clear objective."
+        }
+      ],
+      "steps": [
+        "Describe what a successful task looks like.",
+        "Ask what realistic problem could prevent it.",
+        "Choose one useful prevention or fallback.",
+        "Confirm who will act if the problem occurs."
+      ],
+      "tips": [
+        "Choose plausible problems, not imagined disasters. This is not a replacement for proper safety planning."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "leadership-25",
@@ -1194,7 +2057,27 @@ const CARDS = [
         "number": 23,
         "title": "What Did We Assume?"
       }
-    ]
+    ],
+    "print": {
+      "id": "LEAD-25",
+      "hook": "Use experience without assuming the situations are identical.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "A familiar-looking obstacle or coordination problem appears."
+        }
+      ],
+      "steps": [
+        "Ask whether anyone has handled something similar.",
+        "Describe what worked or failed last time.",
+        "Identify at least one relevant difference this time.",
+        "Choose a small useful action and check the result."
+      ],
+      "tips": [
+        "Do not assume experience makes a plan safe. Ask for other perspectives and change course if needed."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "safeguard-1",
@@ -1228,7 +2111,37 @@ const CARDS = [
         "title": "Say It Early"
       }
     ],
-    "transcript": "‹\n1 / 16\n›\n×\n#1 Before We Move\nSAFEGUARD   2–3 MIN\n“Anything worth fixing before we start?”\nIntroduction\nA small problem at the start can become a much bigger\nproblem several kilometres later.\nBefore moving, give everyone a short chance to notice\nanything that could affect today’s session and deal with it\nwhile the crew is still in an easy place to make changes.\nWhen To Use\n–\nBest with: Almost every session.\n–\nEspecially useful: Longer routes, unfamiliar participants,\n\ndifficult weather.\n–\nLeader note: Keep it short. This is not a medical\n\nquestionnaire.\nSteps\n1.\nGive everyone about 30 seconds to check themselves and\ntheir setup.\n2.\nAsk them to notice anything relevant: clothing, footwear,\nload, water, existing discomfort, or something else likely to\naffect the session.\n3.\nAsk: “Anything we should sort out before we move?”\n4.\nMake simple adjustments where needed.\n5.\nIf something needs a bigger change, adapt the plan before\nleaving.\nTips\n–\nParticipants do not need to explain private medical\n\ninformation to the group.\n–\nReporting something does not automatically mean\n\nsomeone cannot participate.\n–\nFocus on information that changes what the crew should\n\ndo.\n–\nFor late arrivals, run a quick individual version rather than\n\nrepeating the whole card.\nOrigin\nCrewTactics\nRelated Cards\n#2 Load Check\n#4 Conditions Changed\n#8 Say It Early\n← Swipe to navigate →"
+    "transcript": "‹\n1 / 16\n›\n×\n#1 Before We Move\nSAFEGUARD   2–3 MIN\n“Anything worth fixing before we start?”\nIntroduction\nA small problem at the start can become a much bigger\nproblem several kilometres later.\nBefore moving, give everyone a short chance to notice\nanything that could affect today’s session and deal with it\nwhile the crew is still in an easy place to make changes.\nWhen To Use\n–\nBest with: Almost every session.\n–\nEspecially useful: Longer routes, unfamiliar participants,\n\ndifficult weather.\n–\nLeader note: Keep it short. This is not a medical\n\nquestionnaire.\nSteps\n1.\nGive everyone about 30 seconds to check themselves and\ntheir setup.\n2.\nAsk them to notice anything relevant: clothing, footwear,\nload, water, existing discomfort, or something else likely to\naffect the session.\n3.\nAsk: “Anything we should sort out before we move?”\n4.\nMake simple adjustments where needed.\n5.\nIf something needs a bigger change, adapt the plan before\nleaving.\nTips\n–\nParticipants do not need to explain private medical\n\ninformation to the group.\n–\nReporting something does not automatically mean\n\nsomeone cannot participate.\n–\nFocus on information that changes what the crew should\n\ndo.\n–\nFor late arrivals, run a quick individual version rather than\n\nrepeating the whole card.\nOrigin\nCrewTactics\nRelated Cards\n#2 Load Check\n#4 Conditions Changed\n#8 Say It Early\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-01",
+      "hook": "Anything worth fixing before we start?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Longer routes, unfamiliar participants, difficult weather"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Almost every session"
+        },
+        {
+          "label": "NOTE",
+          "text": "Keep it short. This is not a medical questionnaire"
+        }
+      ],
+      "steps": [
+        "Give everyone about 30 seconds to check themselves and their setup.",
+        "Ask them to notice clothing, footwear, load, water, discomfort, or anything else likely to affect the session.",
+        "Ask: \"Anything we should sort out before we move?\"",
+        "Make simple adjustments where needed.",
+        "If something needs a bigger change, adapt the plan before leaving."
+      ],
+      "tips": [
+        "Participants do not need to explain private medical information to the group.",
+        "Reporting something does not automatically mean someone cannot participate."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-2",
@@ -1262,7 +2175,28 @@ const CARDS = [
         "title": "Pace Reset"
       }
     ],
-    "transcript": "“Walk first. Adjust second.”\nIntroduction\nA ruck can feel fine while standing still and become uncomfortable once weight starts moving. Check for rubbing, shifting, pulling, bouncing or unusual pressure before fatigue builds.\nWhen to use\nPlan a short stop around the first 5–15 minutes when useful, especially with new equipment, borrowed gear or unfamiliar participants. Do not wait if something already needs attention.\nSteps\n1. Walk normally for several minutes.\n2. Stop somewhere suitable and give everyone a short adjustment window.\n3. Check straps, layers, shoes, water access and load position. Each person decides what needs adjusting on their own equipment.\n4. Finish adjustments before restarting together.\n5. Walk again and check whether the changes helped. If load itself is the problem, use Load Down.\nTips\nKeep the stop short if nothing needs fixing. Avoid inspections and equipment lectures. Persistent or worsening discomfort, pain or equipment failure needs attention when it appears. Tighter straps are not always better.\nOrigin\nCrewTactics — Load Check and Ten-Minute Reset consolidated."
+    "transcript": "“Walk first. Adjust second.”\nIntroduction\nA ruck can feel fine while standing still and become uncomfortable once weight starts moving. Check for rubbing, shifting, pulling, bouncing or unusual pressure before fatigue builds.\nWhen to use\nPlan a short stop around the first 5–15 minutes when useful, especially with new equipment, borrowed gear or unfamiliar participants. Do not wait if something already needs attention.\nSteps\n1. Walk normally for several minutes.\n2. Stop somewhere suitable and give everyone a short adjustment window.\n3. Check straps, layers, shoes, water access and load position. Each person decides what needs adjusting on their own equipment.\n4. Finish adjustments before restarting together.\n5. Walk again and check whether the changes helped. If load itself is the problem, use Load Down.\nTips\nKeep the stop short if nothing needs fixing. Avoid inspections and equipment lectures. Persistent or worsening discomfort, pain or equipment failure needs attention when it appears. Tighter straps are not always better.\nOrigin\nCrewTactics — Load Check and Ten-Minute Reset consolidated.",
+    "print": {
+      "id": "SAFE-02",
+      "hook": "Walk first. Adjust second.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Plan a short stop around the first 5–15 minutes when useful, especially with new equipment, borrowed gear or unfamiliar participants. Do not wait if something already needs attention."
+        }
+      ],
+      "steps": [
+        "Walk normally for several minutes.",
+        "Stop somewhere suitable and give everyone a short adjustment window.",
+        "Check straps, layers, shoes, water access and load position. Each person decides what needs adjusting on their own equipment.",
+        "Finish adjustments before restarting together.",
+        "Walk again and check whether the changes helped. If load itself is the problem, use Load Down."
+      ],
+      "tips": [
+        "Keep the stop short if nothing needs fixing. Avoid inspections and equipment lectures. Persistent or worsening discomfort, pain or equipment failure needs attention when it appears. Tighter straps are not always better."
+      ],
+      "source": "Revised digital card"
+    }
   },
   {
     "id": "safeguard-3",
@@ -1296,7 +2230,38 @@ const CARDS = [
         "title": "Pause, Then Decide"
       }
     ],
-    "transcript": "‹\n3 / 16\n›\n×\n#3 Fix It Small\nSAFEGUARD   3–5 MIN\n“Deal with it while it is still small.”\nIntroduction\nRubbing, pressure and foot discomfort often develop\ngradually.\nThe useful moment to act is usually before someone is\nlimping or dealing with a fully developed problem. This card\ncreates permission to stop early and make a simple\nadjustment.\nWhen To Use\n–\nTrigger: Hot spot, rubbing, pressure, discomfort, repeated\n\nfootwear adjustment.\n–\nBest with: Longer sessions.\n–\nGood for: New shoes, wet conditions, unfamiliar terrain.\n–\nAvoid: Waiting for a scheduled break when somebody\n\nalready has a developing problem.\nSteps\n1.\nStop somewhere suitable.\n2.\nIdentify what is creating the problem: footwear fit, sock\nposition, grit, moisture, clothing, pack contact, or another\nobvious source.\n3.\nMake the simplest sensible adjustment available.\n4.\nIf participants already carry and know how to use basic\nfoot-care items, they may use them.\n5.\nResume at an appropriate pace.\n6.\nCheck again later rather than assuming the problem is\nsolved.\nTips\n–\nParticipants do not need to show their feet or body to the\n\ngroup.\n–\nDo not improvise medical treatment.\n–\nPersistent or worsening pain is information, not something\n\nto push through automatically.\n–\nWet clothing or footwear may require repeated attention.\n–\nThe goal is early intervention, not perfect comfort.\nOrigin\nCrewTactics\nRelated Cards\n#2 Load Check\n#8 Say It Early\n#12 Pause, Then Decide\n← Swipe to navigate →"
+    "transcript": "‹\n3 / 16\n›\n×\n#3 Fix It Small\nSAFEGUARD   3–5 MIN\n“Deal with it while it is still small.”\nIntroduction\nRubbing, pressure and foot discomfort often develop\ngradually.\nThe useful moment to act is usually before someone is\nlimping or dealing with a fully developed problem. This card\ncreates permission to stop early and make a simple\nadjustment.\nWhen To Use\n–\nTrigger: Hot spot, rubbing, pressure, discomfort, repeated\n\nfootwear adjustment.\n–\nBest with: Longer sessions.\n–\nGood for: New shoes, wet conditions, unfamiliar terrain.\n–\nAvoid: Waiting for a scheduled break when somebody\n\nalready has a developing problem.\nSteps\n1.\nStop somewhere suitable.\n2.\nIdentify what is creating the problem: footwear fit, sock\nposition, grit, moisture, clothing, pack contact, or another\nobvious source.\n3.\nMake the simplest sensible adjustment available.\n4.\nIf participants already carry and know how to use basic\nfoot-care items, they may use them.\n5.\nResume at an appropriate pace.\n6.\nCheck again later rather than assuming the problem is\nsolved.\nTips\n–\nParticipants do not need to show their feet or body to the\n\ngroup.\n–\nDo not improvise medical treatment.\n–\nPersistent or worsening pain is information, not something\n\nto push through automatically.\n–\nWet clothing or footwear may require repeated attention.\n–\nThe goal is early intervention, not perfect comfort.\nOrigin\nCrewTactics\nRelated Cards\n#2 Load Check\n#8 Say It Early\n#12 Pause, Then Decide\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-03",
+      "hook": "Deal with it while it is still small.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Hot spot, rubbing, pressure, discomfort, repeated footwear adjustment"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Longer sessions"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "New shoes, wet conditions, unfamiliar terrain"
+        }
+      ],
+      "steps": [
+        "Stop somewhere suitable.",
+        "Identify the likely source: footwear, socks, grit, moisture, clothing or pack contact.",
+        "Make the simplest sensible adjustment available.",
+        "Use basic foot-care items only if participants already carry and know how to use them.",
+        "Resume at an appropriate pace and check again later."
+      ],
+      "tips": [
+        "Participants do not need to show their feet or body to the group.",
+        "Do not improvise medical treatment.",
+        "Persistent or worsening pain is information, not something to push through automatically."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-4",
@@ -1330,7 +2295,36 @@ const CARDS = [
         "title": "Pause, Then Decide"
       }
     ],
-    "transcript": "‹\n4 / 16\n›\n×\n#4 Conditions Changed\nSAFEGUARD   2–4 MIN\n“The plan was made for different conditions.”\nIntroduction\nWeather, visibility and ground conditions do not have to\nbecome extreme before they matter.\nUse this card when what the crew is actually experiencing no\nlonger matches what was expected when the route or session\nwas planned.\nWhen To Use\n–\nTrigger: Rain, heat, cold, wind, darkness, ice, poor visibility,\n\nworsening surfaces.\n–\nBest with: Natural transition points.\n–\nGood for: Longer sessions and changeable weather.\nSteps\n1.\nStop or slow somewhere sensible.\n2.\nAsk: “What has changed enough to affect the session?”\n3.\nIdentify what that change means for the next part of the\nsession.\n4.\nChoose any useful adjustment: clothing, pace, route,\nvisibility measures, shelter, timing, or another practical\nchange.\n5.\nContinue only once the crew knows what it is doing\ndifferently.\nTips\n–\nDo not run a complete hazard inventory.\n–\nFocus on changes that affect actual decisions.\n–\nAdjust before participants become substantially cold, wet,\n\noverheated, or unable to see properly where possible.\n–\nGround conditions can matter as much as weather.\n–\nIf the consequences are unclear, use #12 Pause, Then\n\nDecide.\nOrigin\nCrewTactics\nRelated Cards\n#5 Know the Way Out\n#9 Name the Hazard\n#12 Pause, Then Decide\n← Swipe to navigate →"
+    "transcript": "‹\n4 / 16\n›\n×\n#4 Conditions Changed\nSAFEGUARD   2–4 MIN\n“The plan was made for different conditions.”\nIntroduction\nWeather, visibility and ground conditions do not have to\nbecome extreme before they matter.\nUse this card when what the crew is actually experiencing no\nlonger matches what was expected when the route or session\nwas planned.\nWhen To Use\n–\nTrigger: Rain, heat, cold, wind, darkness, ice, poor visibility,\n\nworsening surfaces.\n–\nBest with: Natural transition points.\n–\nGood for: Longer sessions and changeable weather.\nSteps\n1.\nStop or slow somewhere sensible.\n2.\nAsk: “What has changed enough to affect the session?”\n3.\nIdentify what that change means for the next part of the\nsession.\n4.\nChoose any useful adjustment: clothing, pace, route,\nvisibility measures, shelter, timing, or another practical\nchange.\n5.\nContinue only once the crew knows what it is doing\ndifferently.\nTips\n–\nDo not run a complete hazard inventory.\n–\nFocus on changes that affect actual decisions.\n–\nAdjust before participants become substantially cold, wet,\n\noverheated, or unable to see properly where possible.\n–\nGround conditions can matter as much as weather.\n–\nIf the consequences are unclear, use #12 Pause, Then\n\nDecide.\nOrigin\nCrewTactics\nRelated Cards\n#5 Know the Way Out\n#9 Name the Hazard\n#12 Pause, Then Decide\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-04",
+      "hook": "The plan was made for different conditions.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Rain, heat, cold, wind, darkness, ice, poor visibility, worsening surfaces"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Natural transition points"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Longer sessions and changeable weather"
+        }
+      ],
+      "steps": [
+        "Stop or slow somewhere sensible.",
+        "Ask: \"What has changed enough to affect the session?\"",
+        "Identify what that change means for the next part of the session.",
+        "Choose any useful adjustment: clothing, pace, route, visibility measures, shelter, timing, or another practical change.",
+        "Continue only once the crew knows what it is doing differently."
+      ],
+      "tips": [
+        "Adjust before participants become substantially cold, wet, overheated, or unable to see properly where possible."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-5",
@@ -1364,7 +2358,37 @@ const CARDS = [
         "title": "Call for Help"
       }
     ],
-    "transcript": "‹\n5 / 16\n›\n×\n#5 Know the Way Out\nSAFEGUARD   3–5 MIN\n“If continuing stops making sense, what are our\noptions?”\nIntroduction\nA route can become harder to change once the crew commits\nto a long section, remote stretch, difficult terrain, or limited\ntransport area.\nBefore that happens, identify realistic alternatives.\nWhen To Use\n–\nBefore: A long section with few easy exits.\n–\nBest with: Unfamiliar routes, bad weather, limited daylight.\n–\nGood for: Routes where transport, shelter, or shortcuts are\n\nunevenly available.\nSteps\n1.\nBefore entering the section, look at the route ahead.\n2.\nIdentify at least one realistic option if the crew needs to\nchange the plan.\n3.\nThis might be a shorter route, transport connection,\nshelter, road access, or turning point.\n4.\nMake sure more than one person understands the basic\noption.\n5.\nContinue with the original route unless conditions later\njustify using the alternative.\nTips\n–\nThis is not a navigation exercise.\n–\nDo not create elaborate contingency plans for ordinary\n\nsessions.\n–\nAn exit option is only useful if it is realistically accessible.\n–\nConsider daylight, transport availability and current\n\nconditions.\n–\nKnowing an alternative does not mean the crew has to use\n\nit.\nOrigin\nCrewTactics\nRelated Cards\n#4 Conditions Changed\n#12 Pause, Then Decide\n#16 Call for Help\n← Swipe to navigate →"
+    "transcript": "‹\n5 / 16\n›\n×\n#5 Know the Way Out\nSAFEGUARD   3–5 MIN\n“If continuing stops making sense, what are our\noptions?”\nIntroduction\nA route can become harder to change once the crew commits\nto a long section, remote stretch, difficult terrain, or limited\ntransport area.\nBefore that happens, identify realistic alternatives.\nWhen To Use\n–\nBefore: A long section with few easy exits.\n–\nBest with: Unfamiliar routes, bad weather, limited daylight.\n–\nGood for: Routes where transport, shelter, or shortcuts are\n\nunevenly available.\nSteps\n1.\nBefore entering the section, look at the route ahead.\n2.\nIdentify at least one realistic option if the crew needs to\nchange the plan.\n3.\nThis might be a shorter route, transport connection,\nshelter, road access, or turning point.\n4.\nMake sure more than one person understands the basic\noption.\n5.\nContinue with the original route unless conditions later\njustify using the alternative.\nTips\n–\nThis is not a navigation exercise.\n–\nDo not create elaborate contingency plans for ordinary\n\nsessions.\n–\nAn exit option is only useful if it is realistically accessible.\n–\nConsider daylight, transport availability and current\n\nconditions.\n–\nKnowing an alternative does not mean the crew has to use\n\nit.\nOrigin\nCrewTactics\nRelated Cards\n#4 Conditions Changed\n#12 Pause, Then Decide\n#16 Call for Help\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-05",
+      "hook": "If continuing stops making sense, what are our options?",
+      "contexts": [
+        {
+          "label": "BEFORE",
+          "text": "A long section with few easy exits"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Unfamiliar routes, bad weather, limited daylight"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Routes where transport, shelter, or shortcuts are unevenly available"
+        }
+      ],
+      "steps": [
+        "Before entering the section, look at the route ahead.",
+        "Identify at least one realistic option if the crew needs to change the plan.",
+        "This might be a shorter route, transport connection, shelter, road access, or turning point.",
+        "Make sure more than one person understands the basic option.",
+        "Continue with the original route unless conditions later justify using the alternative."
+      ],
+      "tips": [
+        "An exit option is only useful if it is realistically accessible.",
+        "Consider daylight, transport availability and current conditions."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-6",
@@ -1403,7 +2427,38 @@ const CARDS = [
         "title": "Pause, Then Decide"
       }
     ],
-    "transcript": "‹\n6 / 16\n›\n×\n#6 Something Changed\nSAFEGUARD   1–3 MIN\n“Different from twenty minutes ago matters.”\nIntroduction\nPeople do not always announce when they are beginning to\nstruggle.\nA change in pace, movement, communication or behaviour\ncan sometimes be the first useful signal that something\ndeserves attention.\nThe point is to notice and check — not diagnose.\nWhen To Use\n–\nTrigger: Someone is moving, communicating, or behaving\n\nnoticeably differently.\n–\nBest with: Longer or physically demanding sessions.\n–\nGood for: Conditions where fatigue accumulates gradually.\nSteps\n1.\nNotice the change rather than immediately interpreting it.\n2.\nCheck in simply: “You good, or do we need to change\nanything?”\n3.\nListen to the answer.\n4.\nIf nothing is wrong, continue.\n5.\nIf there is a developing problem, make the smallest\nsensible adaptation.\n6.\nCheck again later if appropriate.\nTips\n–\nNot every change means something is wrong.\n–\nAsk instead of guessing.\n–\nAvoid making someone the centre of attention\n\nunnecessarily.\n–\nUseful signals can include repeated slowing, changed\n\nmovement, unusual silence, poor recovery, or repeated\n\nequipment adjustment.\n–\nIf the situation continues to worsen, use #12 Pause, Then\n\nDecide.\nOrigin\nCrewTactics\nRelated Cards\n#8 Say It Early\n#10 Load Down\n#11 Pace Reset\n#12 Pause, Then Decide\n← Swipe to navigate →"
+    "transcript": "‹\n6 / 16\n›\n×\n#6 Something Changed\nSAFEGUARD   1–3 MIN\n“Different from twenty minutes ago matters.”\nIntroduction\nPeople do not always announce when they are beginning to\nstruggle.\nA change in pace, movement, communication or behaviour\ncan sometimes be the first useful signal that something\ndeserves attention.\nThe point is to notice and check — not diagnose.\nWhen To Use\n–\nTrigger: Someone is moving, communicating, or behaving\n\nnoticeably differently.\n–\nBest with: Longer or physically demanding sessions.\n–\nGood for: Conditions where fatigue accumulates gradually.\nSteps\n1.\nNotice the change rather than immediately interpreting it.\n2.\nCheck in simply: “You good, or do we need to change\nanything?”\n3.\nListen to the answer.\n4.\nIf nothing is wrong, continue.\n5.\nIf there is a developing problem, make the smallest\nsensible adaptation.\n6.\nCheck again later if appropriate.\nTips\n–\nNot every change means something is wrong.\n–\nAsk instead of guessing.\n–\nAvoid making someone the centre of attention\n\nunnecessarily.\n–\nUseful signals can include repeated slowing, changed\n\nmovement, unusual silence, poor recovery, or repeated\n\nequipment adjustment.\n–\nIf the situation continues to worsen, use #12 Pause, Then\n\nDecide.\nOrigin\nCrewTactics\nRelated Cards\n#8 Say It Early\n#10 Load Down\n#11 Pace Reset\n#12 Pause, Then Decide\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-06",
+      "hook": "Different from twenty minutes ago matters.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Someone is moving, communicating, or behaving noticeably differently"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Longer or physically demanding sessions"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Conditions where fatigue accumulates gradually"
+        }
+      ],
+      "steps": [
+        "Notice the change without immediately interpreting it.",
+        "Ask simply: \"You good, or do we need to change anything?\"",
+        "Listen to the answer.",
+        "Continue if nothing is wrong; otherwise make the smallest sensible adaptation.",
+        "Check again later if appropriate."
+      ],
+      "tips": [
+        "Not every change means something is wrong.",
+        "Avoid making someone the centre of attention unnecessarily.",
+        "If the situation continues to worsen, use SAFE-12 Pause, Then Decide."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-7",
@@ -1437,7 +2492,37 @@ const CARDS = [
         "title": "Last Seen"
       }
     ],
-    "transcript": "‹\n7 / 16\n›\n×\n#7 Watch the Back\nSAFEGUARD   EMBEDDED\n“The crew does not end with the people at the front.”\nIntroduction\nGroups naturally stretch when pace, terrain, crossings and\nfitness levels vary.\nSomeone should periodically know what is happening at the\nrear so a growing gap becomes visible before a participant is\ncompletely separated.\nWhen To Use\n–\nBest with: Medium and large groups.\n–\nEspecially useful: Trails, darkness, crowds, junctions,\n\nvariable pace.\n–\nTrigger: The leader cannot easily see the whole crew.\nSteps\n1.\nMake sure someone has awareness of the rear of the\ngroup.\n2.\nWhile moving, periodically confirm that the group remains\nvisually connected.\n3.\nIf the rear starts falling far enough behind that separation\ncould become a problem, say so early.\n4.\nRegroup or adjust pace before the gap becomes a\nseparation.\n5.\nRotate the responsibility on longer sessions where useful.\nTips\n–\nThis is awareness, not a permanent job for the slowest\n\nparticipant.\n–\nThe person watching the rear should not have to choose\n\nbetween staying with somebody and informing the rest of\n\nthe group.\n–\nDo not demand tight formation where the environment\n\nmakes that awkward or unsafe.\n–\nBusy crossings and junctions deserve extra attention.\n–\nA repeated growing gap may indicate a pace problem, not a\n\ndiscipline problem.\nOrigin\nCrewTactics\nRelated Cards\n#11 Pace Reset\n#13 Regroup Means Regroup\n#14 Last Seen\n← Swipe to navigate →"
+    "transcript": "‹\n7 / 16\n›\n×\n#7 Watch the Back\nSAFEGUARD   EMBEDDED\n“The crew does not end with the people at the front.”\nIntroduction\nGroups naturally stretch when pace, terrain, crossings and\nfitness levels vary.\nSomeone should periodically know what is happening at the\nrear so a growing gap becomes visible before a participant is\ncompletely separated.\nWhen To Use\n–\nBest with: Medium and large groups.\n–\nEspecially useful: Trails, darkness, crowds, junctions,\n\nvariable pace.\n–\nTrigger: The leader cannot easily see the whole crew.\nSteps\n1.\nMake sure someone has awareness of the rear of the\ngroup.\n2.\nWhile moving, periodically confirm that the group remains\nvisually connected.\n3.\nIf the rear starts falling far enough behind that separation\ncould become a problem, say so early.\n4.\nRegroup or adjust pace before the gap becomes a\nseparation.\n5.\nRotate the responsibility on longer sessions where useful.\nTips\n–\nThis is awareness, not a permanent job for the slowest\n\nparticipant.\n–\nThe person watching the rear should not have to choose\n\nbetween staying with somebody and informing the rest of\n\nthe group.\n–\nDo not demand tight formation where the environment\n\nmakes that awkward or unsafe.\n–\nBusy crossings and junctions deserve extra attention.\n–\nA repeated growing gap may indicate a pace problem, not a\n\ndiscipline problem.\nOrigin\nCrewTactics\nRelated Cards\n#11 Pace Reset\n#13 Regroup Means Regroup\n#14 Last Seen\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-07",
+      "hook": "The crew does not end with the people at the front.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "The leader cannot easily see the whole crew"
+        },
+        {
+          "label": "USE WHEN",
+          "text": "Trails, darkness, crowds, junctions, variable pace"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Medium and large groups"
+        }
+      ],
+      "steps": [
+        "Make sure someone has awareness of the rear of the group.",
+        "While moving, periodically confirm that the group remains visually connected.",
+        "If the rear starts falling far enough behind that separation could become a problem, say so early.",
+        "Regroup or adjust pace before the gap becomes a separation.",
+        "Rotate the responsibility on longer sessions where useful."
+      ],
+      "tips": [
+        "This is awareness, not a permanent job for the slowest participant.",
+        "The person watching the rear should not have to choose between staying with somebody and informing the rest of the group."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0; clipped tip restored from digital SVG"
+    }
   },
   {
     "id": "safeguard-8",
@@ -1471,7 +2556,36 @@ const CARDS = [
         "title": "Something Changed"
       }
     ],
-    "transcript": "‹\n8 / 16\n›\n×\n#8 Say It Early\nSAFEGUARD   1–2 MIN\n“Tell us while it is easy to fix.”\nIntroduction\nPeople often wait before mentioning a problem because it\nseems too small, they do not want to slow the group, or they\nexpect it to disappear.\nSafeguard works better when useful information arrives early.\nWhen To Use\n–\nBest with: New crews and unfamiliar participants.\n–\nGood for: Longer sessions and physically demanding\n\nconditions.\n–\nRepeat when: Participants are clearly reluctant to speak up.\nSteps\n1.\nAt the start or an early regroup, explain the expectation\nplainly: “If something starts becoming a problem, say it\nearly.”\n2.\nGive simple examples: rubbing, cold, unusual fatigue,\npace, load, footwear, or feeling unwell.\n3.\nAt an early stop, ask: “Anything starting to become a\nproblem?”\n4.\nRespond in a way that matches the problem.\n5.\nReinforce the behaviour later when somebody reports\nsomething usefully early.\nTips\n–\nParticipants do not owe the group private medical details.\n–\nReporting a problem should not automatically end\n\nsomeone’s session.\n–\nThank useful reporting without making it dramatic.\n–\nDo not reward silence or treat pushing through everything\n\nas the standard.\n–\nThe leader should model the same behaviour.\nOrigin\nCrewTactics\nRelated Cards\n#1 Before We Move\n#3 Fix It Small\n#6 Something Changed\n← Swipe to navigate →"
+    "transcript": "‹\n8 / 16\n›\n×\n#8 Say It Early\nSAFEGUARD   1–2 MIN\n“Tell us while it is easy to fix.”\nIntroduction\nPeople often wait before mentioning a problem because it\nseems too small, they do not want to slow the group, or they\nexpect it to disappear.\nSafeguard works better when useful information arrives early.\nWhen To Use\n–\nBest with: New crews and unfamiliar participants.\n–\nGood for: Longer sessions and physically demanding\n\nconditions.\n–\nRepeat when: Participants are clearly reluctant to speak up.\nSteps\n1.\nAt the start or an early regroup, explain the expectation\nplainly: “If something starts becoming a problem, say it\nearly.”\n2.\nGive simple examples: rubbing, cold, unusual fatigue,\npace, load, footwear, or feeling unwell.\n3.\nAt an early stop, ask: “Anything starting to become a\nproblem?”\n4.\nRespond in a way that matches the problem.\n5.\nReinforce the behaviour later when somebody reports\nsomething usefully early.\nTips\n–\nParticipants do not owe the group private medical details.\n–\nReporting a problem should not automatically end\n\nsomeone’s session.\n–\nThank useful reporting without making it dramatic.\n–\nDo not reward silence or treat pushing through everything\n\nas the standard.\n–\nThe leader should model the same behaviour.\nOrigin\nCrewTactics\nRelated Cards\n#1 Before We Move\n#3 Fix It Small\n#6 Something Changed\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-08",
+      "hook": "Tell us while it is easy to fix.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "New crews and unfamiliar participants"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Longer sessions and physically demanding conditions"
+        },
+        {
+          "label": "USE WHEN",
+          "text": "Participants are clearly reluctant to speak up"
+        }
+      ],
+      "steps": [
+        "At the start or an early regroup, say: \"If something starts becoming a problem, say it early.\"",
+        "Give simple examples: rubbing, cold, unusual fatigue, pace, load, footwear, or feeling unwell.",
+        "At an early stop, ask: \"Anything starting to become a problem?\"",
+        "Respond in a way that matches the problem.",
+        "Reinforce the behaviour later when somebody reports something usefully early."
+      ],
+      "tips": [
+        "Participants do not owe the group private medical details."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-9",
@@ -1505,7 +2619,37 @@ const CARDS = [
         "title": "Regroup Means Regroup"
       }
     ],
-    "transcript": "‹\n9 / 16\n›\n×\n#9 Name the Hazard\nSAFEGUARD   EMBEDDED\n“See it. Say it. Adjust.”\nIntroduction\nThe leader cannot see everything.\nAny crew member who notices something relevant should be\nable to communicate it quickly enough for the group to\nrespond.\nNo special terminology is required.\nWhen To Use\n–\nBest with: Urban movement, trails, poor visibility, busy\n\nshared paths.\n–\nGood for: Building distributed situational awareness.\n–\nExamples: Ice, bikes, traffic, low branches, broken ground,\n\nslippery surfaces.\nSteps\n1.\nExplain that anyone may call out a relevant hazard.\n2.\nUse plain words: “Bike behind.” “Ice left.” “Cars turning.”\n3.\nGive enough information for people to understand where\nthe problem is.\n4.\nThe group adjusts movement as needed.\n5.\nContinue without stopping unless the hazard actually\nrequires it.\nTips\n–\nKeep calls short and specific.\n–\nDo not create unnecessary codes or terminology.\n–\nAvoid shouting every minor inconvenience.\n–\nA useful call gives other people time to act.\n–\nParticipants remain responsible for looking where they are\n\ngoing.\nOrigin\nCrewTactics\nRelated Cards\n#4 Conditions Changed\n#7 Watch the Back\n#13 Regroup Means Regroup\n← Swipe to navigate →"
+    "transcript": "‹\n9 / 16\n›\n×\n#9 Name the Hazard\nSAFEGUARD   EMBEDDED\n“See it. Say it. Adjust.”\nIntroduction\nThe leader cannot see everything.\nAny crew member who notices something relevant should be\nable to communicate it quickly enough for the group to\nrespond.\nNo special terminology is required.\nWhen To Use\n–\nBest with: Urban movement, trails, poor visibility, busy\n\nshared paths.\n–\nGood for: Building distributed situational awareness.\n–\nExamples: Ice, bikes, traffic, low branches, broken ground,\n\nslippery surfaces.\nSteps\n1.\nExplain that anyone may call out a relevant hazard.\n2.\nUse plain words: “Bike behind.” “Ice left.” “Cars turning.”\n3.\nGive enough information for people to understand where\nthe problem is.\n4.\nThe group adjusts movement as needed.\n5.\nContinue without stopping unless the hazard actually\nrequires it.\nTips\n–\nKeep calls short and specific.\n–\nDo not create unnecessary codes or terminology.\n–\nAvoid shouting every minor inconvenience.\n–\nA useful call gives other people time to act.\n–\nParticipants remain responsible for looking where they are\n\ngoing.\nOrigin\nCrewTactics\nRelated Cards\n#4 Conditions Changed\n#7 Watch the Back\n#13 Regroup Means Regroup\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-09",
+      "hook": "See it. Say it. Adjust.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "Urban movement, trails, poor visibility, busy shared paths"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Building distributed situational awareness"
+        },
+        {
+          "label": "EXAMPLES",
+          "text": "Ice, bikes, traffic, low branches, broken ground, slippery surfaces"
+        }
+      ],
+      "steps": [
+        "Explain that anyone may call out a relevant hazard.",
+        "Use plain words: \"Bike behind.\" \"Ice left.\" \"Cars turning.\"",
+        "Give enough information for people to understand where the problem is.",
+        "The group adjusts movement as needed.",
+        "Continue without stopping unless the hazard actually requires it."
+      ],
+      "tips": [
+        "Keep calls short and specific.",
+        "Participants remain responsible for looking where they are going."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-10",
@@ -1544,7 +2688,38 @@ const CARDS = [
         "title": "Pause, Then Decide"
       }
     ],
-    "transcript": "‹\n10 / 16\n›\n×\n#10 Load Down\nSAFEGUARD   3–6 MIN\n“Change the load before the load changes the person.”\nIntroduction\nSometimes adjusting a ruck is not enough.\nIf weight is contributing to worsening discomfort, movement\nproblems or inability to maintain a reasonable pace, reducing\nor redistributing it can keep the participant and crew moving\neffectively.\nWhen To Use\n–\nTrigger: Load is clearly contributing to a developing\n\nproblem.\n–\nAfter: Basic pack adjustment has not solved it.\n–\nGood for: Long sessions, unexpected fatigue, difficult\n\nconditions.\nSteps\n1.\nStop somewhere sensible.\n2.\nCheck whether fit or load position can be corrected first.\n3.\nIf the problem remains, reduce or redistribute some\nweight.\n4.\nIf another participant takes additional weight, make sure\nthe new load is reasonable for them too.\n5.\nResume at an appropriate pace.\n6.\nRecheck after several minutes.\nTips\n–\nDo not move a problem from one person to another.\n–\nLoad reduction is an adaptation, not a punishment or\n\nfailure.\n–\nAvoid competitive pressure around who carries the most.\n–\nIf reducing load does not solve the underlying problem,\n\nreconsider continuing.\n–\nPersistent or worsening symptoms require more than\n\nrepeatedly changing the pack.\nOrigin\nCrewTactics\nRelated Cards\n#2 Load Check\n#6 Something Changed\n#11 Pace Reset\n#12 Pause, Then Decide\n← Swipe to navigate →"
+    "transcript": "‹\n10 / 16\n›\n×\n#10 Load Down\nSAFEGUARD   3–6 MIN\n“Change the load before the load changes the person.”\nIntroduction\nSometimes adjusting a ruck is not enough.\nIf weight is contributing to worsening discomfort, movement\nproblems or inability to maintain a reasonable pace, reducing\nor redistributing it can keep the participant and crew moving\neffectively.\nWhen To Use\n–\nTrigger: Load is clearly contributing to a developing\n\nproblem.\n–\nAfter: Basic pack adjustment has not solved it.\n–\nGood for: Long sessions, unexpected fatigue, difficult\n\nconditions.\nSteps\n1.\nStop somewhere sensible.\n2.\nCheck whether fit or load position can be corrected first.\n3.\nIf the problem remains, reduce or redistribute some\nweight.\n4.\nIf another participant takes additional weight, make sure\nthe new load is reasonable for them too.\n5.\nResume at an appropriate pace.\n6.\nRecheck after several minutes.\nTips\n–\nDo not move a problem from one person to another.\n–\nLoad reduction is an adaptation, not a punishment or\n\nfailure.\n–\nAvoid competitive pressure around who carries the most.\n–\nIf reducing load does not solve the underlying problem,\n\nreconsider continuing.\n–\nPersistent or worsening symptoms require more than\n\nrepeatedly changing the pack.\nOrigin\nCrewTactics\nRelated Cards\n#2 Load Check\n#6 Something Changed\n#11 Pace Reset\n#12 Pause, Then Decide\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-10",
+      "hook": "Change the load before the load changes the person.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Load is clearly contributing to a developing problem"
+        },
+        {
+          "label": "AFTER",
+          "text": "Basic pack adjustment has not solved it"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Long sessions, unexpected fatigue, difficult conditions"
+        }
+      ],
+      "steps": [
+        "Stop somewhere sensible.",
+        "Check whether fit or load position can be corrected first.",
+        "If the problem remains, reduce or redistribute some weight.",
+        "Make sure any new load is reasonable for the person taking it.",
+        "Resume at an appropriate pace and recheck after several minutes."
+      ],
+      "tips": [
+        "Do not move a problem from one person to another.",
+        "If reducing load does not solve the underlying problem, reconsider continuing.",
+        "Persistent or worsening symptoms require more than repeatedly changing the pack."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-11",
@@ -1583,7 +2758,38 @@ const CARDS = [
         "title": "Pause, Then Decide"
       }
     ],
-    "transcript": "‹\n11 / 16\n›\n×\n#11 Pace Reset\nSAFEGUARD   2–4 MIN\n“If the crew cannot sustain the pace, it is the wrong\npace.”\nIntroduction\nA pace that works for the front of the group may not work for\nthe group.\nRepeated gaps, poor recovery, visible strain or someone\nconstantly having to catch up are useful signals that the\ncurrent pace needs reconsideration.\nWhen To Use\n–\nTrigger: Repeated gaps or repeated catch-up effort.\n–\nGood for: Mixed fitness levels, hills, difficult terrain, heat.\n–\nAvoid: Waiting until someone is completely detached from\n\nthe group.\nSteps\n1.\nRegroup somewhere sensible.\n2.\nIdentify whether the current pace is creating the problem.\n3.\nSet a clearly slower pace for the next section.\n4.\nStart together.\n5.\nObserve whether gaps and recovery improve.\n6.\nAdjust again if necessary.\nTips\n–\nDo not single someone out publicly unless necessary.\n–\nTerrain can change the right pace quickly.\n–\nA slower pace may reduce repeated catch-up effort and\n\nstop-start movement.\n–\nDo not use speed as a test of whether somebody is “really”\n\nstruggling.\n–\nIf slowing down does not solve the problem, look at load,\n\nroute or participant condition.\nOrigin\nCrewTactics\nRelated Cards\n#6 Something Changed\n#7 Watch the Back\n#10 Load Down\n#12 Pause, Then Decide\n← Swipe to navigate →"
+    "transcript": "‹\n11 / 16\n›\n×\n#11 Pace Reset\nSAFEGUARD   2–4 MIN\n“If the crew cannot sustain the pace, it is the wrong\npace.”\nIntroduction\nA pace that works for the front of the group may not work for\nthe group.\nRepeated gaps, poor recovery, visible strain or someone\nconstantly having to catch up are useful signals that the\ncurrent pace needs reconsideration.\nWhen To Use\n–\nTrigger: Repeated gaps or repeated catch-up effort.\n–\nGood for: Mixed fitness levels, hills, difficult terrain, heat.\n–\nAvoid: Waiting until someone is completely detached from\n\nthe group.\nSteps\n1.\nRegroup somewhere sensible.\n2.\nIdentify whether the current pace is creating the problem.\n3.\nSet a clearly slower pace for the next section.\n4.\nStart together.\n5.\nObserve whether gaps and recovery improve.\n6.\nAdjust again if necessary.\nTips\n–\nDo not single someone out publicly unless necessary.\n–\nTerrain can change the right pace quickly.\n–\nA slower pace may reduce repeated catch-up effort and\n\nstop-start movement.\n–\nDo not use speed as a test of whether somebody is “really”\n\nstruggling.\n–\nIf slowing down does not solve the problem, look at load,\n\nroute or participant condition.\nOrigin\nCrewTactics\nRelated Cards\n#6 Something Changed\n#7 Watch the Back\n#10 Load Down\n#12 Pause, Then Decide\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-11",
+      "hook": "If the crew cannot sustain the pace, it is the wrong pace.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Repeated gaps or repeated catch-up effort"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Mixed fitness levels, hills, difficult terrain, heat"
+        },
+        {
+          "label": "AVOID",
+          "text": "Waiting until someone is completely detached from the group"
+        }
+      ],
+      "steps": [
+        "Regroup somewhere sensible.",
+        "Identify whether the current pace is creating the problem.",
+        "Set a clearly slower pace for the next section.",
+        "Start together.",
+        "Check whether gaps and recovery improve; adjust again if necessary."
+      ],
+      "tips": [
+        "Do not single someone out publicly unless necessary.",
+        "Do not use speed as a test of whether somebody is \"really\" struggling.",
+        "If slowing down does not solve the problem, look at load, route or participant condition."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-12",
@@ -1622,7 +2828,37 @@ const CARDS = [
         "title": "Pace Reset"
       }
     ],
-    "transcript": "‹\n12 / 16\n›\n×\n#12 Pause, Then Decide\nSAFEGUARD   2–5 MIN\n“Continuing is a decision too.”\nIntroduction\nGroups can continue with an original plan simply because\nthey have already started it.\nWhen something meaningful changes, stop long enough to\ndecide whether the original plan still makes sense.\nWhen To Use\n–\nTrigger: Worsening condition, participant problem, route\n\nissue, time loss, weather change.\n–\nBest with: Situations where several adaptations are\n\npossible.\n–\nGood for: Preventing automatic continuation.\nSteps\n1.\nStop in a sensible place.\n2.\nState what has changed.\n3.\nAsk: “What happens if we continue exactly as we are?”\n4.\nChoose the simplest reasonable option: continue; modify;\nreduce load; slow down; shorten; turn around; stop.\n5.\nTell the crew what is changing.\n6.\nReassess if conditions continue to develop.\nTips\n–\nDo not turn this into a formal risk matrix.\n–\nUse the information you actually have.\n–\nChanging the plan is not automatically the cautious option;\n\nsometimes continuing after a small adjustment is\n\nreasonable.\n–\nWorsening or potentially serious conditions justify a lower\n\nthreshold for stopping and seeking appropriate help.\n–\nDo not continue just because you have already come this\n\nfar. Distance already completed does not make the next\n\nsection safer.\nOrigin\nCrewTactics\nRelated Cards\n#4 Conditions Changed\n#5 Know the Way Out\n#10 Load Down\n#11 Pace Reset\n← Swipe to navigate →"
+    "transcript": "‹\n12 / 16\n›\n×\n#12 Pause, Then Decide\nSAFEGUARD   2–5 MIN\n“Continuing is a decision too.”\nIntroduction\nGroups can continue with an original plan simply because\nthey have already started it.\nWhen something meaningful changes, stop long enough to\ndecide whether the original plan still makes sense.\nWhen To Use\n–\nTrigger: Worsening condition, participant problem, route\n\nissue, time loss, weather change.\n–\nBest with: Situations where several adaptations are\n\npossible.\n–\nGood for: Preventing automatic continuation.\nSteps\n1.\nStop in a sensible place.\n2.\nState what has changed.\n3.\nAsk: “What happens if we continue exactly as we are?”\n4.\nChoose the simplest reasonable option: continue; modify;\nreduce load; slow down; shorten; turn around; stop.\n5.\nTell the crew what is changing.\n6.\nReassess if conditions continue to develop.\nTips\n–\nDo not turn this into a formal risk matrix.\n–\nUse the information you actually have.\n–\nChanging the plan is not automatically the cautious option;\n\nsometimes continuing after a small adjustment is\n\nreasonable.\n–\nWorsening or potentially serious conditions justify a lower\n\nthreshold for stopping and seeking appropriate help.\n–\nDo not continue just because you have already come this\n\nfar. Distance already completed does not make the next\n\nsection safer.\nOrigin\nCrewTactics\nRelated Cards\n#4 Conditions Changed\n#5 Know the Way Out\n#10 Load Down\n#11 Pace Reset\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-12",
+      "hook": "Continuing is a decision too.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Worsening condition, participant problem, route issue, time loss, weather change"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Situations where several adaptations are possible"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Preventing automatic continuation"
+        }
+      ],
+      "steps": [
+        "Stop in a sensible place.",
+        "State what has changed.",
+        "Ask: \"What happens if we continue exactly as we are?\"",
+        "Choose the simplest reasonable option: continue, modify, slow, shorten, turn around or stop.",
+        "Tell the crew what is changing and reassess if conditions keep developing."
+      ],
+      "tips": [
+        "Worsening or potentially serious conditions justify a lower threshold for stopping and seeking appropriate help.",
+        "Do not continue just because you have already come this far. Distance already completed does not make the next section safer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0; clipped tip restored from digital SVG"
+    }
   },
   {
     "id": "safeguard-13",
@@ -1656,7 +2892,37 @@ const CARDS = [
         "title": "Last Seen"
       }
     ],
-    "transcript": "‹\n13 / 16\n›\n×\n#13 Regroup Means Regroup\nSAFEGUARD   30 SEC–2 MIN\n“Do not leave until the crew is here.”\nIntroduction\nPeople are often separated at the exact moment the group\nbelieves it has regrouped.\nA simple habit prevents somebody being left behind at\njunctions, crossings, stops, gates, toilets, shops or transport\npoints.\nWhen To Use\n–\nBest with: Almost every group session.\n–\nEspecially useful: Large groups, urban routes, crowded\n\nareas.\n–\nTrigger: Any stop after the crew has stretched out.\nSteps\n1.\nFirst arrivals stop somewhere that does not obstruct\ntraffic or other users.\n2.\nWait for the full crew.\n3.\nMake sure everyone is there before moving again.\n4.\nIf somebody is missing, establish who before anybody\nsimply assumes where they are.\n5.\nMove only once everyone is there, or the missing person’s\nlocation and situation are known and the crew has\ndeliberately decided how to proceed.\nTips\n–\nDo not regroup in a dangerous place simply because it is\n\nconvenient.\n–\nLarge crews may use a quick count if visual recognition is\n\ndifficult.\n–\nCrossings and junctions deserve particular attention.\n–\nThe last person through matters as much as the first.\n–\nAvoid repeatedly stopping immediately after the final\n\nparticipant catches up; give people a fair chance to recover.\nOrigin\nCrewTactics\nRelated Cards\n#7 Watch the Back\n#9 Name the Hazard\n#14 Last Seen\n← Swipe to navigate →"
+    "transcript": "‹\n13 / 16\n›\n×\n#13 Regroup Means Regroup\nSAFEGUARD   30 SEC–2 MIN\n“Do not leave until the crew is here.”\nIntroduction\nPeople are often separated at the exact moment the group\nbelieves it has regrouped.\nA simple habit prevents somebody being left behind at\njunctions, crossings, stops, gates, toilets, shops or transport\npoints.\nWhen To Use\n–\nBest with: Almost every group session.\n–\nEspecially useful: Large groups, urban routes, crowded\n\nareas.\n–\nTrigger: Any stop after the crew has stretched out.\nSteps\n1.\nFirst arrivals stop somewhere that does not obstruct\ntraffic or other users.\n2.\nWait for the full crew.\n3.\nMake sure everyone is there before moving again.\n4.\nIf somebody is missing, establish who before anybody\nsimply assumes where they are.\n5.\nMove only once everyone is there, or the missing person’s\nlocation and situation are known and the crew has\ndeliberately decided how to proceed.\nTips\n–\nDo not regroup in a dangerous place simply because it is\n\nconvenient.\n–\nLarge crews may use a quick count if visual recognition is\n\ndifficult.\n–\nCrossings and junctions deserve particular attention.\n–\nThe last person through matters as much as the first.\n–\nAvoid repeatedly stopping immediately after the final\n\nparticipant catches up; give people a fair chance to recover.\nOrigin\nCrewTactics\nRelated Cards\n#7 Watch the Back\n#9 Name the Hazard\n#14 Last Seen\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-13",
+      "hook": "Do not leave until the crew is here.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Any stop after the crew has stretched out"
+        },
+        {
+          "label": "USE WHEN",
+          "text": "Large groups, urban routes, crowded areas"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Almost every group session"
+        }
+      ],
+      "steps": [
+        "Stop in a place that does not obstruct traffic or other users.",
+        "Wait for the full crew.",
+        "Confirm everyone is there before moving again.",
+        "If someone is missing, establish who before assuming where they are.",
+        "Move only once everyone is present, or their situation is known and a deliberate plan is set."
+      ],
+      "tips": [
+        "Do not regroup in a dangerous place simply because it is convenient.",
+        "Avoid repeatedly stopping immediately after the final participant catches up; give people a fair chance to recover."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-14",
@@ -1690,7 +2956,37 @@ const CARDS = [
         "title": "Call for Help"
       }
     ],
-    "transcript": "‹\n14 / 16\n›\n×\n#14 Last Seen\nSAFEGUARD   5–8 MIN\n“Start with what you actually know.”\nIntroduction\nIf somebody is unexpectedly missing from the group, poor\ninformation quickly creates confusion.\nThis short scenario practises the first useful questions\nwithout turning the crew into a search-and-rescue team.\nWhen To Use\n–\nBest with: An occasional planned scenario.\n–\nGood for: Larger crews, unfamiliar routes, complex urban\n\nenvironments.\n–\nAvoid: Running it in a way that genuinely loses or scares a\n\nparticipant.\nSteps\n1.\nAt a safe stop, give the crew a hypothetical: “One\nparticipant is missing from the group.”\n2.\nIdentify exactly who is missing.\n3.\nEstablish where they were last seen, roughly when, and\nwhat was happening at the time.\n4.\nSeparate confirmed information from guesses.\n5.\nDecide the immediate sensible action for the situation:\ncontact them, check an obvious nearby location, remain in\nplace, or seek appropriate outside help.\n6.\nEnd the exercise before it becomes a search simulation.\nTips\n–\nDo not secretly hide a participant.\n–\nDo not send people wandering off alone as part of the\n\nexercise.\n–\n“I don’t know” is better than invented information.\n–\nActual urgency depends heavily on context.\n–\nThis card teaches initial information discipline, not\n\nlost-person search tactics.\nOrigin\nCrewTactics\nRelated Cards\n#7 Watch the Back\n#13 Regroup Means Regroup\n#16 Call for Help\n← Swipe to navigate →"
+    "transcript": "‹\n14 / 16\n›\n×\n#14 Last Seen\nSAFEGUARD   5–8 MIN\n“Start with what you actually know.”\nIntroduction\nIf somebody is unexpectedly missing from the group, poor\ninformation quickly creates confusion.\nThis short scenario practises the first useful questions\nwithout turning the crew into a search-and-rescue team.\nWhen To Use\n–\nBest with: An occasional planned scenario.\n–\nGood for: Larger crews, unfamiliar routes, complex urban\n\nenvironments.\n–\nAvoid: Running it in a way that genuinely loses or scares a\n\nparticipant.\nSteps\n1.\nAt a safe stop, give the crew a hypothetical: “One\nparticipant is missing from the group.”\n2.\nIdentify exactly who is missing.\n3.\nEstablish where they were last seen, roughly when, and\nwhat was happening at the time.\n4.\nSeparate confirmed information from guesses.\n5.\nDecide the immediate sensible action for the situation:\ncontact them, check an obvious nearby location, remain in\nplace, or seek appropriate outside help.\n6.\nEnd the exercise before it becomes a search simulation.\nTips\n–\nDo not secretly hide a participant.\n–\nDo not send people wandering off alone as part of the\n\nexercise.\n–\n“I don’t know” is better than invented information.\n–\nActual urgency depends heavily on context.\n–\nThis card teaches initial information discipline, not\n\nlost-person search tactics.\nOrigin\nCrewTactics\nRelated Cards\n#7 Watch the Back\n#13 Regroup Means Regroup\n#16 Call for Help\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-14",
+      "hook": "Start with what you actually know.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "An occasional planned scenario"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Larger crews, unfamiliar routes, complex urban environments"
+        },
+        {
+          "label": "AVOID",
+          "text": "Running it in a way that genuinely loses or scares a participant"
+        }
+      ],
+      "steps": [
+        "At a safe stop, give the hypothetical and identify exactly who is missing.",
+        "Establish where they were last seen, roughly when, and what was happening.",
+        "Separate confirmed information from guesses.",
+        "Choose the immediate sensible action: contact them, check nearby, remain in place, or seek help.",
+        "End the exercise before it becomes a search simulation."
+      ],
+      "tips": [
+        "Do not secretly hide a participant.",
+        "Do not send people wandering off alone as part of the exercise."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-15",
@@ -1724,7 +3020,37 @@ const CARDS = [
         "title": "Call for Help"
       }
     ],
-    "transcript": "‹\n15 / 16\n›\n×\n#15 Stop the Group\nSAFEGUARD   4–6 MIN\n“One problem should not create three more.”\nIntroduction\nWhen somebody suddenly needs attention, everyone tends to\nfocus on that person.\nMeanwhile the rest of the crew may still be standing in traffic,\nblocking a path, getting cold, spreading out, or becoming\nconfused.\nThis card practises managing the whole situation.\nWhen To Use\n–\nBest with: An occasional simple scenario.\n–\nGood for: Crew leaders and regular participants.\n–\nTrigger: One participant needs immediate attention or can\n\nno longer continue normally.\nSteps\n1.\nStop the crew.\n2.\nMove the group to the safest practical nearby position if\nthe current location creates another hazard.\n3.\nMake sure the participant who needs attention is not left\nalone unnecessarily.\n4.\nKeep the rest of the crew together and accounted for.\n5.\nDetermine whether the situation can be managed with a\nsimple adaptation or whether appropriate outside help is\nneeded.\n6.\nCommunicate what the rest of the crew should do next.\nTips\n–\nDo not crowd the participant.\n–\nDo not let everybody independently start solving the same\n\nproblem.\n–\nThe card does not teach first aid or diagnosis.\n–\nTraffic, weather and terrain still matter while attention is\n\nfocused elsewhere.\n–\nIf emergency help is needed, use #16 Call for Help.\nOrigin\nCrewTactics\nRelated Cards\n#12 Pause, Then Decide\n#13 Regroup Means Regroup\n#16 Call for Help\n← Swipe to navigate →"
+    "transcript": "‹\n15 / 16\n›\n×\n#15 Stop the Group\nSAFEGUARD   4–6 MIN\n“One problem should not create three more.”\nIntroduction\nWhen somebody suddenly needs attention, everyone tends to\nfocus on that person.\nMeanwhile the rest of the crew may still be standing in traffic,\nblocking a path, getting cold, spreading out, or becoming\nconfused.\nThis card practises managing the whole situation.\nWhen To Use\n–\nBest with: An occasional simple scenario.\n–\nGood for: Crew leaders and regular participants.\n–\nTrigger: One participant needs immediate attention or can\n\nno longer continue normally.\nSteps\n1.\nStop the crew.\n2.\nMove the group to the safest practical nearby position if\nthe current location creates another hazard.\n3.\nMake sure the participant who needs attention is not left\nalone unnecessarily.\n4.\nKeep the rest of the crew together and accounted for.\n5.\nDetermine whether the situation can be managed with a\nsimple adaptation or whether appropriate outside help is\nneeded.\n6.\nCommunicate what the rest of the crew should do next.\nTips\n–\nDo not crowd the participant.\n–\nDo not let everybody independently start solving the same\n\nproblem.\n–\nThe card does not teach first aid or diagnosis.\n–\nTraffic, weather and terrain still matter while attention is\n\nfocused elsewhere.\n–\nIf emergency help is needed, use #16 Call for Help.\nOrigin\nCrewTactics\nRelated Cards\n#12 Pause, Then Decide\n#13 Regroup Means Regroup\n#16 Call for Help\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-15",
+      "hook": "One problem should not create three more.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "One participant needs immediate attention or can no longer continue normally"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "An occasional simple scenario"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Crew leaders and regular participants"
+        }
+      ],
+      "steps": [
+        "Stop the crew.",
+        "Move everyone to the safest practical nearby position if the current location adds another hazard.",
+        "Keep the affected participant supported and the rest of the crew together and accounted for.",
+        "Decide whether a simple adaptation is enough or appropriate outside help is needed.",
+        "Tell the rest of the crew what to do next."
+      ],
+      "tips": [
+        "Do not crowd the participant.",
+        "Traffic, weather and terrain still matter while attention is focused elsewhere."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "safeguard-16",
@@ -1758,7 +3084,33 @@ const CARDS = [
         "title": "Stop the Group"
       }
     ],
-    "transcript": "‹\n16 / 16\n›\n×\n#16 Call for Help\nSAFEGUARD   5–8 MIN\n“Useful information gets help to the right place.”\nIntroduction\nCalling for outside assistance is easier when the caller can\nexplain what has happened and where the crew actually is.\nPractise clear emergency communication without diagnosing\nor treating anyone.\nWhen To Use\n–\nBest with: An occasional scenario.\n–\nGood for: Unfamiliar routes, parks, woodland and mixed\n\nurban/outdoor areas.\n–\nImportant: In a real emergency, call the appropriate local\n\nemergency service immediately rather than delaying to run\n\nthe card.\nSteps\n1.\nGive the crew a simple hypothetical situation requiring\noutside help.\n2.\nOne participant acts as the caller.\n3.\nGive: what happened; location; number of people involved;\nimmediate hazards; callback details.\n4.\nGive a usable location: street name, junction, landmark,\nmap position, coordinates, trail marker, or another reliable\nreference.\n5.\nAnswer questions clearly and avoid guessing.\n6.\nFollow instructions from the actual emergency service in a\nreal incident.\nTips\n–\nDescribe what can be observed rather than inventing a\n\ndiagnosis.\n–\nA phone map may give a better location than a vague place\n\nname.\n–\nIf practical and safe, one person can meet responders at a\n\nclear nearby access point and guide them to the group.\n–\nKeep the participant and crew managed during the call.\n–\nKnow the local emergency numbers and procedures where\n\nyou operate.\nOrigin\nCrewTactics\nRelated Cards\n#5 Know the Way Out\n#14 Last Seen\n#15 Stop the Group\n← Swipe to navigate →"
+    "transcript": "‹\n16 / 16\n›\n×\n#16 Call for Help\nSAFEGUARD   5–8 MIN\n“Useful information gets help to the right place.”\nIntroduction\nCalling for outside assistance is easier when the caller can\nexplain what has happened and where the crew actually is.\nPractise clear emergency communication without diagnosing\nor treating anyone.\nWhen To Use\n–\nBest with: An occasional scenario.\n–\nGood for: Unfamiliar routes, parks, woodland and mixed\n\nurban/outdoor areas.\n–\nImportant: In a real emergency, call the appropriate local\n\nemergency service immediately rather than delaying to run\n\nthe card.\nSteps\n1.\nGive the crew a simple hypothetical situation requiring\noutside help.\n2.\nOne participant acts as the caller.\n3.\nGive: what happened; location; number of people involved;\nimmediate hazards; callback details.\n4.\nGive a usable location: street name, junction, landmark,\nmap position, coordinates, trail marker, or another reliable\nreference.\n5.\nAnswer questions clearly and avoid guessing.\n6.\nFollow instructions from the actual emergency service in a\nreal incident.\nTips\n–\nDescribe what can be observed rather than inventing a\n\ndiagnosis.\n–\nA phone map may give a better location than a vague place\n\nname.\n–\nIf practical and safe, one person can meet responders at a\n\nclear nearby access point and guide them to the group.\n–\nKeep the participant and crew managed during the call.\n–\nKnow the local emergency numbers and procedures where\n\nyou operate.\nOrigin\nCrewTactics\nRelated Cards\n#5 Know the Way Out\n#14 Last Seen\n#15 Stop the Group\n← Swipe to navigate →",
+    "print": {
+      "id": "SAFE-16",
+      "hook": "Useful information gets help to the right place.",
+      "contexts": [
+        {
+          "label": "IMPORTANT",
+          "text": "In a real emergency, call the appropriate local emergency service immediately. Do not delay to use this card. BEST WITH An occasional scenario"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Unfamiliar routes, parks, woodland and mixed urban/ outdoor areas"
+        }
+      ],
+      "steps": [
+        "Give the crew a simple hypothetical situation requiring outside help.",
+        "One participant acts as the caller.",
+        "Give key facts: what happened, people involved, hazards, callback details and a usable location.",
+        "Answer questions clearly and avoid guessing.",
+        "In a real incident, follow instructions from the emergency service."
+      ],
+      "tips": [
+        "Describe what can be observed rather than inventing a diagnosis.",
+        "If practical and safe, one person can meet responders at a clear nearby access point and guide them to the group."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0; clipped tip restored from digital SVG"
+    }
   },
   {
     "id": "movement-1",
@@ -1791,7 +3143,32 @@ const CARDS = [
         "number": 7,
         "title": "Compress and Expand"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-01",
+      "hook": "Stay connected without turning every gap into a stop.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "The group keeps stretching out"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Normal or longer sections with mixed walking speeds"
+        }
+      ],
+      "steps": [
+        "Choose a suitable segment and set the goal: stay connected without stopping to regroup.",
+        "The front adjusts pace as soon as meaningful gaps appear.",
+        "Anyone can call for an easier pace; do not wait for someone to fall well behind.",
+        "Finish the segment as one moving group."
+      ],
+      "tips": [
+        "The fastest sustainable pace is not automatically the right pace.",
+        "Shorten the segment for a new crew."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-2",
@@ -1824,7 +3201,33 @@ const CARDS = [
         "number": 4,
         "title": "Steady Climb"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-02",
+      "hook": "Set a pace the crew can actually use.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "A steady route where pacing matters"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Sharing responsibility for group movement"
+        }
+      ],
+      "steps": [
+        "Choose a suitable section and turn length.",
+        "One participant moves to the front and sets the pace.",
+        "They check whether the crew stays connected and adjust when needed.",
+        "After a few minutes, another participant takes over.",
+        "Continue through several pace setters."
+      ],
+      "tips": [
+        "Three to five minutes per turn is usually enough.",
+        "The pace setter may deliberately slow down or speed up."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-3",
@@ -1857,7 +3260,33 @@ const CARDS = [
         "number": 14,
         "title": "Route Choice"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-03",
+      "hook": "How close can you get without checking?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "People rely heavily on devices"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "A known or measurable route segment"
+        }
+      ],
+      "steps": [
+        "Choose either a time target or a distance target.",
+        "Participants check the starting point, then put devices away.",
+        "Move at a normal sustainable pace.",
+        "Participants indicate when they think the target has been reached.",
+        "Check the actual result and compare."
+      ],
+      "tips": [
+        "Do not let participants use someone else's watch.",
+        "Use time or distance, not both at once."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-4",
@@ -1890,7 +3319,33 @@ const CARDS = [
         "number": 15,
         "title": "Strong Finish"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-04",
+      "hook": "Climb without spending everything in the first minute.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "The crew tends to surge and then stop"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "A suitable hill or stair section"
+        }
+      ],
+      "steps": [
+        "Choose a climb that fits the crew.",
+        "Set the goal: steady movement, not maximum speed.",
+        "Start conservatively and adjust before gaps grow.",
+        "Keep communication possible as effort rises.",
+        "Slow down, pause or adapt if the crew needs it."
+      ],
+      "tips": [
+        "On stairs, leave enough room for secure footing.",
+        "Short climbs work well for newer participants."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-5",
@@ -1923,7 +3378,32 @@ const CARDS = [
         "number": 8,
         "title": "Load Share"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-05",
+      "hook": "Walk with someone, not just beside them.",
+      "contexts": [
+        {
+          "label": "AFTER",
+          "text": "A normal warm-up period"
+        },
+        {
+          "label": "USE WHEN",
+          "text": "People naturally split into fixed speed groups"
+        }
+      ],
+      "steps": [
+        "Form pairs.",
+        "Each pair agrees on a pace both can sustain.",
+        "Walk together for several minutes without one person drifting ahead.",
+        "Change partners and repeat with the new person."
+      ],
+      "tips": [
+        "Do not pair people as \"strong\" and \"weak.\"",
+        "Matching pace does not mean the slower person must speed up."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-6",
@@ -1956,7 +3436,32 @@ const CARDS = [
         "number": 1,
         "title": "Close the Gap"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-06",
+      "hook": "Change shape when the route changes.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "People block paths or lose contact during transitions"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Mixed urban routes"
+        }
+      ],
+      "steps": [
+        "Explain three arrangements: normal group, pairs and single file.",
+        "Start moving normally.",
+        "As the route changes, identify which arrangement fits best.",
+        "Change while moving where practical, then keep adapting as conditions change."
+      ],
+      "tips": [
+        "Use ordinary language, not formation jargon.",
+        "Let the route drive the change."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-7",
@@ -1989,7 +3494,32 @@ const CARDS = [
         "number": 1,
         "title": "Close the Gap"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-07",
+      "hook": "Get through the narrow part without losing the group.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "A safe narrow section is coming up"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Urban routes, mixed paths and larger groups"
+        }
+      ],
+      "steps": [
+        "Before the narrow section, close unnecessary gaps.",
+        "Move through in an appropriate line or compact arrangement.",
+        "Those exiting clear the section without disappearing ahead.",
+        "Once everyone is clear, return to normal spacing."
+      ],
+      "tips": [
+        "Let the public pass; do not treat the route as private training space.",
+        "The goal is flow, not speed; watch both the front and rear."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-8",
@@ -2022,7 +3552,32 @@ const CARDS = [
         "number": 5,
         "title": "Partner Pace Match"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-08",
+      "hook": "The load belongs to the crew, not one person.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "A suitable shared load such as a sandbag"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Load rotation, communication and shared physical work"
+        }
+      ],
+      "steps": [
+        "Choose a manageable shared load and route segment.",
+        "The first participant begins carrying.",
+        "Ask for a change while the load is still controlled.",
+        "Hand it over deliberately and continue rotating through the crew."
+      ],
+      "tips": [
+        "Turns do not need to be equal; participants may shorten a turn or pass.",
+        "Keep handovers controlled; do not throw or drop the load."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-9",
@@ -2055,7 +3610,32 @@ const CARDS = [
         "number": 14,
         "title": "Route Choice"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-09",
+      "hook": "Distribute the work, then keep adjusting.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "Shared loads, or personal rucks whose owners agree can be redistributed"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Longer sections where workload may change"
+        }
+      ],
+      "steps": [
+        "Identify which loads can be redistributed and who is willing to carry them.",
+        "Agree an initial distribution.",
+        "Move for an agreed section.",
+        "Reassess, redistribute where useful and continue."
+      ],
+      "tips": [
+        "Do not turn the exercise into a judgement of fitness.",
+        "Equal weight is not automatically the best distribution."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-10",
@@ -2088,7 +3668,32 @@ const CARDS = [
         "number": 13,
         "title": "Plan, Do, Improve"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-10",
+      "hook": "Some things are easy only after people stop working separately.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "A stable, manageable object and clear route where it can be set down"
+        },
+        {
+          "label": "AVOID",
+          "text": "Sharp, fragile, unstable, rolling or excessively heavy objects"
+        }
+      ],
+      "steps": [
+        "Choose an object light enough to set down under control.",
+        "Agree the destination and how many people will start carrying.",
+        "Move at a controlled pace and communicate before changing grip, position or carrier.",
+        "Finish without sacrificing control for speed."
+      ],
+      "tips": [
+        "Use only objects you may move, with hands and feet clear of pinch or crush points.",
+        "Set the object down before any handover that cannot be made cleanly while moving."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-11",
@@ -2121,7 +3726,33 @@ const CARDS = [
         "number": 12,
         "title": "Route Awareness"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-11",
+      "hook": "Notice the change before you are already in it.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "The group reacts late to stairs, slopes or narrow sections"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Routes with natural changes and room to pay attention while moving"
+        }
+      ],
+      "steps": [
+        "Choose one participant near the front to make terrain calls.",
+        "Continue at normal pace.",
+        "Call relevant changes briefly: for example stairs, gravel, steep descent or narrow path.",
+        "Make the needed movement change, such as pace, spacing or single file.",
+        "Rotate the caller after several minutes."
+      ],
+      "tips": [
+        "The caller does not control the group; reduce leader prompting in later rounds.",
+        "Keep calls short and only call features that change movement."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-12",
@@ -2154,7 +3785,32 @@ const CARDS = [
         "number": 3,
         "title": "Pace by Feel"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-12",
+      "hook": "Keep a picture of the route while your feet are busy.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "Routes with clear landmarks or turns"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Route familiarity and attention"
+        }
+      ],
+      "steps": [
+        "Choose a route section and ask participants to keep track as they move.",
+        "Notice useful landmarks, major turns and general direction.",
+        "At a natural pause or easy section, ask one question such as \"Which way did we come from?\"",
+        "Near the end, identify the main route back without turning it into detailed navigation."
+      ],
+      "tips": [
+        "Do not turn it into a memory contest.",
+        "Keep questions practical; looking back at major turns can help."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-13",
@@ -2187,7 +3843,33 @@ const CARDS = [
         "number": 14,
         "title": "Route Choice"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-13",
+      "hook": "Do the job once. Then make the method better.",
+      "contexts": [
+        {
+          "label": "BEST WITH",
+          "text": "A safe shared object and short route"
+        },
+        {
+          "label": "GOOD FOR",
+          "text": "Team problem-solving through physical work"
+        }
+      ],
+      "steps": [
+        "Give the crew a simple task: move a suitable object from here to there.",
+        "Allow a brief planning period.",
+        "Complete the first attempt.",
+        "Take about one minute to identify one or two useful changes.",
+        "Repeat with the revised method."
+      ],
+      "tips": [
+        "Improvement does not have to mean faster.",
+        "Look for smoother handovers, fewer stops or less wasted effort."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-14",
@@ -2220,7 +3902,33 @@ const CARDS = [
         "number": 12,
         "title": "Route Awareness"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-14",
+      "hook": "The shortest route is not automatically the best route.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Terrain offers a genuine trade￾off"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Two pre-checked routes to the same destination"
+        }
+      ],
+      "steps": [
+        "Present two route options to the same destination.",
+        "Give the relevant differences: for example distance, hill, stairs or surface.",
+        "Give the crew a short period to choose.",
+        "Complete the chosen route.",
+        "At the destination, check briefly whether the reasoning matched the movement."
+      ],
+      "tips": [
+        "Do not hide critical route information to manufacture difficulty.",
+        "Consider the actual crew and carried load."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "movement-15",
@@ -2253,7 +3961,31 @@ const CARDS = [
         "number": 2,
         "title": "Pace Setter"
       }
-    ]
+    ],
+    "print": {
+      "id": "MOV-15",
+      "hook": "Finish strongly enough that the crew still finishes together.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "The group has capacity left for a deliberate increase"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "A clear final route segment"
+        }
+      ],
+      "steps": [
+        "Choose a final segment and set the target: strongest sustainable crew pace, not maximum individual speed.",
+        "Increase pace while the crew stays connected and in control.",
+        "Anyone can call steady; reduce pace immediately if the increase is not working.",
+        "Hold the best sustainable group pace to the finish."
+      ],
+      "tips": [
+        "This is a controlled increase, not a sprint."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-1",
@@ -2276,7 +4008,34 @@ const CARDS = [
         "number": 2,
         "title": "A Message Back"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-01",
+      "hook": "The longer you hold something, the heavier it feels.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "When the group feels tense, distracted, or stuck on the same problem"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "The full crew or pairs"
+        }
+      ],
+      "steps": [
+        "Hold up a cup or bottle of water and ask: \"How heavy is this?\"",
+        "Make the point: the weight stays the same, but it feels heavier the longer you hold it.",
+        "Ask each person to think privately of one thing they have been carrying for too long.",
+        "Choose one response: Act, Ask, Schedule, or Rest.",
+        "Close: Putting the glass down does not remove the problem. Choose when and how to carry it."
+      ],
+      "tips": [
+        "Do not turn it into therapy",
+        "Nobody has to say what they chose",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-2",
@@ -2299,7 +4058,33 @@ const CARDS = [
         "number": 1,
         "title": "Put the Glass Down"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-02",
+      "hook": "What would you go back and tell yourself?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During a steady, conversational stretch"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Pick a point in your life: a hard period, big decision, or yourself five or ten years ago.",
+        "Answer the question: What would you go back and tell that version of yourself?",
+        "Each person gets up to 5 minutes. The listener does not interrupt or try to fix.",
+        "Ask one follow-up: Why that message?",
+        "Close with: Is any part of that message still useful to you now?"
+      ],
+      "tips": [
+        "Passing is allowed",
+        "Share the message, not your whole life story"
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-3",
@@ -2327,7 +4112,34 @@ const CARDS = [
         "number": 4,
         "title": "Things That Endure"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-03",
+      "hook": "Changing your mind is not the same as losing.",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During a steady, conversational stretch"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Think of something you genuinely changed your mind about.",
+        "Start with: \"I used to think...\"",
+        "Then answer: What challenged it?",
+        "Continue with: \"Now I think...\"",
+        "Close with: What might still change your mind again?"
+      ],
+      "tips": [
+        "Focus on your own change, not what others should believe",
+        "Listen to understand, not to cross-examine",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-4",
@@ -2355,7 +4167,34 @@ const CARDS = [
         "number": 3,
         "title": "Things We Changed Our Minds About"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-04",
+      "hook": "What lasts—and why?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During a steady, quieter stretch"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Think of one thing that has endured in your life.",
+        "Name it: a friendship, place, habit, lesson, object, or tradition.",
+        "Ask: Why did this last when other things did not?",
+        "Ask: What did it take to keep it alive?",
+        "Close with: What do you want to help endure?"
+      ],
+      "tips": [
+        "Old does not automatically mean valuable",
+        "Not everything that endures should continue",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-9",
@@ -2383,7 +4222,34 @@ const CARDS = [
         "number": 16,
         "title": "Something I Learned Late"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-09",
+      "hook": "What is something you were simply wrong about?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During a relaxed conversational stretch"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Think of something you once got wrong.",
+        "Complete: \"I used to think...\"",
+        "Then: \"I was wrong because...\"",
+        "Ask: \"How did you find out?\"",
+        "Finish with what you think now."
+      ],
+      "tips": [
+        "Do not debate another person's answer",
+        "Do not use old views against someone later",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-11",
@@ -2416,7 +4282,34 @@ const CARDS = [
         "number": 14,
         "title": "What Deserves More Time?"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-11",
+      "hook": "What would you genuinely like to become a little better at?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During a steady section of the ruck"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs"
+        }
+      ],
+      "steps": [
+        "Choose one thing you would like to improve.",
+        "Complete: \"I'd like to get better at...\"",
+        "Explain why that matters to you.",
+        "Ask: \"What would being a little better actually look like?\"",
+        "Name one small way you could practise it."
+      ],
+      "tips": [
+        "Do not diagnose each other's weaknesses",
+        "Keep the improvement realistic",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-12",
@@ -2449,7 +4342,33 @@ const CARDS = [
         "number": 17,
         "title": "Someone Who Left a Mark"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-12",
+      "hook": "What place do you still think about?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "When the route gives you time to look around"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs"
+        }
+      ],
+      "steps": [
+        "Think of a place you still remember clearly.",
+        "Describe it to the other person.",
+        "Answer: \"What makes that place stay with you?\"",
+        "Ask: \"If you went back now, what do you think would feel different?\"",
+        "Switch roles."
+      ],
+      "tips": [
+        "Passing is allowed",
+        "It does not need to be beautiful"
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-14",
@@ -2487,7 +4406,34 @@ const CARDS = [
         "number": 16,
         "title": "Something I Learned Late"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-14",
+      "hook": "What in your life would you give more time to?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During a calm part of the ruck"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs"
+        }
+      ],
+      "steps": [
+        "Think of something you would genuinely like to give more time to.",
+        "Complete: \"I'd like to make more time for...\"",
+        "Explain why.",
+        "Ask: \"What keeps getting the time instead?\"",
+        "Stop there unless the person wants to explore it further."
+      ],
+      "tips": [
+        "Do not judge how another person spends their time",
+        "Avoid unsolicited solutions",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-15",
@@ -2521,7 +4467,34 @@ const CARDS = [
         "title": "What Deserves More Time?"
       }
     ],
-    "transcript": "“What small thing makes your life better?”\n\nIntroduction\nNot everything important is big. A morning coffee. Walking home instead of taking the bus. Someone remembering your name. Clean sheets. A favourite bench. Ten quiet minutes before everyone wakes up. Small things can carry a surprising amount of weight in everyday life. This card is simply about noticing one of them.\n\nWhen to use\nAny relaxed, conversational part of the ruck. Best with pairs or groups of three. Good for new groups or people who do not know each other well. Avoid overthinking the question.\n\nSteps\n1. Think of one small thing that reliably makes your day a little better.\n2. Complete the sentence: “One small thing I really appreciate is…”\n3. Tell the other person why.\n4. The listener can ask: “How did that become your thing?”\n5. Switch roles.\nIf there is time, ask: “Have you had enough of it lately?”\n\nTips\nSmall really does mean small. It does not need to be meaningful or impressive. Funny answers are welcome. Do not turn someone's answer into advice. Let the conversation wander naturally.\n\nOrigin: CrewTactics."
+    "transcript": "“What small thing makes your life better?”\n\nIntroduction\nNot everything important is big. A morning coffee. Walking home instead of taking the bus. Someone remembering your name. Clean sheets. A favourite bench. Ten quiet minutes before everyone wakes up. Small things can carry a surprising amount of weight in everyday life. This card is simply about noticing one of them.\n\nWhen to use\nAny relaxed, conversational part of the ruck. Best with pairs or groups of three. Good for new groups or people who do not know each other well. Avoid overthinking the question.\n\nSteps\n1. Think of one small thing that reliably makes your day a little better.\n2. Complete the sentence: “One small thing I really appreciate is…”\n3. Tell the other person why.\n4. The listener can ask: “How did that become your thing?”\n5. Switch roles.\nIf there is time, ask: “Have you had enough of it lately?”\n\nTips\nSmall really does mean small. It does not need to be meaningful or impressive. Funny answers are welcome. Do not turn someone's answer into advice. Let the conversation wander naturally.\n\nOrigin: CrewTactics.",
+    "print": {
+      "id": "SOC-15",
+      "hook": "What small thing makes your life better?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Any relaxed, conversational part of the ruck"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Think of one small thing that reliably makes your day a little better.",
+        "Complete the sentence: \"One small thing I really appreciate is...\"",
+        "Tell the other person why.",
+        "The listener can ask: \"How did that become your thing?\"",
+        "Switch roles. IF THERE IS TIME If there is time, ask: \"Have you had enough of it lately?\""
+      ],
+      "tips": [
+        "Do not turn someone's answer into advice",
+        "Small really does mean small",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-16",
@@ -2555,7 +4528,34 @@ const CARDS = [
         "title": "Pass It On"
       }
     ],
-    "transcript": "“What do you know now that took you a while to learn?”\n\nIntroduction\nSome lessons arrive later than we would have liked. Maybe you learned that asking for help is easier than fixing everything alone. Maybe you finally learned how to cook rice properly. The lesson can be serious, practical or completely ordinary. The point is not to regret learning it late. It is to notice what experience eventually taught you.\n\nWhen to use\nA steady conversational stretch. Best with pairs or groups of three. Good for crews with mixed ages and backgrounds. Avoid turning answers into lectures for younger participants.\n\nSteps\n1. Think of something you understand now that you did not understand earlier.\n2. Complete the sentence: “It took me a while to learn that…”\n3. Explain how you eventually learned it.\n4. The listener asks: “Do you think the earlier version of you would have listened?”\n5. Switch roles.\n\nTips\nPractical lessons count. There does not need to be a dramatic story. Speak from your own experience. Do not tell other people what they should have learned. “I am still learning it” is a perfectly good answer.\n\nOrigin: CrewTactics."
+    "transcript": "“What do you know now that took you a while to learn?”\n\nIntroduction\nSome lessons arrive later than we would have liked. Maybe you learned that asking for help is easier than fixing everything alone. Maybe you finally learned how to cook rice properly. The lesson can be serious, practical or completely ordinary. The point is not to regret learning it late. It is to notice what experience eventually taught you.\n\nWhen to use\nA steady conversational stretch. Best with pairs or groups of three. Good for crews with mixed ages and backgrounds. Avoid turning answers into lectures for younger participants.\n\nSteps\n1. Think of something you understand now that you did not understand earlier.\n2. Complete the sentence: “It took me a while to learn that…”\n3. Explain how you eventually learned it.\n4. The listener asks: “Do you think the earlier version of you would have listened?”\n5. Switch roles.\n\nTips\nPractical lessons count. There does not need to be a dramatic story. Speak from your own experience. Do not tell other people what they should have learned. “I am still learning it” is a perfectly good answer.\n\nOrigin: CrewTactics.",
+    "print": {
+      "id": "SOC-16",
+      "hook": "What do you know now that took you a while to learn?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "A steady conversational stretch"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Think of something you understand now that you did not understand earlier.",
+        "Complete the sentence: \"It took me a while to learn that...\"",
+        "Explain how you eventually learned it.",
+        "The listener asks: \"Do you think the earlier version of you would have listened?\"",
+        "Switch roles."
+      ],
+      "tips": [
+        "Do not tell other people what they should have learned",
+        "Practical lessons count",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-17",
@@ -2594,7 +4594,34 @@ const CARDS = [
         "title": "Something I Learned Late"
       }
     ],
-    "transcript": "“Who changed something in you without necessarily knowing it?”\n\nIntroduction\nNot everyone who influences us knows they did. It might have been a teacher, neighbour, colleague, friend, relative, coach or someone you knew only briefly. Sometimes a sentence, an example or a small act stays with us long after the person has moved on.\n\nWhen to use\nA calm part of the ruck. Best with pairs. Good for building connection without requiring very personal disclosure. The person can be living or dead, close or barely known.\n\nSteps\n1. Think of one person who left some kind of positive mark on you.\n2. Say who they were.\n3. Explain what they did, said or showed you.\n4. Ask: “Do they know they had that effect?”\n5. If not, consider: “Would you ever tell them?”\nThere is no requirement to actually contact them.\n\nTips\nThis is about influence, not choosing the “best person” you know. Small encounters count. Let people keep names or details private. Do not assume every important relationship was simple. Keep the emphasis on what stayed with you.\n\nOrigin: CrewTactics."
+    "transcript": "“Who changed something in you without necessarily knowing it?”\n\nIntroduction\nNot everyone who influences us knows they did. It might have been a teacher, neighbour, colleague, friend, relative, coach or someone you knew only briefly. Sometimes a sentence, an example or a small act stays with us long after the person has moved on.\n\nWhen to use\nA calm part of the ruck. Best with pairs. Good for building connection without requiring very personal disclosure. The person can be living or dead, close or barely known.\n\nSteps\n1. Think of one person who left some kind of positive mark on you.\n2. Say who they were.\n3. Explain what they did, said or showed you.\n4. Ask: “Do they know they had that effect?”\n5. If not, consider: “Would you ever tell them?”\nThere is no requirement to actually contact them.\n\nTips\nThis is about influence, not choosing the “best person” you know. Small encounters count. Let people keep names or details private. Do not assume every important relationship was simple. Keep the emphasis on what stayed with you.\n\nOrigin: CrewTactics.",
+    "print": {
+      "id": "SOC-17",
+      "hook": "Who changed something in you without necessarily knowing it?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "A calm part of the ruck"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs"
+        }
+      ],
+      "steps": [
+        "Think of one person who left some kind of positive mark on you.",
+        "Say who they were.",
+        "Explain what they did, said or showed you.",
+        "Ask: \"Do they know they had that effect?\"",
+        "If not, consider: \"Would you ever tell them?\" There is no requirement to actually contact them."
+      ],
+      "tips": [
+        "Let people keep names or details private",
+        "Do not assume every important relationship was simple",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-18",
@@ -2633,7 +4660,34 @@ const CARDS = [
         "title": "Pass It On"
       }
     ],
-    "transcript": "“What advice did you ignore that turned out to be right?”\n\nIntroduction\nMost of us have been given good advice and ignored it completely. Sometimes we thought we knew better. Sometimes the timing was wrong. Sometimes we simply had to find out for ourselves. This one can be serious. It can also be about buying bad shoes.\n\nWhen to use\nWhen the group needs something lighter. Best with pairs, small groups or the whole crew. Good for mixed groups and newer participants. Avoid “I told you so”.\n\nSteps\n1. Think of one piece of advice you ignored.\n2. Tell the group: “Someone told me…”\n3. Explain why you ignored it.\n4. Finish: “They were right about…”\n5. Optional follow-up: “Would you listen now?”\n\nTips\nFunny examples are encouraged. Nobody gets points for having the biggest mistake. Do not use another participant's story to prove your own point. Keep unsolicited advice out of the exercise. Sometimes ignoring advice was still reasonable at the time.\n\nOrigin: CrewTactics."
+    "transcript": "“What advice did you ignore that turned out to be right?”\n\nIntroduction\nMost of us have been given good advice and ignored it completely. Sometimes we thought we knew better. Sometimes the timing was wrong. Sometimes we simply had to find out for ourselves. This one can be serious. It can also be about buying bad shoes.\n\nWhen to use\nWhen the group needs something lighter. Best with pairs, small groups or the whole crew. Good for mixed groups and newer participants. Avoid “I told you so”.\n\nSteps\n1. Think of one piece of advice you ignored.\n2. Tell the group: “Someone told me…”\n3. Explain why you ignored it.\n4. Finish: “They were right about…”\n5. Optional follow-up: “Would you listen now?”\n\nTips\nFunny examples are encouraged. Nobody gets points for having the biggest mistake. Do not use another participant's story to prove your own point. Keep unsolicited advice out of the exercise. Sometimes ignoring advice was still reasonable at the time.\n\nOrigin: CrewTactics.",
+    "print": {
+      "id": "SOC-18",
+      "hook": "What advice did you ignore that turned out to be right?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "When the group needs something lighter"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs, small groups or the whole crew"
+        }
+      ],
+      "steps": [
+        "Think of one piece of advice you ignored.",
+        "Tell the group: \"Someone told me...\"",
+        "Explain why you ignored it.",
+        "Finish: \"They were right about...\"",
+        "Optional follow-up: \"Would you listen now?\""
+      ],
+      "tips": [
+        "Do not use another participant's story to prove your own point",
+        "Funny examples are encouraged",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-19",
@@ -2677,7 +4731,34 @@ const CARDS = [
         "title": "The Good Advice I Ignored"
       }
     ],
-    "transcript": "“What did someone teach you that you still use?”\n\nIntroduction\nA surprising amount of what we know came from another person. How to sharpen a knife. How to listen. How to make a particular meal. How to pack properly. How to speak up. How to repair something instead of throwing it away. Knowledge moves between people. This card asks where one piece of yours came from.\n\nWhen to use\nAny steady conversational section. Best with pairs or groups of three. Good for groups with different ages, jobs, cultures or experience. “Teach” does not mean formal teaching.\n\nSteps\n1. Think of something another person taught you that you still use.\n2. Say what it is.\n3. Tell the story of who taught you.\n4. Ask: “Have you ever taught it to someone else?”\n5. If not: “Who might you pass it on to?”\n\nTips\nSkills, habits and ways of thinking all count. The teacher does not need to have been an expert. Ordinary skills often make the best stories. This is not a competition about who knows the most. If someone becomes curious, continue the conversation after the exercise.\n\nOrigin: CrewTactics."
+    "transcript": "“What did someone teach you that you still use?”\n\nIntroduction\nA surprising amount of what we know came from another person. How to sharpen a knife. How to listen. How to make a particular meal. How to pack properly. How to speak up. How to repair something instead of throwing it away. Knowledge moves between people. This card asks where one piece of yours came from.\n\nWhen to use\nAny steady conversational section. Best with pairs or groups of three. Good for groups with different ages, jobs, cultures or experience. “Teach” does not mean formal teaching.\n\nSteps\n1. Think of something another person taught you that you still use.\n2. Say what it is.\n3. Tell the story of who taught you.\n4. Ask: “Have you ever taught it to someone else?”\n5. If not: “Who might you pass it on to?”\n\nTips\nSkills, habits and ways of thinking all count. The teacher does not need to have been an expert. Ordinary skills often make the best stories. This is not a competition about who knows the most. If someone becomes curious, continue the conversation after the exercise.\n\nOrigin: CrewTactics.",
+    "print": {
+      "id": "SOC-19",
+      "hook": "What did someone teach you that you still use?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Any steady conversational section"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Think of something another person taught you that you still use.",
+        "Say what it is.",
+        "Tell the story of who taught you.",
+        "Ask: \"Have you ever taught it to someone else?\"",
+        "If not: \"Who might you pass it on to?\""
+      ],
+      "tips": [
+        "Skills, habits and ways of thinking all count",
+        "The teacher does not need to have been an expert",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-20",
@@ -2705,7 +4786,34 @@ const CARDS = [
         "number": 24,
         "title": "Something Ahead"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-20",
+      "hook": "What have you done recently that deserves a little credit?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Near the end of a ruck, month or difficult period"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Any group size"
+        }
+      ],
+      "steps": [
+        "Think back over the last few weeks.",
+        "Pick one thing you are glad you did, finished, handled or improved.",
+        "Complete: \"One thing I will give myself some credit for is...\"",
+        "Briefly explain why it mattered.",
+        "Others respond simply: \"Nice.\" \"Well done.\" \"Good work.\" No analysis."
+      ],
+      "tips": [
+        "Do not minimise your answer after sharing it",
+        "Do not compare achievements",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-21",
@@ -2733,7 +4841,34 @@ const CARDS = [
         "number": 20,
         "title": "A Win Worth Noticing"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-21",
+      "hook": "What turned out better than you expected?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "When you want an easy, positive conversation"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs, threes or the whole crew"
+        }
+      ],
+      "steps": [
+        "Think of something you did not expect much from.",
+        "Complete: \"I did not expect much from..., but...\"",
+        "Explain what surprised you.",
+        "The listener asks: \"What changed your first impression?\"",
+        "Switch."
+      ],
+      "tips": [
+        "Food, places and hobbies are excellent answers",
+        "People can be answers too, but speak respectfully",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-22",
@@ -2761,7 +4896,34 @@ const CARDS = [
         "number": 4,
         "title": "Things That Endure"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-22",
+      "hook": "What would make this place feel a little more like home?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Particularly useful in cities with newcomers, expats or people who have moved from elsewhere"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Think about the place where you live now.",
+        "Name one thing you already like about living there.",
+        "Ask: \"What would make this place feel a little more like home?\"",
+        "Use examples only if needed: people, favourite places, language, regular activities or community.",
+        "Finish: \"Is there one small thing you could try?\" No decision about staying is required."
+      ],
+      "tips": [
+        "Do not pressure anyone to love where they live",
+        "Avoid turning this into immigration or relocation advice",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-23",
@@ -2790,7 +4952,34 @@ const CARDS = [
         "title": "Pass It On"
       }
     ],
-    "transcript": "“What is something we should not be too quick to leave behind?”\n\nIntroduction\nNewer is not automatically better. Some old habits, traditions, skills and ways of treating people remain useful because they solve a human problem rather well. Repairing something. Eating together. Knowing your neighbours. Writing things down. Showing up when you said you would. This card asks what is still worth carrying forward.\n\nWhen to use\nDuring an easy conversational section. Best with groups of two or three. Good for mixed generations and backgrounds. Avoid turning the conversation into “everything was better before”.\n\nSteps\n1. Think of something from the past that you believe is still worth keeping.\n2. Complete: “I hope we don't lose…”\n3. Explain what value it still provides.\n4. Ask: “What disappears if we stop doing it?”\n5. Optional: “Does it need to change in order to survive?”\n\nTips\nTraditions are allowed to evolve. Old does not automatically mean good. New does not automatically mean bad. Personal practices count. Listen for the reason beneath the answer.\n\nOrigin: CrewTactics."
+    "transcript": "“What is something we should not be too quick to leave behind?”\n\nIntroduction\nNewer is not automatically better. Some old habits, traditions, skills and ways of treating people remain useful because they solve a human problem rather well. Repairing something. Eating together. Knowing your neighbours. Writing things down. Showing up when you said you would. This card asks what is still worth carrying forward.\n\nWhen to use\nDuring an easy conversational section. Best with groups of two or three. Good for mixed generations and backgrounds. Avoid turning the conversation into “everything was better before”.\n\nSteps\n1. Think of something from the past that you believe is still worth keeping.\n2. Complete: “I hope we don't lose…”\n3. Explain what value it still provides.\n4. Ask: “What disappears if we stop doing it?”\n5. Optional: “Does it need to change in order to survive?”\n\nTips\nTraditions are allowed to evolve. Old does not automatically mean good. New does not automatically mean bad. Personal practices count. Listen for the reason beneath the answer.\n\nOrigin: CrewTactics.",
+    "print": {
+      "id": "SOC-23",
+      "hook": "What is something we should not be too quick to leave behind?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During an easy conversational section"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Groups of two or three"
+        }
+      ],
+      "steps": [
+        "Think of something from the past that you believe is still worth keeping.",
+        "Complete: \"I hope we don't lose...\"",
+        "Explain what value it still provides.",
+        "Ask: \"What disappears if we stop doing it?\"",
+        "Optional: \"Does it need to change in order to survive?\""
+      ],
+      "tips": [
+        "Traditions are allowed to evolve",
+        "Old does not automatically mean good",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-24",
@@ -2818,7 +5007,34 @@ const CARDS = [
         "number": 20,
         "title": "A Win Worth Noticing"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-24",
+      "hook": "What are you genuinely looking forward to?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "When the crew needs an easy lift"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Any group size"
+        }
+      ],
+      "steps": [
+        "Think of one thing you are looking forward to.",
+        "Complete: \"Something ahead that I'm looking forward to is...\"",
+        "Tell the others why.",
+        "Ask: \"What part of it are you looking forward to most?\"",
+        "Switch. IF THERE IS TIME If someone cannot think of anything big, narrow it down: \"What are you looking forward to this week?\""
+      ],
+      "tips": [
+        "Do not rank answers by importance",
+        "A meal counts",
+        "Passing is allowed. Keep personal details private if you prefer."
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   }
 ];
 const CARD_ALIASES = {
