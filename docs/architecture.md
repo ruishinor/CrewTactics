@@ -1,20 +1,7 @@
 # Architecture and knowledge authority
 
-The starter has no application architecture, language, framework, datastore, hosting provider or operational runtime. Select those after establishing the product's needs. Prefer the simplest design that satisfies actual constraints; reassess only when evidence or requirements change.
+Static HTML, CSS and browser JavaScript with no runtime dependencies. The authoritative recovered inventory is site/cards.js, with permanent category-number IDs, related references, previews and available transcriptions. Original binary/SVG artwork is separately stored under site/assets. The UI reads the inventory for counts, filtering, navigation, search and rendering. Local storage holds only favorites, theme and view preferences; failed or corrupt storage must not prevent use.
 
-## Canonical knowledge
+A downloaded checkout works without a server. Hosted caching is a separate improvement, not an established property of a first visit. Printable and portable outputs should derive from the same canonical inventory. Keep retired artwork and IDs addressable in an archive; aliases must resolve directly to active identities. Avoid runtime dependencies and preserve original content before editorial revisions.
 
-| Material | Role |
-| --- | --- |
-| Root instructions | Standing engineering and authorization boundaries. |
-| Scope and accepted decisions | Intended behavior, constraints and trade-offs. |
-| Checkpoint | Current continuation state; verify against live refs. |
-| Code, contracts and tests | Implemented behavior and what checks exercise. |
-| Deployment/provider observations | Actual released state, separate from repository state. |
-| Research and lessons | Supporting material; not automatic policy or permission. |
-
-Keep one authoritative copy of important contracts. For the project, describe components, boundaries, data flows, trust assumptions, persistence/recovery and actual deployment configuration only as relevant. Record consequential choices with the [decision template](../templates/decision.md). Do not create layers or services solely because this document exists.
-
-## Governance design
-
-Five ordinary task entry points and progressive context limit retrieval cost. Portable Markdown instructions are the default; scripts, orchestration, semantic search and graph memory are optional future choices. Native host support and actual agent effectiveness must be checked in use. No runtime infrastructure or independent review is implied by the template.
+Authority: scope and accepted decisions on main define intent; code, tests and actual checks establish implementation; the checkpoint records outstanding work. Source is owner-supplied CrewTactics_COMPILED(3).html. The prior 40-card Rucking Revolution implementation is a comparative source, not the canonical deck. No deployment is authorized.

@@ -1,13 +1,5 @@
 # Current checkpoint
 
-## Starter state
+Recovery base main: 9c4e1737a66d5172a9097fa98839658dc69bbbc8. Draft PR #1 remains independent. The recovered baseline includes 82 original card IDs and 82 original assets. Local original-source integrity check and JS syntax passed; local browser navigation failed with ERR_BLOCKED_BY_ADMINISTRATOR. The remote candidate artwork tree fingerprint matched the local Git blob fingerprint (1e1d9e1c); this is a transfer check, not independent acceptance. No release or Vercel operation.
 
-The repository contains governance, portable skills and reusable project records only. No application, build, test suite, external service, deployment or product acceptance is established. GitHub repository creation, privacy, template setting, current refs and checks must be verified from the actual remote; this file is not proof of those settings.
-
-## First project milestone
-
-Establish the problem and first useful outcome in [scope](scope.md); select only necessary technology and describe actual boundaries in [architecture](architecture.md). Add relevant tests, access controls and CI when implementation begins. Confirm skill discovery with a bounded task.
-
-## Continuation record
-
-When work is performed, replace this starter state with the current milestone, actual base/head or merge revision, relevant PRs/checks and observed outcomes, remaining limitations and next useful action. Record significant blockers and their prerequisites. Do not duplicate routine CI logs; link to them. Reconcile this record with live repository state before acting.
+Next: validate the actual candidate, then apply approved Social aliases, restore First Block Easy, consolidate Ten-Minute Reset into Load Check, and develop eight distinct Leadership cards. Preserve historical assets and IDs. Add CI, offline cache, portable/print outputs and accessible text; record actual checks. Do not merge with outstanding required checks or claim physical-device qualification from browser emulation.

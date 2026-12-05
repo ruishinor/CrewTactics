@@ -1,27 +1,19 @@
-# Engineering template
+# CrewTactics
 
-A small, reusable starting point for human and AI-assisted software projects. It helps contributors recover context, avoid repeated mistakes, make justified changes and verify the result without imposing a technology stack.
+A civilian quick-reference deck for teams training together. Browse practical rituals, leadership, safety, movement and social cards; search, filter, open a random card and save favorites locally.
 
-## Start a project
+## Run
 
-1. On GitHub, create a **private** repository from this template (default branch only). Choose a meaningful project name and give only the required people and tools access.
-2. Replace this README with the project's purpose and actual setup instructions. Update [scope](docs/scope.md), [architecture](docs/architecture.md) and [checkpoint](docs/checkpoint.md) before implementing a feature. Keep unknowns explicit; do not invent a stack or release.
-3. Add only the code, test commands, dependency controls and CI the project needs. Configure applicable branch protections and required checks in GitHub; settings do not automatically follow the template.
-4. Start work by reading [AGENTS.md](AGENTS.md). Choose a task from [the skill index](.agents/README.md). Use ordinary language; no slash commands or installation are required for manual retrieval.
+Open `site/index.html` from an extracted checkout in a browser with JavaScript enabled, or run:
 
-## What is included
+```sh
+python -m http.server 8000 --directory site
+```
 
-- Standing governance and a five-level context model.
-- Five portable skills, with one focused playbook for recurring failures.
-- Project scope, architecture, decisions, continuation state and lessons.
-- A decision template and a GitHub pull request template.
+Open http://localhost:8000. No backend, account, external runtime dependency or network service is required to use a local copy.
 
-No application code, runtime dependencies, build system, deployment integration, CI workflow, database, external model access or secret store is included. These must be selected for the actual project. There is no automatic deployment.
+## Develop
 
-## Agent entry prompt
+Start with [AGENTS.md](AGENTS.md) and [the checkpoint](docs/checkpoint.md). The recovered card inventory is in `site/cards.js`, artwork in `site/assets/`, presentation in `site/index.html` and `site/styles.css`, interactions in `site/app.js`. Run `python tests/integrity.py` and `node --check site/app.js` before changes. Browser and offline qualification are separate from static checks.
 
-> Read the current AGENTS.md and docs/checkpoint.md in this repository. Reconcile live state, select relevant skills from .agents/README.md, and retrieve only what the task requires. Proceed within existing authorization, verify affected behavior, and record material results and remaining blockers.
-
-Native skill discovery varies by host. Follow [the discovery guidance](.agents/README.md) on first use. A template is a snapshot; projects do not automatically receive future changes. Compare and adopt relevant updates intentionally rather than replacing project-specific instructions.
-
-This is an internal-use starting point. No public distribution license is selected here; review licensing before sharing externally or importing third-party material.
+No deployment is authorized by this repository recovery. Original card artwork is owner-supplied; no third-party distribution license is asserted.
