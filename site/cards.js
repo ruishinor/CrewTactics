@@ -2501,7 +2501,7 @@ const CARDS = [
     "duration": "15 min",
     "durationSource": "15 min",
     "subtype": "CONNECTION",
-    "search": "15 a small thing that matters social connection 15 minutes",
+    "search": "15 a small thing that matters social connection 15 minutes social-8 A Small Thing That Matters CONNECTION",
     "image": "assets/social-15.webp",
     "preview": "\"What small thing makes your life better?\" Not everything important is big. A morning coffee. Walking home instead of taking the bus. Someone remembering your name. Clean sheets. A favourite bench. Ten quiet minutes before everyone wakes up. Small things can carry a surprising amount of weight in everyday life. This card is simply about noticing one of them.",
     "related": [
@@ -2520,7 +2520,8 @@ const CARDS = [
         "number": 14,
         "title": "What Deserves More Time?"
       }
-    ]
+    ],
+    "transcript": "“What small thing makes your life better?”\n\nIntroduction\nNot everything important is big. A morning coffee. Walking home instead of taking the bus. Someone remembering your name. Clean sheets. A favourite bench. Ten quiet minutes before everyone wakes up. Small things can carry a surprising amount of weight in everyday life. This card is simply about noticing one of them.\n\nWhen to use\nAny relaxed, conversational part of the ruck. Best with pairs or groups of three. Good for new groups or people who do not know each other well. Avoid overthinking the question.\n\nSteps\n1. Think of one small thing that reliably makes your day a little better.\n2. Complete the sentence: “One small thing I really appreciate is…”\n3. Tell the other person why.\n4. The listener can ask: “How did that become your thing?”\n5. Switch roles.\nIf there is time, ask: “Have you had enough of it lately?”\n\nTips\nSmall really does mean small. It does not need to be meaningful or impressive. Funny answers are welcome. Do not turn someone's answer into advice. Let the conversation wander naturally.\n\nOrigin: CrewTactics."
   },
   {
     "id": "social-16",
@@ -2534,7 +2535,7 @@ const CARDS = [
     "duration": "20 min",
     "durationSource": "20 min",
     "subtype": "REFLECTION",
-    "search": "16 something i learned late social reflection 20 minutes",
+    "search": "16 something i learned late social reflection 20 minutes social-5 Something I Learned Late REFLECTION",
     "image": "assets/social-16.webp",
     "preview": "\"What do you know now that took you a while to learn?\" Some lessons arrive later than we would have liked. Maybe you learned that asking for help is easier than fixing everything alone. Maybe you finally learned how to cook rice properly. The lesson can be serious, practical or completely ordinary. The point is not to regret learning it late. It is to notice",
     "related": [
@@ -2553,7 +2554,8 @@ const CARDS = [
         "number": 19,
         "title": "Pass It On"
       }
-    ]
+    ],
+    "transcript": "“What do you know now that took you a while to learn?”\n\nIntroduction\nSome lessons arrive later than we would have liked. Maybe you learned that asking for help is easier than fixing everything alone. Maybe you finally learned how to cook rice properly. The lesson can be serious, practical or completely ordinary. The point is not to regret learning it late. It is to notice what experience eventually taught you.\n\nWhen to use\nA steady conversational stretch. Best with pairs or groups of three. Good for crews with mixed ages and backgrounds. Avoid turning answers into lectures for younger participants.\n\nSteps\n1. Think of something you understand now that you did not understand earlier.\n2. Complete the sentence: “It took me a while to learn that…”\n3. Explain how you eventually learned it.\n4. The listener asks: “Do you think the earlier version of you would have listened?”\n5. Switch roles.\n\nTips\nPractical lessons count. There does not need to be a dramatic story. Speak from your own experience. Do not tell other people what they should have learned. “I am still learning it” is a perfectly good answer.\n\nOrigin: CrewTactics."
   },
   {
     "id": "social-17",
@@ -2567,7 +2569,7 @@ const CARDS = [
     "duration": "20 min",
     "durationSource": "20 min",
     "subtype": "CONNECTION",
-    "search": "17 someone who left a mark social connection 20 minutes",
+    "search": "17 someone who left a mark social connection 20 minutes social-6 People Who Left a Mark CONNECTION",
     "image": "assets/social-17.webp",
     "preview": "\"Who changed something in you without necessarily knowing it?\" Not everyone who influences us knows they did. It might have been a teacher, neighbour, colleague, friend, relative, coach or someone you knew only briefly. Sometimes a sentence, an example or a small act stays with us long after the person has moved on.",
     "related": [
@@ -2591,7 +2593,8 @@ const CARDS = [
         "number": 16,
         "title": "Something I Learned Late"
       }
-    ]
+    ],
+    "transcript": "“Who changed something in you without necessarily knowing it?”\n\nIntroduction\nNot everyone who influences us knows they did. It might have been a teacher, neighbour, colleague, friend, relative, coach or someone you knew only briefly. Sometimes a sentence, an example or a small act stays with us long after the person has moved on.\n\nWhen to use\nA calm part of the ruck. Best with pairs. Good for building connection without requiring very personal disclosure. The person can be living or dead, close or barely known.\n\nSteps\n1. Think of one person who left some kind of positive mark on you.\n2. Say who they were.\n3. Explain what they did, said or showed you.\n4. Ask: “Do they know they had that effect?”\n5. If not, consider: “Would you ever tell them?”\nThere is no requirement to actually contact them.\n\nTips\nThis is about influence, not choosing the “best person” you know. Small encounters count. Let people keep names or details private. Do not assume every important relationship was simple. Keep the emphasis on what stayed with you.\n\nOrigin: CrewTactics."
   },
   {
     "id": "social-18",
@@ -2605,7 +2608,7 @@ const CARDS = [
     "duration": "15 min",
     "durationSource": "15 min",
     "subtype": "CURIOSITY",
-    "search": "18 the good advice i ignored social curiosity 15 minutes",
+    "search": "18 the good advice i ignored social curiosity 15 minutes social-10 The Good Advice I Ignored REFLECTION",
     "image": "assets/social-18.webp",
     "preview": "\"What advice did you ignore that turned out to be right?” Most of us have been given good advice and ignored it completely. Sometimes we thought we knew better. Sometimes the timing was wrong. Sometimes we simply had to find out for ourselves. This one can be serious. It can also be about buying bad shoes. Alam Ta lien",
     "related": [
@@ -2629,7 +2632,8 @@ const CARDS = [
         "number": 19,
         "title": "Pass It On"
       }
-    ]
+    ],
+    "transcript": "“What advice did you ignore that turned out to be right?”\n\nIntroduction\nMost of us have been given good advice and ignored it completely. Sometimes we thought we knew better. Sometimes the timing was wrong. Sometimes we simply had to find out for ourselves. This one can be serious. It can also be about buying bad shoes.\n\nWhen to use\nWhen the group needs something lighter. Best with pairs, small groups or the whole crew. Good for mixed groups and newer participants. Avoid “I told you so”.\n\nSteps\n1. Think of one piece of advice you ignored.\n2. Tell the group: “Someone told me…”\n3. Explain why you ignored it.\n4. Finish: “They were right about…”\n5. Optional follow-up: “Would you listen now?”\n\nTips\nFunny examples are encouraged. Nobody gets points for having the biggest mistake. Do not use another participant's story to prove your own point. Keep unsolicited advice out of the exercise. Sometimes ignoring advice was still reasonable at the time.\n\nOrigin: CrewTactics."
   },
   {
     "id": "social-19",
@@ -2643,7 +2647,7 @@ const CARDS = [
     "duration": "20 min",
     "durationSource": "20 min",
     "subtype": "CONNECTION",
-    "search": "19 pass it on social connection 20 minutes",
+    "search": "19 pass it on social connection 20 minutes social-13 Something Someone Taught Me CONNECTION",
     "image": "assets/social-19.webp",
     "preview": "\"What did someone teach you that you still use?\" A surprising amount of what we know came from another person. How to sharpen a knife. How to listen. How to make a particular meal. How to pack properly. How to speak up. How to repair something instead of throwing it away. Knowledge moves between people. This card asks where one piece of yours came from.",
     "related": [
@@ -2672,7 +2676,8 @@ const CARDS = [
         "number": 18,
         "title": "The Good Advice I Ignored"
       }
-    ]
+    ],
+    "transcript": "“What did someone teach you that you still use?”\n\nIntroduction\nA surprising amount of what we know came from another person. How to sharpen a knife. How to listen. How to make a particular meal. How to pack properly. How to speak up. How to repair something instead of throwing it away. Knowledge moves between people. This card asks where one piece of yours came from.\n\nWhen to use\nAny steady conversational section. Best with pairs or groups of three. Good for groups with different ages, jobs, cultures or experience. “Teach” does not mean formal teaching.\n\nSteps\n1. Think of something another person taught you that you still use.\n2. Say what it is.\n3. Tell the story of who taught you.\n4. Ask: “Have you ever taught it to someone else?”\n5. If not: “Who might you pass it on to?”\n\nTips\nSkills, habits and ways of thinking all count. The teacher does not need to have been an expert. Ordinary skills often make the best stories. This is not a competition about who knows the most. If someone becomes curious, continue the conversation after the exercise.\n\nOrigin: CrewTactics."
   },
   {
     "id": "social-20",
@@ -2770,7 +2775,7 @@ const CARDS = [
     "duration": "20 min",
     "durationSource": "20 min",
     "subtype": "REFLECTION",
-    "search": "23 something worth keeping social reflection 20 minutes",
+    "search": "23 something worth keeping social reflection 20 minutes social-7 Something Worth Keeping REFLECTION",
     "image": "assets/social-23.webp",
     "preview": "\"What is something we should not be too quick to leave behind?” Newer is not automatically better. Some old habits, traditions, skills and ways of treating people remain useful because they solve a human problem rather well. Repairing something. Eating together. Knowing your neighbours. Writing things down. Showing up when you said you would. This card asks ",
     "related": [
@@ -2784,7 +2789,8 @@ const CARDS = [
         "number": 19,
         "title": "Pass It On"
       }
-    ]
+    ],
+    "transcript": "“What is something we should not be too quick to leave behind?”\n\nIntroduction\nNewer is not automatically better. Some old habits, traditions, skills and ways of treating people remain useful because they solve a human problem rather well. Repairing something. Eating together. Knowing your neighbours. Writing things down. Showing up when you said you would. This card asks what is still worth carrying forward.\n\nWhen to use\nDuring an easy conversational section. Best with groups of two or three. Good for mixed generations and backgrounds. Avoid turning the conversation into “everything was better before”.\n\nSteps\n1. Think of something from the past that you believe is still worth keeping.\n2. Complete: “I hope we don't lose…”\n3. Explain what value it still provides.\n4. Ask: “What disappears if we stop doing it?”\n5. Optional: “Does it need to change in order to survive?”\n\nTips\nTraditions are allowed to evolve. Old does not automatically mean good. New does not automatically mean bad. Personal practices count. Listen for the reason beneath the answer.\n\nOrigin: CrewTactics."
   },
   {
     "id": "social-24",

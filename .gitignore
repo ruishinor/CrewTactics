@@ -1,14 +1,7 @@
-# Local configuration and secrets (not an access-control boundary)
+dist/
+__pycache__/
+*.pyc
+.venv/
 .env
 .env.*
-!.env.example
-*.pem
-*.key
-*.p12
-*.pfx
-
-# Local working material and editor/OS noise
-.local/
-*.swp
 .DS_Store
-Thumbs.db
