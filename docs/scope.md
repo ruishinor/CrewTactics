@@ -1,7 +1,9 @@
 # Project scope
 
-This template has no product domain or application. A project created from it must establish its own scope before implementation.
+CrewTactics is a lightweight civilian reference and team-development tool for community crews, rucking groups and volunteers. It supports practical readiness, coordination, participation and reflection without military roleplay, mandatory disclosure or a recording burden.
 
-Describe the actual problem, intended users and useful outcome in ordinary language. Identify the first small end-to-end task that would demonstrate value. Define non-goals, relevant data/privacy boundaries, operational constraints and observable acceptance. Separate confirmed requirements from assumptions.
+The full compiled 82-card deck is the recovery baseline: Ritual 10, Leadership 17, Safeguard 16, Movement 15, Social 24. Permanent category-based IDs, artwork, related references and browser preferences are preserved. The owner authorized assessment and integration of distinct additions and consolidation of near duplicates; retain retired identities through aliases, archive original content, and keep active counts derived from the inventory.
 
-At template creation, the only accepted scope is reusable engineering governance. No application, external service, paid dependency, live data integration or deployment is authorized by this starter state. Project-specific decisions belong in this file and the [decision register](decisions/README.md), not in copied assumptions from another product.
+Core acceptance: all active cards reachable by category and search, random selection stays within visible results, favorites and settings recover from invalid/unavailable storage, detail navigation and keyboard controls work, no card/asset loss, offline use with a downloaded copy. Hosted offline updates, printable outputs and physical-device field qualification require explicit tests.
+
+Non-goals: accounts, backend, tracking, analytics, external APIs, military tactics, unnecessary dependencies or Vercel deployment. The user controls any personal disclosure; safety exercises do not override ordinary judgement or professional guidance.

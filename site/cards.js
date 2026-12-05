@@ -1,0 +1,2833 @@
+const CARDS = [
+  {
+    "id": "ritual-1",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 1,
+    "title": "Ready in 60",
+    "duration": "1 min",
+    "durationSource": "1 Minute",
+    "subtype": "",
+    "search": "1 ready in 60 ritual 1 minute",
+    "image": "assets/ritual-1.webp",
+    "preview": "“Get sorted before the crew has to wait for you.” A one-minute habit before departure. Everyone sorts their own pack, clothing, water and essentials before the crew starts moving. Over time, readiness should need less leader prompting.",
+    "related": [
+      {
+        "id": "ritual-2",
+        "number": 2,
+        "title": "What Today Looks Like"
+      },
+      {
+        "id": "ritual-3",
+        "number": 3,
+        "title": "First Five Quiet"
+      },
+      {
+        "id": "ritual-4",
+        "number": 4,
+        "title": "Restart Together"
+      }
+    ]
+  },
+  {
+    "id": "ritual-2",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 2,
+    "title": "What Today Looks Like",
+    "duration": "1–2 min",
+    "durationSource": "1–2 Minutes",
+    "subtype": "",
+    "search": "2 what today looks like ritual 1–2 minutes",
+    "image": "assets/ritual-2.webp",
+    "preview": "“Give people enough information to start well.” Give the crew the minimum useful picture of the session before leaving. People should know roughly what they are doing without standing through a long briefing.",
+    "related": [
+      {
+        "id": "ritual-1",
+        "number": 1,
+        "title": "Ready in 60"
+      },
+      {
+        "id": "ritual-4",
+        "number": 4,
+        "title": "Restart Together"
+      },
+      {
+        "id": "ritual-6",
+        "number": 6,
+        "title": "Finish Together"
+      }
+    ]
+  },
+  {
+    "id": "ritual-3",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 3,
+    "title": "First Five Quiet",
+    "duration": "3–5 min",
+    "durationSource": "3–5 Minutes",
+    "subtype": "",
+    "search": "3 first five quiet ritual 3–5 minutes",
+    "image": "assets/ritual-3.webp",
+    "preview": "“Start moving before filling the space.” Walk the opening minutes without unnecessary conversation. It gives people a simple transition from whatever came before the session into walking under load with the crew.",
+    "related": [
+      {
+        "id": "ritual-1",
+        "number": 1,
+        "title": "Ready in 60"
+      },
+      {
+        "id": "ritual-2",
+        "number": 2,
+        "title": "What Today Looks Like"
+      },
+      {
+        "id": "ritual-6",
+        "number": 6,
+        "title": "Finish Together"
+      }
+    ]
+  },
+  {
+    "id": "ritual-4",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 4,
+    "title": "Restart Together",
+    "duration": "Under 1 min",
+    "durationSource": "Under 1 Minute",
+    "subtype": "",
+    "search": "4 restart together ritual under 1 minute",
+    "image": "assets/ritual-4.webp",
+    "preview": "“Do not restart while half the crew is still stopped.” After a proper stop, make the restart deliberate. Finish eating, adjusting gear or packing before people begin drifting away. The habit keeps the group together without needing commands or countdowns.",
+    "related": [
+      {
+        "id": "ritual-2",
+        "number": 2,
+        "title": "What Today Looks Like"
+      },
+      {
+        "id": "ritual-6",
+        "number": 6,
+        "title": "Finish Together"
+      },
+      {
+        "id": "ritual-8",
+        "number": 8,
+        "title": "Gear Home"
+      }
+    ]
+  },
+  {
+    "id": "ritual-5",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 5,
+    "title": "Hard Bit Done",
+    "duration": "Under 1 min",
+    "durationSource": "Under 1 Minute",
+    "subtype": "",
+    "search": "5 hard bit done ritual under 1 minute",
+    "image": "assets/ritual-5.webp",
+    "preview": "“Notice it. Then move on.” After a genuinely difficult section, briefly acknowledge that the crew completed it. It gives the crew a moment to notice what they just completed before moving on.",
+    "related": [
+      {
+        "id": "ritual-6",
+        "number": 6,
+        "title": "Finish Together"
+      },
+      {
+        "id": "ritual-7",
+        "number": 7,
+        "title": "One Useful Thing"
+      },
+      {
+        "id": "ritual-10",
+        "number": 10,
+        "title": "Milestone Mark"
+      }
+    ]
+  },
+  {
+    "id": "ritual-6",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 6,
+    "title": "Finish Together",
+    "duration": "1–5 min",
+    "durationSource": "1–5 Minutes",
+    "subtype": "",
+    "search": "6 finish together ritual 1–5 minutes",
+    "image": "assets/ritual-6.webp",
+    "preview": "“End as a crew, not as a collection of finish times.” Regroup shortly before the endpoint and complete the final section together. People may have moved at different speeds or carried different loads. The shared finish creates a clear endpoint without pretending everyone had the same experience.",
+    "related": [
+      {
+        "id": "ritual-4",
+        "number": 4,
+        "title": "Restart Together"
+      },
+      {
+        "id": "ritual-5",
+        "number": 5,
+        "title": "Hard Bit Done"
+      },
+      {
+        "id": "ritual-7",
+        "number": 7,
+        "title": "One Useful Thing"
+      }
+    ]
+  },
+  {
+    "id": "ritual-7",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 7,
+    "title": "One Useful Thing",
+    "duration": "2–5 min",
+    "durationSource": "2–5 Minutes",
+    "subtype": "",
+    "search": "7 one useful thing ritual 2–5 minutes",
+    "image": "assets/ritual-7.webp",
+    "preview": "“What from today is worth remembering?” At the end, give people the option to name one thing worth carrying forward. It can be practical, funny or ordinary. The purpose is useful recall, not deep reflection.",
+    "related": [
+      {
+        "id": "ritual-5",
+        "number": 5,
+        "title": "Hard Bit Done"
+      },
+      {
+        "id": "ritual-6",
+        "number": 6,
+        "title": "Finish Together"
+      },
+      {
+        "id": "ritual-10",
+        "number": 10,
+        "title": "Milestone Mark"
+      }
+    ]
+  },
+  {
+    "id": "ritual-8",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 8,
+    "title": "Gear Home",
+    "duration": "1–3 min",
+    "durationSource": "1–3 Minutes",
+    "subtype": "",
+    "search": "8 gear home ritual 1–3 minutes",
+    "image": "assets/ritual-8.webp",
+    "preview": "“Do not leave equipment to somebody else's memory.” Make equipment responsibility part of finishing. Borrowed and shared gear should leave with a known person rather than being forgotten or assumed to belong to somebody else.",
+    "related": [
+      {
+        "id": "ritual-1",
+        "number": 1,
+        "title": "Ready in 60"
+      },
+      {
+        "id": "ritual-6",
+        "number": 6,
+        "title": "Finish Together"
+      },
+      {
+        "id": "ritual-9",
+        "number": 9,
+        "title": "Leave It Better"
+      }
+    ]
+  },
+  {
+    "id": "ritual-9",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 9,
+    "title": "Leave It Better",
+    "duration": "1–3 min",
+    "durationSource": "1–3 Minutes",
+    "subtype": "",
+    "search": "9 leave it better ritual 1–3 minutes",
+    "image": "assets/ritual-9.webp",
+    "preview": "“When the crew leaves, it should not leave a mess behind.” Before leaving a stop or endpoint, check the immediate area. Take responsibility for what the crew brought. Where sensible, pick up a little ordinary litter as well.",
+    "related": [
+      {
+        "id": "ritual-6",
+        "number": 6,
+        "title": "Finish Together"
+      },
+      {
+        "id": "ritual-8",
+        "number": 8,
+        "title": "Gear Home"
+      },
+      {
+        "id": "ritual-10",
+        "number": 10,
+        "title": "Milestone Mark"
+      }
+    ]
+  },
+  {
+    "id": "ritual-10",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 10,
+    "title": "Milestone Mark",
+    "duration": "1–3 min",
+    "durationSource": "1–3 Minutes",
+    "subtype": "",
+    "search": "10 milestone mark ritual 1–3 minutes",
+    "image": "assets/ritual-10.webp",
+    "preview": "“Notice what matters without turning it into a leaderboard.” Some moments deserve to be noticed because they connect one session to the larger story of the crew. That might be a first ruck, a return, an anniversary or something significant completed together.",
+    "related": [
+      {
+        "id": "ritual-5",
+        "number": 5,
+        "title": "Hard Bit Done"
+      },
+      {
+        "id": "ritual-7",
+        "number": 7,
+        "title": "One Useful Thing"
+      },
+      {
+        "id": "ritual-9",
+        "number": 9,
+        "title": "Leave It Better"
+      }
+    ]
+  },
+  {
+    "id": "ritual-11",
+    "category": "Ritual",
+    "catKey": "ritual",
+    "symbol": "△",
+    "color": "#34424E",
+    "dark": "#26343F",
+    "number": 11,
+    "title": "First Block Easy",
+    "duration": "3–8 min",
+    "durationSource": "3–8 min",
+    "subtype": "",
+    "image": "assets/ritual-11.svg",
+    "preview": "Make the opening section of the session a deliberate settling period. People need time to find their stride, settle their pack, judge clothing, and see how the group is moving that day. Starting under control makes it easier to increase effort later if that is part of the session.",
+    "transcript": "“Settle first. Build later.”\nIntroduction\nMake the opening section of the session a deliberate settling period. People need time to find their stride, settle their pack, judge clothing, and see how the group is moving that day. Starting under control makes it easier to increase effort later if that is part of the session.\nWhen to use\nMost loaded sessions, especially mixed fitness levels, colder starts or unfamiliar equipment. After leaving the meeting point.\nSteps\n1. Start at an intentionally manageable pace.\n2. Let the group settle into movement.\n3. Allow small strap or clothing adjustments where practical.\n4. Watch whether the crew is naturally staying together.\n5. After the first section, move into the planned session pace or activity.\nTips\nEasy is relative to the group. This is a settling ritual, not a performance test or prescribed warm-up. Speak up if something is wrong. The exact time or distance can vary.\nOrigin\nCrewTactics — restored from the original Ritual deck.",
+    "search": "First Block Easy ritual 3–8 min “Settle first. Build later.”\nIntroduction\nMake the opening section of the session a deliberate settling period. People need time to find their stride, settle their pack, judge clothing, and see how the group is moving that day. Starting under control makes it easier to increase effort later if that is part of the session.\nWhen to use\nMost loaded sessions, especially mixed fitness levels, colder starts or unfamiliar equipment. After leaving the meeting point.\nSteps\n1. Start at an intentionally manageable pace.\n2. Let the group settle into movement.\n3. Allow small strap or clothing adjustments where practical.\n4. Watch whether the crew is naturally staying together.\n5. After the first section, move into the planned session pace or activity.\nTips\nEasy is relative to the group. This is a settling ritual, not a performance test or prescribed warm-up. Speak up if something is wrong. The exact time or distance can vary.\nOrigin\nCrewTactics — restored from the original Ritual deck.",
+    "related": [
+      {
+        "id": "ritual-1",
+        "number": 1,
+        "title": "Ready in 60"
+      },
+      {
+        "id": "ritual-3",
+        "number": 3,
+        "title": "First Five Quiet"
+      },
+      {
+        "id": "safeguard-2",
+        "number": 2,
+        "title": "Load Check"
+      }
+    ]
+  },
+  {
+    "id": "leadership-1",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 1,
+    "title": "One Thing Yours",
+    "duration": "10–30 min",
+    "durationSource": "10–30 min",
+    "subtype": "",
+    "search": "1 one thing yours leadership 10–30 min take one real job. own it. leadership does not have to begin with running the whole session. give one participant responsibility for one real, bounded task. they decide how to handle it, keep track of it, and make sure it gets done or properly handed over. the task should matter, but mistakes should remain easy to correct. good for: newer participants or first leadership opportunities. best with: real session tasks rather than invented exercises. leader note: give ownership, not constant supervision. avoid: tasks where a mistake could create a serious safety problem. choose one useful task with a clear end point. give it to one participant and explain the desired outcome. make clear what they can decide themselves. let them handle it without unnecessary intervention. check the result when the task finishes. if responsibility continues, hand it over clearly. start small: timekeeping, organising a regroup, managing one piece of shared equipment, or coordinating one short task. do not give detailed instructions and then call it ownership. a participant can ask for help without giving up ownership. as people gain experience, they can offer to take ownership of something that genuinely needs doing.",
+    "image": "assets/leadership-1.webp",
+    "preview": "Take one real job. Own it. Leadership does not have to begin with running the whole session. Give one participant responsibility for one real, bounded task. They decide how to handle it, keep track of it, and make sure it gets done or properly handed over. The task should matter, but mistakes should remain easy to correct. Good for: newer participants or fir",
+    "related": [
+      {
+        "id": "leadership-4",
+        "number": 4,
+        "title": "Own The Next Leg"
+      },
+      {
+        "id": "leadership-14",
+        "number": 14,
+        "title": "Handover In Sixty"
+      },
+      {
+        "id": "leadership-17",
+        "number": 17,
+        "title": "Let Them Lead"
+      }
+    ]
+  },
+  {
+    "id": "leadership-2",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 2,
+    "title": "Thirty-Second Brief",
+    "duration": "2–5 min",
+    "durationSource": "2–5 min",
+    "subtype": "",
+    "search": "2 thirty-second brief leadership 2–5 min give people what they need to act. a useful brief does not contain everything the speaker knows. it gives the crew enough information to understand what is happening, what they need to do, and anything that matters before they start. this card practises getting there quickly. before: a route section, challenge, regroup or change. good for: participants who tend to over-explain or assume others already know. best with: real instructions. avoid: turning the time limit into a speed-speaking contest. give one participant something real to explain. give them a moment to organise their thoughts. they brief the crew in roughly 30 seconds. the crew should understand the objective, what happens next and any important constraint. clarify anything essential that was missed. continue the session. clear matters more than fast. leave out background information that does not change what people do. names, direction, timing and responsibility often matter more than explanation. if the task is complicated, use the principle rather than worshipping the timer. this can be done casually without announcing it as an exercise.",
+    "image": "assets/leadership-2.webp",
+    "preview": "Give people what they need to act. A useful brief does not contain everything the speaker knows. It gives the crew enough information to understand what is happening, what they need to do, and anything that matters before they start. This card practises getting there quickly. Before: a route section, challenge, regroup or change. Good for: participants who t",
+    "related": [
+      {
+        "id": "leadership-3",
+        "number": 3,
+        "title": "Say It Back"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      },
+      {
+        "id": "leadership-14",
+        "number": 14,
+        "title": "Handover In Sixty"
+      }
+    ]
+  },
+  {
+    "id": "leadership-3",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 3,
+    "title": "Say It Back",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "search": "3 say it back leadership 3–5 min saying it is not the same as being understood. instructions can sound perfectly clear to the person giving them and still produce different interpretations. this card checks the result of the communication rather than the speaker’s intention. after: a brief, change or multi-step instruction. good for: tasks where misunderstanding would create confusion. best with: short practical instructions. avoid: making participants repeat sentences word for word. one participant gives the instruction normally. ask another person to explain what they think happens next. they use their own words. compare their understanding with the intended plan. fix only the points that matter. start the task. this is a check, not a memory test. ask “what are we doing?”, not “were you listening?” different wording is fine if the meaning is correct. if several people misunderstood the same point, improve the original explanation. rotate who gives and receives instructions.",
+    "image": "assets/leadership-3.webp",
+    "preview": "Saying it is not the same as being understood. Instructions can sound perfectly clear to the person giving them and still produce different interpretations. This card checks the result of the communication rather than the speaker’s intention. After: a brief, change or multi-step instruction. Good for: tasks where misunderstanding would create confusion. Best",
+    "related": [
+      {
+        "id": "leadership-2",
+        "number": 2,
+        "title": "Thirty-Second Brief"
+      },
+      {
+        "id": "leadership-7",
+        "number": 7,
+        "title": "Keep Everyone In"
+      },
+      {
+        "id": "leadership-14",
+        "number": 14,
+        "title": "Handover In Sixty"
+      }
+    ]
+  },
+  {
+    "id": "leadership-4",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 4,
+    "title": "Own The Next Leg",
+    "duration": "10–20 min",
+    "durationSource": "10–20 min",
+    "subtype": "",
+    "search": "4 own the next leg leadership 10–20 min for the next section, you own what happens next. one participant takes responsibility for the next real section of the ruck. they are not expected to become the permanent leader. they simply own a bounded period where they must keep track of direction, progress, communication and the crew. during: ordinary movement. good for: combining several leadership behaviours naturally. best with: a straightforward section with manageable consequences. avoid: complex road crossings, difficult terrain or situations where the established leader needs direct control. define where the participant’s responsibility begins and ends. give them the information they genuinely need. they coordinate the section. they communicate route, pace or regroup changes when needed. the established leader steps in for safety, significant session consequences, or when the task is no longer recoverable by the participant. at the agreed point, responsibility ends or is handed over. this is not a navigation test. the participant may ask others for information. good leadership may include slowing down, regrouping or changing the approach. avoid correcting every small imperfection.",
+    "image": "assets/leadership-4.webp",
+    "preview": "For the next section, you own what happens next. One participant takes responsibility for the next real section of the ruck. They are not expected to become the permanent leader. They simply own a bounded period where they must keep track of direction, progress, communication and the crew. During: ordinary movement. Good for: combining several leadership beh",
+    "related": [
+      {
+        "id": "leadership-1",
+        "number": 1,
+        "title": "One Thing Yours"
+      },
+      {
+        "id": "leadership-7",
+        "number": 7,
+        "title": "Keep Everyone In"
+      },
+      {
+        "id": "leadership-14",
+        "number": 14,
+        "title": "Handover In Sixty"
+      }
+    ]
+  },
+  {
+    "id": "leadership-5",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 5,
+    "title": "Three Jobs, One Goal",
+    "duration": "10–15 min",
+    "durationSource": "10–15 min",
+    "subtype": "",
+    "search": "5 three jobs, one goal leadership 10–15 min one objective. decide who owns what. give one participant an objective that contains several small tasks. their job is not to do everything. their job is to decide how the work should be divided, make ownership clear, and keep the pieces connected. good for: delegation and coordination. best with: three or more participants. during: a practical crew task or short challenge. avoid: creating unnecessary jobs merely to make the exercise complicated. give one participant a clear objective with two or three parts. let them decide what they will handle and what others should own. they assign the work and confirm that everyone understands. start the task. halfway through, allow the lead to change responsibilities if the original allocation is not working. finish when the objective is complete. the delegated tasks should be meaningful. do not require equal work. use people where they make sense. good delegation still requires awareness of what is happening. if the lead starts doing everything themselves, let the consequence become visible before coaching.",
+    "image": "assets/leadership-5.webp",
+    "preview": "One objective. Decide who owns what. Give one participant an objective that contains several small tasks. Their job is not to do everything. Their job is to decide how the work should be divided, make ownership clear, and keep the pieces connected. Good for: delegation and coordination. Best with: three or more participants. During: a practical crew task or ",
+    "related": [
+      {
+        "id": "leadership-1",
+        "number": 1,
+        "title": "One Thing Yours"
+      },
+      {
+        "id": "leadership-6",
+        "number": 6,
+        "title": "Pair Lead"
+      },
+      {
+        "id": "leadership-10",
+        "number": 10,
+        "title": "What Comes First?"
+      }
+    ]
+  },
+  {
+    "id": "leadership-6",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 6,
+    "title": "Pair Lead",
+    "duration": "10–15 min",
+    "durationSource": "10–15 min",
+    "subtype": "",
+    "search": "6 pair lead leadership 10–15 min share responsibility without assuming the other person handled it. two participants jointly own one task. before starting, they must decide how responsibility will be divided. the exercise exposes a common problem in shared leadership: everyone thinks someone else has something covered. good for: participants ready for more than individual micro-tasks. best with: practical tasks containing several parts. avoid: roles that need one clear safety decision-maker. leader note: observe the coordination between the pair, not just the final result. give two participants one shared objective. give them a short moment to organise themselves. they state who owns which parts. start the task. they communicate changes between themselves as needed. finish when the objective is complete. shared leadership should not mean duplicated leadership. let the pair divide responsibility naturally. they may renegotiate roles during the task. watch for assumptions rather than demanding constant communication. keep the objective simple enough that managing the partnership remains the main challenge.",
+    "image": "assets/leadership-6.webp",
+    "preview": "Share responsibility without assuming the other person handled it. Two participants jointly own one task. Before starting, they must decide how responsibility will be divided. The exercise exposes a common problem in shared leadership: everyone thinks someone else has something covered. Good for: participants ready for more than individual micro-tasks. Best ",
+    "related": [
+      {
+        "id": "leadership-5",
+        "number": 5,
+        "title": "Three Jobs, One Goal"
+      },
+      {
+        "id": "leadership-8",
+        "number": 8,
+        "title": "One Voice"
+      },
+      {
+        "id": "leadership-14",
+        "number": 14,
+        "title": "Handover In Sixty"
+      }
+    ]
+  },
+  {
+    "id": "leadership-7",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 7,
+    "title": "Keep Everyone In",
+    "duration": "10–20 min",
+    "durationSource": "10–20 min",
+    "subtype": "",
+    "search": "7 keep everyone in leadership 10–20 min keep the whole crew inside the same plan. a crew can still be physically together while operating on different information. one participant takes responsibility for making sure everyone who needs the plan, change, or instruction actually gets it. during: moving sections where information can easily be missed. good for: medium or larger crews. best with: changes, instructions or decisions that affect the whole group. avoid: treating different walking speeds as misconduct. give one participant responsibility for keeping the crew informed during the section. define what information matters. as the group moves, they notice who may have missed a change or instruction. they use regrouping, direct communication or another participant to close the gap. check that the relevant people now understand. continue. the objective is shared information, not a tight formation. physical separation is only one way information gaps appear. do not force someone to maintain an unsuitable pace. the lead can use other participants to help keep people connected. keep traffic and route safety under normal leader oversight.",
+    "image": "assets/leadership-7.webp",
+    "preview": "Keep the whole crew inside the same plan. A crew can still be physically together while operating on different information. One participant takes responsibility for making sure everyone who needs the plan, change, or instruction actually gets it. During: moving sections where information can easily be missed. Good for: medium or larger crews. Best with: chan",
+    "related": [
+      {
+        "id": "leadership-2",
+        "number": 2,
+        "title": "Thirty-Second Brief"
+      },
+      {
+        "id": "leadership-4",
+        "number": 4,
+        "title": "Own The Next Leg"
+      },
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      }
+    ]
+  },
+  {
+    "id": "leadership-8",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 8,
+    "title": "One Voice",
+    "duration": "5–15 min",
+    "durationSource": "5–15 min",
+    "subtype": "",
+    "search": "8 one voice leadership 5–15 min everyone can contribute. someone still needs to own the decision. groups become difficult to coordinate when several people give competing directions at once. for one bounded task, make decision ownership explicit while keeping input open. good for: busy or talkative groups. during: tasks with several possible approaches. best with: situations where participants have useful ideas. avoid: using the card to silence disagreement. name one participant as the decision owner for the task. make clear that everyone may still provide relevant information. the decision owner listens, decides and communicates what the group will do. once the decision is clear, move forward with it unless relevant new information appears. new important information can reopen the decision. responsibility ends with the task. “one voice” means clear ownership, not one person doing all the talking. useful challenge is allowed. the lead does not need to use every suggestion. avoid reopening minor decisions unless you have information that could materially change them. keep the role temporary.",
+    "image": "assets/leadership-8.webp",
+    "preview": "Everyone can contribute. Someone still needs to own the decision. Groups become difficult to coordinate when several people give competing directions at once. For one bounded task, make decision ownership explicit while keeping input open. Good for: busy or talkative groups. During: tasks with several possible approaches. Best with: situations where particip",
+    "related": [
+      {
+        "id": "leadership-6",
+        "number": 6,
+        "title": "Pair Lead"
+      },
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      },
+      {
+        "id": "leadership-16",
+        "number": 16,
+        "title": "Raise It Clearly"
+      }
+    ]
+  },
+  {
+    "id": "leadership-9",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 9,
+    "title": "Decide Or Ask",
+    "duration": "5–10 min",
+    "durationSource": "5–10 min",
+    "subtype": "",
+    "search": "9 decide or ask leadership 5–10 min good judgement includes knowing when someone else should answer. leadership does not mean personally deciding everything. when a small issue appears, the responsible participant chooses between acting with the information available, finding one missing piece of information, or asking someone better placed to decide. good for: judgement and confidence. best with: real low-consequence questions. leader note: asking for help can be the correct outcome. avoid: manufactured dilemmas with hidden “right” answers. give the participant responsibility for a small decision. they identify what they currently know. they choose one action: decide, find out, or ask. they act on that choice. once enough information exists, make the decision. continue. do not reward speed by itself. several answers may be reasonable. avoid endless information gathering for small decisions. asking a knowledgeable person is different from handing every decision upward. make consequences appropriate for the participant’s experience.",
+    "image": "assets/leadership-9.webp",
+    "preview": "Good judgement includes knowing when someone else should answer. Leadership does not mean personally deciding everything. When a small issue appears, the responsible participant chooses between acting with the information available, finding one missing piece of information, or asking someone better placed to decide. Good for: judgement and confidence. Best w",
+    "related": [
+      {
+        "id": "leadership-10",
+        "number": 10,
+        "title": "What Comes First?"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      },
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      }
+    ]
+  },
+  {
+    "id": "leadership-10",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 10,
+    "title": "What Comes First?",
+    "duration": "5–10 min",
+    "durationSource": "5–10 min",
+    "subtype": "",
+    "search": "10 what comes first? leadership 5–10 min not everything needs attention at the same time. several small demands arrive together. one participant has to decide what should happen first, what can wait, and what can be given to someone else. good for: prioritisation. best with: two or three simple competing tasks. during: a real activity where multiple needs naturally appear. avoid: artificial emergencies or safety-critical overload. give the participant responsibility for the objective. present or identify two or three small demands. they decide what needs attention first. they state what will happen now, later, or through someone else. start with the first priority. reassess if circumstances change. there does not need to be one perfect order. delegating something is a valid prioritisation decision. look for participants who try to do all tasks personally. the lead should be able to explain their order in plain language. more demands do not automatically make the exercise better.",
+    "image": "assets/leadership-10.webp",
+    "preview": "Not everything needs attention at the same time. Several small demands arrive together. One participant has to decide what should happen first, what can wait, and what can be given to someone else. Good for: prioritisation. Best with: two or three simple competing tasks. During: a real activity where multiple needs naturally appear. Avoid: artificial emergen",
+    "related": [
+      {
+        "id": "leadership-5",
+        "number": 5,
+        "title": "Three Jobs, One Goal"
+      },
+      {
+        "id": "leadership-9",
+        "number": 9,
+        "title": "Decide Or Ask"
+      },
+      {
+        "id": "leadership-12",
+        "number": 12,
+        "title": "Shrink The Plan"
+      }
+    ]
+  },
+  {
+    "id": "leadership-11",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 11,
+    "title": "Plan B",
+    "duration": "5–15 min",
+    "durationSource": "5–15 min",
+    "subtype": "",
+    "search": "11 plan b leadership 5–15 min the original plan stopped working. make another one. real sessions change. a route closes. a location is occupied. equipment is unavailable. timing slips. a planned activity no longer fits. one participant adapts the plan without turning a minor disruption into a crisis. trigger: a genuine change during the session. good for: flexible leadership. best with: problems where several reasonable alternatives exist. avoid: inventing dramatic emergency scenarios. state what has changed. give one participant responsibility for the adjustment. they identify what the crew is still trying to achieve. they choose a workable alternative. they communicate the new plan clearly. continue. preserve the objective when useful, not the original method. simple alternatives are usually better than elaborate ones. ask others for local knowledge when needed. a plan b can also mean dropping the activity. keep established leader control over genuine safety decisions.",
+    "image": "assets/leadership-11.webp",
+    "preview": "The original plan stopped working. Make another one. Real sessions change. A route closes. A location is occupied. Equipment is unavailable. Timing slips. A planned activity no longer fits. One participant adapts the plan without turning a minor disruption into a crisis. Trigger: a genuine change during the session. Good for: flexible leadership. Best with: ",
+    "related": [
+      {
+        "id": "leadership-2",
+        "number": 2,
+        "title": "Thirty-Second Brief"
+      },
+      {
+        "id": "leadership-12",
+        "number": 12,
+        "title": "Shrink The Plan"
+      },
+      {
+        "id": "leadership-13",
+        "number": 13,
+        "title": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "leadership-12",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 12,
+    "title": "Shrink The Plan",
+    "duration": "5–10 min",
+    "durationSource": "5–10 min",
+    "subtype": "",
+    "search": "12 shrink the plan leadership 5–10 min if the full plan no longer fits, make it smaller. sometimes the right adaptation is not a clever replacement. it is doing less. this card practises reducing an objective when available time, people, energy or conditions no longer support the original version. trigger: the original objective is becoming unrealistic. good for: scope control and proportionate decisions. best with: activities that can be shortened or simplified. avoid: treating unnecessary persistence as leadership. identify what constraint has changed. state the essential outcome. remove or simplify anything that is no longer worth the cost. tell the crew what is changing. run the smaller plan. finish cleanly rather than trying to recover every lost element. smaller does not automatically mean worse. protect the useful part of the activity. do not create avoidable time pressure to save a plan. a participant should be able to explain what they removed and why. this is especially useful when session timing starts slipping.",
+    "image": "assets/leadership-12.webp",
+    "preview": "If the full plan no longer fits, make it smaller. Sometimes the right adaptation is not a clever replacement. It is doing less. This card practises reducing an objective when available time, people, energy or conditions no longer support the original version. Trigger: the original objective is becoming unrealistic. Good for: scope control and proportionate d",
+    "related": [
+      {
+        "id": "leadership-10",
+        "number": 10,
+        "title": "What Comes First?"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      },
+      {
+        "id": "leadership-13",
+        "number": 13,
+        "title": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "leadership-13",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 13,
+    "title": "Reset",
+    "duration": "3–10 min",
+    "durationSource": "3–10 min",
+    "subtype": "",
+    "search": "13 reset leadership 3–10 min if the group is confused, stop adding more instructions. sometimes a task is technically still running but coordination has broken down. people are doing different things, responsibilities are unclear, or instructions are piling on top of previous instructions. the useful leadership move may be to stop briefly and reset. trigger: visible confusion or conflicting action. good for: recovering coordination. best with: tasks where stopping is safe and easy. avoid: waiting until frustration has already escalated. pause the task. state the objective again in one sentence. identify what is currently unclear. clarify responsibilities or the next action. check that people understand. restart. reset early rather than adding more instructions. do not turn the pause into a lecture. fix only what caused the problem. if the plan itself is bad, change it rather than merely repeating it. a reset is a normal tool, not an admission of failure.",
+    "image": "assets/leadership-13.webp",
+    "preview": "If the group is confused, stop adding more instructions. Sometimes a task is technically still running but coordination has broken down. People are doing different things, responsibilities are unclear, or instructions are piling on top of previous instructions. The useful leadership move may be to stop briefly and reset. Trigger: visible confusion or conflic",
+    "related": [
+      {
+        "id": "leadership-3",
+        "number": 3,
+        "title": "Say It Back"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      },
+      {
+        "id": "leadership-12",
+        "number": 12,
+        "title": "Shrink The Plan"
+      }
+    ]
+  },
+  {
+    "id": "leadership-14",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 14,
+    "title": "Handover In Sixty",
+    "duration": "2–5 min",
+    "durationSource": "2–5 min",
+    "subtype": "",
+    "search": "14 handover in sixty leadership 2–5 min leave the next person with the information they actually need. responsibility becomes distributed only if it can move between people without losing important information. this card practises a short, practical handover. before: changing route lead, task owner, timekeeper or another session responsibility. good for: regular rotation. best with: real roles. avoid: turning a simple handover into a formal briefing ceremony. identify the incoming participant. the current owner explains what the crew is doing, where things stand, what happens next, and anything unresolved. the incoming person asks any necessary questions. confirm who now owns the responsibility. continue. aim for roughly one minute, not exactly sixty seconds. do not retell the whole history. mention unresolved problems rather than hiding them. the receiver shares responsibility for asking when something is unclear. use it during ordinary role changes; it does not need a formal start.",
+    "image": "assets/leadership-14.webp",
+    "preview": "Leave the next person with the information they actually need. Responsibility becomes distributed only if it can move between people without losing important information. This card practises a short, practical handover. Before: changing route lead, task owner, timekeeper or another session responsibility. Good for: regular rotation. Best with: real roles. Av",
+    "related": [
+      {
+        "id": "leadership-1",
+        "number": 1,
+        "title": "One Thing Yours"
+      },
+      {
+        "id": "leadership-4",
+        "number": 4,
+        "title": "Own The Next Leg"
+      },
+      {
+        "id": "leadership-6",
+        "number": 6,
+        "title": "Pair Lead"
+      }
+    ]
+  },
+  {
+    "id": "leadership-15",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 15,
+    "title": "Useful Input",
+    "duration": "5–10 min",
+    "durationSource": "5–10 min",
+    "subtype": "",
+    "search": "15 useful input leadership 5–10 min help the person leading without trying to become the person leading. a capable crew needs useful followers as much as capable leaders. participants practise giving the current lead relevant information, assistance or perspective without flooding them with advice or competing for control. good for: established groups where several people have experience. during: planning, route choices or team tasks. best with: situations where different people know different things. avoid: treating silence as good followership. make responsibility for the task clear. other participants notice information that may help the current lead. before speaking, they ask whether it changes the decision or helps the task. give the information briefly. let the responsible person decide what to do with it. continue supporting the agreed plan. facts, observations and useful options usually help more than running commentary. the lead does not need to accept every suggestion. do not repeat the same point simply because your suggestion was not chosen. useful support can also mean taking a task when asked. use raise it clearly when the issue is a concern or contradiction that needs explicit challenge.",
+    "image": "assets/leadership-15.webp",
+    "preview": "Help the person leading without trying to become the person leading. A capable crew needs useful followers as much as capable leaders. Participants practise giving the current lead relevant information, assistance or perspective without flooding them with advice or competing for control. Good for: established groups where several people have experience. Duri",
+    "related": [
+      {
+        "id": "leadership-8",
+        "number": 8,
+        "title": "One Voice"
+      },
+      {
+        "id": "leadership-9",
+        "number": 9,
+        "title": "Decide Or Ask"
+      },
+      {
+        "id": "leadership-16",
+        "number": 16,
+        "title": "Raise It Clearly"
+      }
+    ]
+  },
+  {
+    "id": "leadership-16",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 16,
+    "title": "Raise It Clearly",
+    "duration": "5–10 min",
+    "durationSource": "5–10 min",
+    "subtype": "",
+    "search": "16 raise it clearly leadership 5–10 min if something matters, make it easy for the group to understand why. supporting the current lead does not mean staying quiet when something important has been missed. this card practises raising a concern clearly without turning every disagreement into a contest for control. good for: constructive challenge. best with: real low-stakes problems or observations. examples: missing information, unclear ownership, wrong assumption, overlooked constraint. avoid: creating arguments for entertainment. identify the issue. state what you observed. explain briefly why it matters. add a practical suggestion if you have one. let the responsible person respond or decide. if new information changes the situation, adapt. separate observation from assumption. keep the message proportionate to the issue. a concern does not need a ready-made solution. if the matter is immediate safety, raise it directly rather than waiting for the exercise format. challenge the problem, not the person.",
+    "image": "assets/leadership-16.webp",
+    "preview": "If something matters, make it easy for the group to understand why. Supporting the current lead does not mean staying quiet when something important has been missed. This card practises raising a concern clearly without turning every disagreement into a contest for control. Good for: constructive challenge. Best with: real low-stakes problems or observations",
+    "related": [
+      {
+        "id": "leadership-8",
+        "number": 8,
+        "title": "One Voice"
+      },
+      {
+        "id": "leadership-9",
+        "number": 9,
+        "title": "Decide Or Ask"
+      },
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      }
+    ]
+  },
+  {
+    "id": "leadership-17",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 17,
+    "title": "Let Them Lead",
+    "duration": "10–20 min",
+    "durationSource": "10–20 min",
+    "subtype": "",
+    "search": "17 let them lead leadership 10–20 min do not solve every problem before someone else gets a chance. experienced crew members can unintentionally prevent others from developing. for one bounded task, the more experienced participants deliberately make space for someone else to lead. they still contribute when needed. they simply stop automatically taking over. good for: established crews with several confident regulars. best with: a newer or quieter participant holding a manageable responsibility. avoid: withholding genuinely important safety information. leader note: this card is aimed as much at experienced followers as the person leading. give one participant ownership of a bounded task. tell experienced members that their job is to support rather than take over. let the participant make ordinary decisions. others provide information when useful. step in for safety, significant session consequences, or when the task is no longer recoverable by the participant. finish the task under the assigned lead. silence is not the goal. appropriate support is. small imperfect decisions are part of learning. do not manufacture failure to “teach a lesson.” watch for people answering questions that were directed to the current lead.",
+    "image": "assets/leadership-17.webp",
+    "preview": "Do not solve every problem before someone else gets a chance. Experienced crew members can unintentionally prevent others from developing. For one bounded task, the more experienced participants deliberately make space for someone else to lead. They still contribute when needed. They simply stop automatically taking over. Good for: established crews with sev",
+    "related": [
+      {
+        "id": "leadership-1",
+        "number": 1,
+        "title": "One Thing Yours"
+      },
+      {
+        "id": "leadership-8",
+        "number": 8,
+        "title": "One Voice"
+      },
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      }
+    ]
+  },
+  {
+    "id": "leadership-18",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 18,
+    "title": "Listen First",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-18.svg",
+    "preview": "When a real task becomes unclear, a leader can miss useful information by immediately explaining what should happen.",
+    "transcript": "“Understand before you take over.”\nIntroduction\nWhen a real task becomes unclear, a leader can miss useful information by immediately explaining what should happen.\nWhen to use\nBefore deciding how to handle a small problem or a new task.\nSteps\n1. Ask the people closest to the task what they have noticed.\n2. Listen without interrupting or preparing a rebuttal.\n3. Summarise the useful facts and ask what you missed.\n4. Decide or ask for the next piece of information.\nTips\nListening is not waiting indefinitely. Act immediately when safety requires it. Notice whether the information changed the plan.\nOrigin\nCrewTactics — adapted from ct-lead-1.",
+    "search": "Listen First leadership 3–5 min “Understand before you take over.”\nIntroduction\nWhen a real task becomes unclear, a leader can miss useful information by immediately explaining what should happen.\nWhen to use\nBefore deciding how to handle a small problem or a new task.\nSteps\n1. Ask the people closest to the task what they have noticed.\n2. Listen without interrupting or preparing a rebuttal.\n3. Summarise the useful facts and ask what you missed.\n4. Decide or ask for the next piece of information.\nTips\nListening is not waiting indefinitely. Act immediately when safety requires it. Notice whether the information changed the plan.\nOrigin\nCrewTactics — adapted from ct-lead-1.",
+    "related": [
+      {
+        "id": "leadership-9",
+        "number": 9,
+        "title": "Decide Or Ask"
+      },
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      },
+      {
+        "id": "leadership-16",
+        "number": 16,
+        "title": "Raise It Clearly"
+      }
+    ]
+  },
+  {
+    "id": "leadership-19",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 19,
+    "title": "Ask Before Helping",
+    "duration": "2–5 min",
+    "durationSource": "2–5 min",
+    "subtype": "",
+    "image": "assets/leadership-19.svg",
+    "preview": "A well-meant offer can create more work if it ignores what the other person needs.",
+    "transcript": "“Find out what would actually help.”\nIntroduction\nA well-meant offer can create more work if it ignores what the other person needs.\nWhen to use\nA teammate is working on a task, adjusting equipment or asking for support.\nSteps\n1. Ask: What would help right now?\n2. Listen to the answer without assuming.\n3. Agree what you will do, if anything.\n4. Check afterwards whether the help was useful.\nTips\nAccept no for an answer. Do not ask for personal details or delay urgent assistance.\nOrigin\nCrewTactics — adapted from ct-lead-4.",
+    "search": "Ask Before Helping leadership 2–5 min “Find out what would actually help.”\nIntroduction\nA well-meant offer can create more work if it ignores what the other person needs.\nWhen to use\nA teammate is working on a task, adjusting equipment or asking for support.\nSteps\n1. Ask: What would help right now?\n2. Listen to the answer without assuming.\n3. Agree what you will do, if anything.\n4. Check afterwards whether the help was useful.\nTips\nAccept no for an answer. Do not ask for personal details or delay urgent assistance.\nOrigin\nCrewTactics — adapted from ct-lead-4.",
+    "related": [
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      },
+      {
+        "id": "leadership-17",
+        "number": 17,
+        "title": "Let Them Lead"
+      },
+      {
+        "id": "safeguard-2",
+        "number": 2,
+        "title": "Load Check"
+      }
+    ]
+  },
+  {
+    "id": "leadership-20",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 20,
+    "title": "Own the Mistake",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-20.svg",
+    "preview": "When a small mistake affects the crew, taking responsibility helps others understand what needs correcting.",
+    "transcript": "“Name it. Fix it. Move on.”\nIntroduction\nWhen a small mistake affects the crew, taking responsibility helps others understand what needs correcting.\nWhen to use\nAfter a real, low-stakes mistake in a shared task.\nSteps\n1. State what you did or missed in plain language.\n2. Explain the practical effect without shifting blame.\n3. Agree one immediate correction.\n4. Check whether the correction worked.\nTips\nNo forced confession or public shaming. Separate what happened from assumptions about intent.\nOrigin\nCrewTactics — adapted from ct-lead-3.",
+    "search": "Own the Mistake leadership 3–5 min “Name it. Fix it. Move on.”\nIntroduction\nWhen a small mistake affects the crew, taking responsibility helps others understand what needs correcting.\nWhen to use\nAfter a real, low-stakes mistake in a shared task.\nSteps\n1. State what you did or missed in plain language.\n2. Explain the practical effect without shifting blame.\n3. Agree one immediate correction.\n4. Check whether the correction worked.\nTips\nNo forced confession or public shaming. Separate what happened from assumptions about intent.\nOrigin\nCrewTactics — adapted from ct-lead-3.",
+    "related": [
+      {
+        "id": "leadership-13",
+        "number": 13,
+        "title": "Reset"
+      },
+      {
+        "id": "leadership-16",
+        "number": 16,
+        "title": "Raise It Clearly"
+      },
+      {
+        "id": "ritual-7",
+        "number": 7,
+        "title": "One Useful Thing"
+      }
+    ]
+  },
+  {
+    "id": "leadership-21",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 21,
+    "title": "Useful Feedback",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-21.svg",
+    "preview": "Feedback is useful when it describes a specific action, its effect, and a realistic improvement.",
+    "transcript": "“Give someone something they can use.”\nIntroduction\nFeedback is useful when it describes a specific action, its effect, and a realistic improvement.\nWhen to use\nAfter a bounded task, with the other person's agreement.\nSteps\n1. Ask whether they want feedback now.\n2. Describe one thing you actually observed.\n3. Explain the effect on the shared task.\n4. Agree one practical thing to keep or try next time.\nTips\nDiscuss behavior rather than personality. Keep it specific and allow disagreement. Choose a private setting when appropriate.\nOrigin\nCrewTactics — adapted from ct-lead-7.",
+    "search": "Useful Feedback leadership 3–5 min “Give someone something they can use.”\nIntroduction\nFeedback is useful when it describes a specific action, its effect, and a realistic improvement.\nWhen to use\nAfter a bounded task, with the other person's agreement.\nSteps\n1. Ask whether they want feedback now.\n2. Describe one thing you actually observed.\n3. Explain the effect on the shared task.\n4. Agree one practical thing to keep or try next time.\nTips\nDiscuss behavior rather than personality. Keep it specific and allow disagreement. Choose a private setting when appropriate.\nOrigin\nCrewTactics — adapted from ct-lead-7.",
+    "related": [
+      {
+        "id": "leadership-15",
+        "number": 15,
+        "title": "Useful Input"
+      },
+      {
+        "id": "leadership-17",
+        "number": 17,
+        "title": "Let Them Lead"
+      },
+      {
+        "id": "ritual-7",
+        "number": 7,
+        "title": "One Useful Thing"
+      }
+    ]
+  },
+  {
+    "id": "leadership-22",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 22,
+    "title": "Make Yourself Understood",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-22.svg",
+    "preview": "Wind, distance, movement and ordinary background noise can make a simple message difficult to hear.",
+    "transcript": "“Change how you communicate, not just how loudly.”\nIntroduction\nWind, distance, movement and ordinary background noise can make a simple message difficult to hear.\nWhen to use\nA safe moving section or a noisy meeting point.\nSteps\n1. Choose one useful message for a teammate.\n2. Get their attention, face them when practical and use plain words.\n3. Agree a simple acknowledgement if speech is difficult.\n4. Ask them to repeat the essential point; adjust if it was missed.\nTips\nDo not distract people from safe footing or traffic. No special codes are needed.\nOrigin\nCrewTactics — adapted from ct-comm-3 and ct-comm-4.",
+    "search": "Make Yourself Understood leadership 3–5 min “Change how you communicate, not just how loudly.”\nIntroduction\nWind, distance, movement and ordinary background noise can make a simple message difficult to hear.\nWhen to use\nA safe moving section or a noisy meeting point.\nSteps\n1. Choose one useful message for a teammate.\n2. Get their attention, face them when practical and use plain words.\n3. Agree a simple acknowledgement if speech is difficult.\n4. Ask them to repeat the essential point; adjust if it was missed.\nTips\nDo not distract people from safe footing or traffic. No special codes are needed.\nOrigin\nCrewTactics — adapted from ct-comm-3 and ct-comm-4.",
+    "related": [
+      {
+        "id": "leadership-2",
+        "number": 2,
+        "title": "Thirty-Second Brief"
+      },
+      {
+        "id": "leadership-3",
+        "number": 3,
+        "title": "Say It Back"
+      },
+      {
+        "id": "leadership-7",
+        "number": 7,
+        "title": "Keep Everyone In"
+      }
+    ]
+  },
+  {
+    "id": "leadership-23",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 23,
+    "title": "What Did We Assume?",
+    "duration": "5–8 min",
+    "durationSource": "5–8 min",
+    "subtype": "",
+    "image": "assets/leadership-23.svg",
+    "preview": "A plan can look sensible while depending on a fact nobody checked.",
+    "transcript": "“Find the assumption, not the person to blame.”\nIntroduction\nA plan can look sensible while depending on a fact nobody checked.\nWhen to use\nAfter an ordinary decision with a surprising result.\nSteps\n1. Recall what the group expected to happen.\n2. Separate what was known from what was assumed.\n3. Identify one assumption that mattered.\n4. Agree how to check it next time.\nTips\nKeep this about learning, not hindsight blame. Do not turn a small debrief into a formal investigation.\nOrigin\nCrewTactics — adapted from ct-comm-10.",
+    "search": "What Did We Assume? leadership 5–8 min “Find the assumption, not the person to blame.”\nIntroduction\nA plan can look sensible while depending on a fact nobody checked.\nWhen to use\nAfter an ordinary decision with a surprising result.\nSteps\n1. Recall what the group expected to happen.\n2. Separate what was known from what was assumed.\n3. Identify one assumption that mattered.\n4. Agree how to check it next time.\nTips\nKeep this about learning, not hindsight blame. Do not turn a small debrief into a formal investigation.\nOrigin\nCrewTactics — adapted from ct-comm-10.",
+    "related": [
+      {
+        "id": "leadership-9",
+        "number": 9,
+        "title": "Decide Or Ask"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      },
+      {
+        "id": "leadership-13",
+        "number": 13,
+        "title": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "leadership-24",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 24,
+    "title": "What Could Go Wrong?",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-24.svg",
+    "preview": "A short look at foreseeable problems can make an ordinary shared task easier to complete.",
+    "transcript": "“Find the likely problem before starting.”\nIntroduction\nA short look at foreseeable problems can make an ordinary shared task easier to complete.\nWhen to use\nBefore a real, low-risk activity with a clear objective.\nSteps\n1. Describe what a successful task looks like.\n2. Ask what realistic problem could prevent it.\n3. Choose one useful prevention or fallback.\n4. Confirm who will act if the problem occurs.\nTips\nChoose plausible problems, not imagined disasters. This is not a replacement for proper safety planning.\nOrigin\nCrewTactics — adapted from ct-dec-4.",
+    "search": "What Could Go Wrong? leadership 3–5 min “Find the likely problem before starting.”\nIntroduction\nA short look at foreseeable problems can make an ordinary shared task easier to complete.\nWhen to use\nBefore a real, low-risk activity with a clear objective.\nSteps\n1. Describe what a successful task looks like.\n2. Ask what realistic problem could prevent it.\n3. Choose one useful prevention or fallback.\n4. Confirm who will act if the problem occurs.\nTips\nChoose plausible problems, not imagined disasters. This is not a replacement for proper safety planning.\nOrigin\nCrewTactics — adapted from ct-dec-4.",
+    "related": [
+      {
+        "id": "leadership-5",
+        "number": 5,
+        "title": "Three Jobs, One Goal"
+      },
+      {
+        "id": "leadership-10",
+        "number": 10,
+        "title": "What Comes First?"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      }
+    ]
+  },
+  {
+    "id": "leadership-25",
+    "category": "Leadership",
+    "catKey": "leadership",
+    "symbol": "⬡",
+    "color": "#223A53",
+    "dark": "#142B43",
+    "number": 25,
+    "title": "Have We Seen This Before?",
+    "duration": "3–5 min",
+    "durationSource": "3–5 min",
+    "subtype": "",
+    "image": "assets/leadership-25.svg",
+    "preview": "An earlier experience may suggest a useful response, but conditions and people change.",
+    "transcript": "“Use experience without assuming the situations are identical.”\nIntroduction\nAn earlier experience may suggest a useful response, but conditions and people change.\nWhen to use\nA familiar-looking obstacle or coordination problem appears.\nSteps\n1. Ask whether anyone has handled something similar.\n2. Describe what worked or failed last time.\n3. Identify at least one relevant difference this time.\n4. Choose a small useful action and check the result.\nTips\nDo not assume experience makes a plan safe. Ask for other perspectives and change course if needed.\nOrigin\nCrewTactics — adapted from ct-adapt-8.",
+    "search": "Have We Seen This Before? leadership 3–5 min “Use experience without assuming the situations are identical.”\nIntroduction\nAn earlier experience may suggest a useful response, but conditions and people change.\nWhen to use\nA familiar-looking obstacle or coordination problem appears.\nSteps\n1. Ask whether anyone has handled something similar.\n2. Describe what worked or failed last time.\n3. Identify at least one relevant difference this time.\n4. Choose a small useful action and check the result.\nTips\nDo not assume experience makes a plan safe. Ask for other perspectives and change course if needed.\nOrigin\nCrewTactics — adapted from ct-adapt-8.",
+    "related": [
+      {
+        "id": "leadership-9",
+        "number": 9,
+        "title": "Decide Or Ask"
+      },
+      {
+        "id": "leadership-11",
+        "number": 11,
+        "title": "Plan B"
+      },
+      {
+        "id": "leadership-23",
+        "number": 23,
+        "title": "What Did We Assume?"
+      }
+    ]
+  },
+  {
+    "id": "safeguard-1",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 1,
+    "title": "Before We Move",
+    "duration": "2–3 min",
+    "durationSource": "2–3 MIN",
+    "subtype": "",
+    "search": "1 before we move safeguard 2–3 min anything worth fixing before we start? a small problem at the start can become a much bigger problem several kilometres later. before moving, give everyone a short chance to notice anything that could affect today’s session and deal with it while the crew is still in an easy place to make changes. best with: almost every session. especially useful: longer routes, unfamiliar participants, difficult weather. leader note: keep it short. this is not a medical questionnaire. give everyone about 30 seconds to check themselves and their setup. ask them to notice anything relevant: clothing, footwear, load, water, existing discomfort, or something else likely to affect the session. ask: “anything we should sort out before we move?” make simple adjustments where needed. if something needs a bigger change, adapt the plan before leaving. participants do not need to explain private medical information to the group. reporting something does not automatically mean someone cannot participate. focus on information that changes what the crew should do. for late arrivals, run a quick individual version rather than repeating the whole card.",
+    "image": "assets/safeguard-1.svg",
+    "preview": "Anything worth fixing before we start? A small problem at the start can become a much bigger problem several kilometres later. Before moving, give everyone a short chance to notice anything that could affect today’s session and deal with it while the crew is still in an easy place to make changes. Best with: almost every session. Especially useful: longer ro",
+    "related": [
+      {
+        "id": "safeguard-2",
+        "number": 2,
+        "title": "Load Check"
+      },
+      {
+        "id": "safeguard-4",
+        "number": 4,
+        "title": "Conditions Changed"
+      },
+      {
+        "id": "safeguard-8",
+        "number": 8,
+        "title": "Say It Early"
+      }
+    ],
+    "transcript": "‹\n1 / 16\n›\n×\n#1 Before We Move\nSAFEGUARD   2–3 MIN\n“Anything worth fixing before we start?”\nIntroduction\nA small problem at the start can become a much bigger\nproblem several kilometres later.\nBefore moving, give everyone a short chance to notice\nanything that could affect today’s session and deal with it\nwhile the crew is still in an easy place to make changes.\nWhen To Use\n–\nBest with: Almost every session.\n–\nEspecially useful: Longer routes, unfamiliar participants,\n\ndifficult weather.\n–\nLeader note: Keep it short. This is not a medical\n\nquestionnaire.\nSteps\n1.\nGive everyone about 30 seconds to check themselves and\ntheir setup.\n2.\nAsk them to notice anything relevant: clothing, footwear,\nload, water, existing discomfort, or something else likely to\naffect the session.\n3.\nAsk: “Anything we should sort out before we move?”\n4.\nMake simple adjustments where needed.\n5.\nIf something needs a bigger change, adapt the plan before\nleaving.\nTips\n–\nParticipants do not need to explain private medical\n\ninformation to the group.\n–\nReporting something does not automatically mean\n\nsomeone cannot participate.\n–\nFocus on information that changes what the crew should\n\ndo.\n–\nFor late arrivals, run a quick individual version rather than\n\nrepeating the whole card.\nOrigin\nCrewTactics\nRelated Cards\n#2 Load Check\n#4 Conditions Changed\n#8 Say It Early\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-2",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 2,
+    "title": "Load Check",
+    "duration": "3–5 min",
+    "durationSource": "3–5 MIN",
+    "subtype": "",
+    "search": "Load Check safeguard “Walk first. Adjust second.”\nIntroduction\nA ruck can feel fine while standing still and become uncomfortable once weight starts moving. Check for rubbing, shifting, pulling, bouncing or unusual pressure before fatigue builds.\nWhen to use\nPlan a short stop around the first 5–15 minutes when useful, especially with new equipment, borrowed gear or unfamiliar participants. Do not wait if something already needs attention.\nSteps\n1. Walk normally for several minutes.\n2. Stop somewhere suitable and give everyone a short adjustment window.\n3. Check straps, layers, shoes, water access and load position. Each person decides what needs adjusting on their own equipment.\n4. Finish adjustments before restarting together.\n5. Walk again and check whether the changes helped. If load itself is the problem, use Load Down.\nTips\nKeep the stop short if nothing needs fixing. Avoid inspections and equipment lectures. Persistent or worsening discomfort, pain or equipment failure needs attention when it appears. Tighter straps are not always better.\nOrigin\nCrewTactics — Load Check and Ten-Minute Reset consolidated.",
+    "image": "assets/safeguard-2-revised.svg",
+    "preview": "A ruck can feel fine while standing still and become uncomfortable once weight starts moving. Check for rubbing, shifting, pulling, bouncing or unusual pressure before fatigue builds.",
+    "related": [
+      {
+        "id": "safeguard-3",
+        "number": 3,
+        "title": "Fix It Small"
+      },
+      {
+        "id": "safeguard-10",
+        "number": 10,
+        "title": "Load Down"
+      },
+      {
+        "id": "safeguard-11",
+        "number": 11,
+        "title": "Pace Reset"
+      }
+    ],
+    "transcript": "“Walk first. Adjust second.”\nIntroduction\nA ruck can feel fine while standing still and become uncomfortable once weight starts moving. Check for rubbing, shifting, pulling, bouncing or unusual pressure before fatigue builds.\nWhen to use\nPlan a short stop around the first 5–15 minutes when useful, especially with new equipment, borrowed gear or unfamiliar participants. Do not wait if something already needs attention.\nSteps\n1. Walk normally for several minutes.\n2. Stop somewhere suitable and give everyone a short adjustment window.\n3. Check straps, layers, shoes, water access and load position. Each person decides what needs adjusting on their own equipment.\n4. Finish adjustments before restarting together.\n5. Walk again and check whether the changes helped. If load itself is the problem, use Load Down.\nTips\nKeep the stop short if nothing needs fixing. Avoid inspections and equipment lectures. Persistent or worsening discomfort, pain or equipment failure needs attention when it appears. Tighter straps are not always better.\nOrigin\nCrewTactics — Load Check and Ten-Minute Reset consolidated."
+  },
+  {
+    "id": "safeguard-3",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 3,
+    "title": "Fix It Small",
+    "duration": "3–5 min",
+    "durationSource": "3–5 MIN",
+    "subtype": "",
+    "search": "3 fix it small safeguard 3–5 min deal with it while it is still small. rubbing, pressure and foot discomfort often develop gradually. the useful moment to act is usually before someone is limping or dealing with a fully developed problem. this card creates permission to stop early and make a simple adjustment. trigger: hot spot, rubbing, pressure, discomfort, repeated footwear adjustment. best with: longer sessions. good for: new shoes, wet conditions, unfamiliar terrain. avoid: waiting for a scheduled break when somebody already has a developing problem. stop somewhere suitable. identify what is creating the problem: footwear fit, sock position, grit, moisture, clothing, pack contact, or another obvious source. make the simplest sensible adjustment available. if participants already carry and know how to use basic foot-care items, they may use them. resume at an appropriate pace. check again later rather than assuming the problem is solved. participants do not need to show their feet or body to the group. do not improvise medical treatment. persistent or worsening pain is information, not something to push through automatically. wet clothing or footwear may require repeated attention. the goal is early intervention, not perfect comfort.",
+    "image": "assets/safeguard-3.svg",
+    "preview": "Deal with it while it is still small. Rubbing, pressure and foot discomfort often develop gradually. The useful moment to act is usually before someone is limping or dealing with a fully developed problem. This card creates permission to stop early and make a simple adjustment. Trigger: hot spot, rubbing, pressure, discomfort, repeated footwear adjustment. B",
+    "related": [
+      {
+        "id": "safeguard-2",
+        "number": 2,
+        "title": "Load Check"
+      },
+      {
+        "id": "safeguard-8",
+        "number": 8,
+        "title": "Say It Early"
+      },
+      {
+        "id": "safeguard-12",
+        "number": 12,
+        "title": "Pause, Then Decide"
+      }
+    ],
+    "transcript": "‹\n3 / 16\n›\n×\n#3 Fix It Small\nSAFEGUARD   3–5 MIN\n“Deal with it while it is still small.”\nIntroduction\nRubbing, pressure and foot discomfort often develop\ngradually.\nThe useful moment to act is usually before someone is\nlimping or dealing with a fully developed problem. This card\ncreates permission to stop early and make a simple\nadjustment.\nWhen To Use\n–\nTrigger: Hot spot, rubbing, pressure, discomfort, repeated\n\nfootwear adjustment.\n–\nBest with: Longer sessions.\n–\nGood for: New shoes, wet conditions, unfamiliar terrain.\n–\nAvoid: Waiting for a scheduled break when somebody\n\nalready has a developing problem.\nSteps\n1.\nStop somewhere suitable.\n2.\nIdentify what is creating the problem: footwear fit, sock\nposition, grit, moisture, clothing, pack contact, or another\nobvious source.\n3.\nMake the simplest sensible adjustment available.\n4.\nIf participants already carry and know how to use basic\nfoot-care items, they may use them.\n5.\nResume at an appropriate pace.\n6.\nCheck again later rather than assuming the problem is\nsolved.\nTips\n–\nParticipants do not need to show their feet or body to the\n\ngroup.\n–\nDo not improvise medical treatment.\n–\nPersistent or worsening pain is information, not something\n\nto push through automatically.\n–\nWet clothing or footwear may require repeated attention.\n–\nThe goal is early intervention, not perfect comfort.\nOrigin\nCrewTactics\nRelated Cards\n#2 Load Check\n#8 Say It Early\n#12 Pause, Then Decide\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-4",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 4,
+    "title": "Conditions Changed",
+    "duration": "2–4 min",
+    "durationSource": "2–4 MIN",
+    "subtype": "",
+    "search": "4 conditions changed safeguard 2–4 min the plan was made for different conditions. weather, visibility and ground conditions do not have to become extreme before they matter. use this card when what the crew is actually experiencing no longer matches what was expected when the route or session was planned. trigger: rain, heat, cold, wind, darkness, ice, poor visibility, worsening surfaces. best with: natural transition points. good for: longer sessions and changeable weather. stop or slow somewhere sensible. ask: “what has changed enough to affect the session?” identify what that change means for the next part of the session. choose any useful adjustment: clothing, pace, route, visibility measures, shelter, timing, or another practical change. continue only once the crew knows what it is doing differently. do not run a complete hazard inventory. focus on changes that affect actual decisions. adjust before participants become substantially cold, wet, overheated, or unable to see properly where possible. ground conditions can matter as much as weather. if the consequences are unclear, use #12 pause, then decide.",
+    "image": "assets/safeguard-4.svg",
+    "preview": "The plan was made for different conditions. Weather, visibility and ground conditions do not have to become extreme before they matter. Use this card when what the crew is actually experiencing no longer matches what was expected when the route or session was planned. Trigger: rain, heat, cold, wind, darkness, ice, poor visibility, worsening surfaces. Best w",
+    "related": [
+      {
+        "id": "safeguard-5",
+        "number": 5,
+        "title": "Know the Way Out"
+      },
+      {
+        "id": "safeguard-9",
+        "number": 9,
+        "title": "Name the Hazard"
+      },
+      {
+        "id": "safeguard-12",
+        "number": 12,
+        "title": "Pause, Then Decide"
+      }
+    ],
+    "transcript": "‹\n4 / 16\n›\n×\n#4 Conditions Changed\nSAFEGUARD   2–4 MIN\n“The plan was made for different conditions.”\nIntroduction\nWeather, visibility and ground conditions do not have to\nbecome extreme before they matter.\nUse this card when what the crew is actually experiencing no\nlonger matches what was expected when the route or session\nwas planned.\nWhen To Use\n–\nTrigger: Rain, heat, cold, wind, darkness, ice, poor visibility,\n\nworsening surfaces.\n–\nBest with: Natural transition points.\n–\nGood for: Longer sessions and changeable weather.\nSteps\n1.\nStop or slow somewhere sensible.\n2.\nAsk: “What has changed enough to affect the session?”\n3.\nIdentify what that change means for the next part of the\nsession.\n4.\nChoose any useful adjustment: clothing, pace, route,\nvisibility measures, shelter, timing, or another practical\nchange.\n5.\nContinue only once the crew knows what it is doing\ndifferently.\nTips\n–\nDo not run a complete hazard inventory.\n–\nFocus on changes that affect actual decisions.\n–\nAdjust before participants become substantially cold, wet,\n\noverheated, or unable to see properly where possible.\n–\nGround conditions can matter as much as weather.\n–\nIf the consequences are unclear, use #12 Pause, Then\n\nDecide.\nOrigin\nCrewTactics\nRelated Cards\n#5 Know the Way Out\n#9 Name the Hazard\n#12 Pause, Then Decide\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-5",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 5,
+    "title": "Know the Way Out",
+    "duration": "3–5 min",
+    "durationSource": "3–5 MIN",
+    "subtype": "",
+    "search": "5 know the way out safeguard 3–5 min if continuing stops making sense, what are our options? a route can become harder to change once the crew commits to a long section, remote stretch, difficult terrain, or limited transport area. before that happens, identify realistic alternatives. before: a long section with few easy exits. best with: unfamiliar routes, bad weather, limited daylight. good for: routes where transport, shelter, or shortcuts are unevenly available. before entering the section, look at the route ahead. identify at least one realistic option if the crew needs to change the plan. this might be a shorter route, transport connection, shelter, road access, or turning point. make sure more than one person understands the basic option. continue with the original route unless conditions later justify using the alternative. this is not a navigation exercise. do not create elaborate contingency plans for ordinary sessions. an exit option is only useful if it is realistically accessible. consider daylight, transport availability and current conditions. knowing an alternative does not mean the crew has to use it.",
+    "image": "assets/safeguard-5.svg",
+    "preview": "If continuing stops making sense, what are our options? A route can become harder to change once the crew commits to a long section, remote stretch, difficult terrain, or limited transport area. Before that happens, identify realistic alternatives. Before: a long section with few easy exits. Best with: unfamiliar routes, bad weather, limited daylight. Good f",
+    "related": [
+      {
+        "id": "safeguard-4",
+        "number": 4,
+        "title": "Conditions Changed"
+      },
+      {
+        "id": "safeguard-12",
+        "number": 12,
+        "title": "Pause, Then Decide"
+      },
+      {
+        "id": "safeguard-16",
+        "number": 16,
+        "title": "Call for Help"
+      }
+    ],
+    "transcript": "‹\n5 / 16\n›\n×\n#5 Know the Way Out\nSAFEGUARD   3–5 MIN\n“If continuing stops making sense, what are our\noptions?”\nIntroduction\nA route can become harder to change once the crew commits\nto a long section, remote stretch, difficult terrain, or limited\ntransport area.\nBefore that happens, identify realistic alternatives.\nWhen To Use\n–\nBefore: A long section with few easy exits.\n–\nBest with: Unfamiliar routes, bad weather, limited daylight.\n–\nGood for: Routes where transport, shelter, or shortcuts are\n\nunevenly available.\nSteps\n1.\nBefore entering the section, look at the route ahead.\n2.\nIdentify at least one realistic option if the crew needs to\nchange the plan.\n3.\nThis might be a shorter route, transport connection,\nshelter, road access, or turning point.\n4.\nMake sure more than one person understands the basic\noption.\n5.\nContinue with the original route unless conditions later\njustify using the alternative.\nTips\n–\nThis is not a navigation exercise.\n–\nDo not create elaborate contingency plans for ordinary\n\nsessions.\n–\nAn exit option is only useful if it is realistically accessible.\n–\nConsider daylight, transport availability and current\n\nconditions.\n–\nKnowing an alternative does not mean the crew has to use\n\nit.\nOrigin\nCrewTactics\nRelated Cards\n#4 Conditions Changed\n#12 Pause, Then Decide\n#16 Call for Help\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-6",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 6,
+    "title": "Something Changed",
+    "duration": "1–3 min",
+    "durationSource": "1–3 MIN",
+    "subtype": "",
+    "search": "6 something changed safeguard 1–3 min different from twenty minutes ago matters. people do not always announce when they are beginning to struggle. a change in pace, movement, communication or behaviour can sometimes be the first useful signal that something deserves attention. the point is to notice and check — not diagnose. trigger: someone is moving, communicating, or behaving noticeably differently. best with: longer or physically demanding sessions. good for: conditions where fatigue accumulates gradually. notice the change rather than immediately interpreting it. check in simply: “you good, or do we need to change anything?” listen to the answer. if nothing is wrong, continue. if there is a developing problem, make the smallest sensible adaptation. check again later if appropriate. not every change means something is wrong. ask instead of guessing. avoid making someone the centre of attention unnecessarily. useful signals can include repeated slowing, changed movement, unusual silence, poor recovery, or repeated equipment adjustment. if the situation continues to worsen, use #12 pause, then decide.",
+    "image": "assets/safeguard-6.svg",
+    "preview": "Different from twenty minutes ago matters. People do not always announce when they are beginning to struggle. A change in pace, movement, communication or behaviour can sometimes be the first useful signal that something deserves attention. The point is to notice and check — not diagnose. Trigger: someone is moving, communicating, or behaving noticeably diff",
+    "related": [
+      {
+        "id": "safeguard-8",
+        "number": 8,
+        "title": "Say It Early"
+      },
+      {
+        "id": "safeguard-10",
+        "number": 10,
+        "title": "Load Down"
+      },
+      {
+        "id": "safeguard-11",
+        "number": 11,
+        "title": "Pace Reset"
+      },
+      {
+        "id": "safeguard-12",
+        "number": 12,
+        "title": "Pause, Then Decide"
+      }
+    ],
+    "transcript": "‹\n6 / 16\n›\n×\n#6 Something Changed\nSAFEGUARD   1–3 MIN\n“Different from twenty minutes ago matters.”\nIntroduction\nPeople do not always announce when they are beginning to\nstruggle.\nA change in pace, movement, communication or behaviour\ncan sometimes be the first useful signal that something\ndeserves attention.\nThe point is to notice and check — not diagnose.\nWhen To Use\n–\nTrigger: Someone is moving, communicating, or behaving\n\nnoticeably differently.\n–\nBest with: Longer or physically demanding sessions.\n–\nGood for: Conditions where fatigue accumulates gradually.\nSteps\n1.\nNotice the change rather than immediately interpreting it.\n2.\nCheck in simply: “You good, or do we need to change\nanything?”\n3.\nListen to the answer.\n4.\nIf nothing is wrong, continue.\n5.\nIf there is a developing problem, make the smallest\nsensible adaptation.\n6.\nCheck again later if appropriate.\nTips\n–\nNot every change means something is wrong.\n–\nAsk instead of guessing.\n–\nAvoid making someone the centre of attention\n\nunnecessarily.\n–\nUseful signals can include repeated slowing, changed\n\nmovement, unusual silence, poor recovery, or repeated\n\nequipment adjustment.\n–\nIf the situation continues to worsen, use #12 Pause, Then\n\nDecide.\nOrigin\nCrewTactics\nRelated Cards\n#8 Say It Early\n#10 Load Down\n#11 Pace Reset\n#12 Pause, Then Decide\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-7",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 7,
+    "title": "Watch the Back",
+    "duration": "EMBEDDED",
+    "durationSource": "EMBEDDED",
+    "subtype": "",
+    "search": "7 watch the back safeguard embedded the crew does not end with the people at the front. groups naturally stretch when pace, terrain, crossings and fitness levels vary. someone should periodically know what is happening at the rear so a growing gap becomes visible before a participant is completely separated. best with: medium and large groups. especially useful: trails, darkness, crowds, junctions, variable pace. trigger: the leader cannot easily see the whole crew. make sure someone has awareness of the rear of the group. while moving, periodically confirm that the group remains visually connected. if the rear starts falling far enough behind that separation could become a problem, say so early. regroup or adjust pace before the gap becomes a separation. rotate the responsibility on longer sessions where useful. this is awareness, not a permanent job for the slowest participant. the person watching the rear should not have to choose between staying with somebody and informing the rest of the group. do not demand tight formation where the environment makes that awkward or unsafe. busy crossings and junctions deserve extra attention. a repeated growing gap may indicate a pace problem, not a discipline problem.",
+    "image": "assets/safeguard-7.svg",
+    "preview": "The crew does not end with the people at the front. Groups naturally stretch when pace, terrain, crossings and fitness levels vary. Someone should periodically know what is happening at the rear so a growing gap becomes visible before a participant is completely separated. Best with: medium and large groups. Especially useful: trails, darkness, crowds, junct",
+    "related": [
+      {
+        "id": "safeguard-11",
+        "number": 11,
+        "title": "Pace Reset"
+      },
+      {
+        "id": "safeguard-13",
+        "number": 13,
+        "title": "Regroup Means Regroup"
+      },
+      {
+        "id": "safeguard-14",
+        "number": 14,
+        "title": "Last Seen"
+      }
+    ],
+    "transcript": "‹\n7 / 16\n›\n×\n#7 Watch the Back\nSAFEGUARD   EMBEDDED\n“The crew does not end with the people at the front.”\nIntroduction\nGroups naturally stretch when pace, terrain, crossings and\nfitness levels vary.\nSomeone should periodically know what is happening at the\nrear so a growing gap becomes visible before a participant is\ncompletely separated.\nWhen To Use\n–\nBest with: Medium and large groups.\n–\nEspecially useful: Trails, darkness, crowds, junctions,\n\nvariable pace.\n–\nTrigger: The leader cannot easily see the whole crew.\nSteps\n1.\nMake sure someone has awareness of the rear of the\ngroup.\n2.\nWhile moving, periodically confirm that the group remains\nvisually connected.\n3.\nIf the rear starts falling far enough behind that separation\ncould become a problem, say so early.\n4.\nRegroup or adjust pace before the gap becomes a\nseparation.\n5.\nRotate the responsibility on longer sessions where useful.\nTips\n–\nThis is awareness, not a permanent job for the slowest\n\nparticipant.\n–\nThe person watching the rear should not have to choose\n\nbetween staying with somebody and informing the rest of\n\nthe group.\n–\nDo not demand tight formation where the environment\n\nmakes that awkward or unsafe.\n–\nBusy crossings and junctions deserve extra attention.\n–\nA repeated growing gap may indicate a pace problem, not a\n\ndiscipline problem.\nOrigin\nCrewTactics\nRelated Cards\n#11 Pace Reset\n#13 Regroup Means Regroup\n#14 Last Seen\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-8",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 8,
+    "title": "Say It Early",
+    "duration": "1–2 min",
+    "durationSource": "1–2 MIN",
+    "subtype": "",
+    "search": "8 say it early safeguard 1–2 min tell us while it is easy to fix. people often wait before mentioning a problem because it seems too small, they do not want to slow the group, or they expect it to disappear. safeguard works better when useful information arrives early. best with: new crews and unfamiliar participants. good for: longer sessions and physically demanding conditions. repeat when: participants are clearly reluctant to speak up. at the start or an early regroup, explain the expectation plainly: “if something starts becoming a problem, say it early.” give simple examples: rubbing, cold, unusual fatigue, pace, load, footwear, or feeling unwell. at an early stop, ask: “anything starting to become a problem?” respond in a way that matches the problem. reinforce the behaviour later when somebody reports something usefully early. participants do not owe the group private medical details. reporting a problem should not automatically end someone’s session. thank useful reporting without making it dramatic. do not reward silence or treat pushing through everything as the standard. the leader should model the same behaviour.",
+    "image": "assets/safeguard-8.svg",
+    "preview": "Tell us while it is easy to fix. People often wait before mentioning a problem because it seems too small, they do not want to slow the group, or they expect it to disappear. Safeguard works better when useful information arrives early. Best with: new crews and unfamiliar participants. Good for: longer sessions and physically demanding conditions. Repeat whe",
+    "related": [
+      {
+        "id": "safeguard-1",
+        "number": 1,
+        "title": "Before We Move"
+      },
+      {
+        "id": "safeguard-3",
+        "number": 3,
+        "title": "Fix It Small"
+      },
+      {
+        "id": "safeguard-6",
+        "number": 6,
+        "title": "Something Changed"
+      }
+    ],
+    "transcript": "‹\n8 / 16\n›\n×\n#8 Say It Early\nSAFEGUARD   1–2 MIN\n“Tell us while it is easy to fix.”\nIntroduction\nPeople often wait before mentioning a problem because it\nseems too small, they do not want to slow the group, or they\nexpect it to disappear.\nSafeguard works better when useful information arrives early.\nWhen To Use\n–\nBest with: New crews and unfamiliar participants.\n–\nGood for: Longer sessions and physically demanding\n\nconditions.\n–\nRepeat when: Participants are clearly reluctant to speak up.\nSteps\n1.\nAt the start or an early regroup, explain the expectation\nplainly: “If something starts becoming a problem, say it\nearly.”\n2.\nGive simple examples: rubbing, cold, unusual fatigue,\npace, load, footwear, or feeling unwell.\n3.\nAt an early stop, ask: “Anything starting to become a\nproblem?”\n4.\nRespond in a way that matches the problem.\n5.\nReinforce the behaviour later when somebody reports\nsomething usefully early.\nTips\n–\nParticipants do not owe the group private medical details.\n–\nReporting a problem should not automatically end\n\nsomeone’s session.\n–\nThank useful reporting without making it dramatic.\n–\nDo not reward silence or treat pushing through everything\n\nas the standard.\n–\nThe leader should model the same behaviour.\nOrigin\nCrewTactics\nRelated Cards\n#1 Before We Move\n#3 Fix It Small\n#6 Something Changed\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-9",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 9,
+    "title": "Name the Hazard",
+    "duration": "EMBEDDED",
+    "durationSource": "EMBEDDED",
+    "subtype": "",
+    "search": "9 name the hazard safeguard embedded see it. say it. adjust. the leader cannot see everything. any crew member who notices something relevant should be able to communicate it quickly enough for the group to respond. no special terminology is required. best with: urban movement, trails, poor visibility, busy shared paths. good for: building distributed situational awareness. examples: ice, bikes, traffic, low branches, broken ground, slippery surfaces. explain that anyone may call out a relevant hazard. use plain words: “bike behind.” “ice left.” “cars turning.” give enough information for people to understand where the problem is. the group adjusts movement as needed. continue without stopping unless the hazard actually requires it. keep calls short and specific. do not create unnecessary codes or terminology. avoid shouting every minor inconvenience. a useful call gives other people time to act. participants remain responsible for looking where they are going.",
+    "image": "assets/safeguard-9.svg",
+    "preview": "See it. Say it. Adjust. The leader cannot see everything. Any crew member who notices something relevant should be able to communicate it quickly enough for the group to respond. No special terminology is required. Best with: urban movement, trails, poor visibility, busy shared paths. Good for: building distributed situational awareness. Examples: ice, bikes",
+    "related": [
+      {
+        "id": "safeguard-4",
+        "number": 4,
+        "title": "Conditions Changed"
+      },
+      {
+        "id": "safeguard-7",
+        "number": 7,
+        "title": "Watch the Back"
+      },
+      {
+        "id": "safeguard-13",
+        "number": 13,
+        "title": "Regroup Means Regroup"
+      }
+    ],
+    "transcript": "‹\n9 / 16\n›\n×\n#9 Name the Hazard\nSAFEGUARD   EMBEDDED\n“See it. Say it. Adjust.”\nIntroduction\nThe leader cannot see everything.\nAny crew member who notices something relevant should be\nable to communicate it quickly enough for the group to\nrespond.\nNo special terminology is required.\nWhen To Use\n–\nBest with: Urban movement, trails, poor visibility, busy\n\nshared paths.\n–\nGood for: Building distributed situational awareness.\n–\nExamples: Ice, bikes, traffic, low branches, broken ground,\n\nslippery surfaces.\nSteps\n1.\nExplain that anyone may call out a relevant hazard.\n2.\nUse plain words: “Bike behind.” “Ice left.” “Cars turning.”\n3.\nGive enough information for people to understand where\nthe problem is.\n4.\nThe group adjusts movement as needed.\n5.\nContinue without stopping unless the hazard actually\nrequires it.\nTips\n–\nKeep calls short and specific.\n–\nDo not create unnecessary codes or terminology.\n–\nAvoid shouting every minor inconvenience.\n–\nA useful call gives other people time to act.\n–\nParticipants remain responsible for looking where they are\n\ngoing.\nOrigin\nCrewTactics\nRelated Cards\n#4 Conditions Changed\n#7 Watch the Back\n#13 Regroup Means Regroup\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-10",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 10,
+    "title": "Load Down",
+    "duration": "3–6 min",
+    "durationSource": "3–6 MIN",
+    "subtype": "",
+    "search": "10 load down safeguard 3–6 min change the load before the load changes the person. sometimes adjusting a ruck is not enough. if weight is contributing to worsening discomfort, movement problems or inability to maintain a reasonable pace, reducing or redistributing it can keep the participant and crew moving effectively. trigger: load is clearly contributing to a developing problem. after: basic pack adjustment has not solved it. good for: long sessions, unexpected fatigue, difficult conditions. stop somewhere sensible. check whether fit or load position can be corrected first. if the problem remains, reduce or redistribute some weight. if another participant takes additional weight, make sure the new load is reasonable for them too. resume at an appropriate pace. recheck after several minutes. do not move a problem from one person to another. load reduction is an adaptation, not a punishment or failure. avoid competitive pressure around who carries the most. if reducing load does not solve the underlying problem, reconsider continuing. persistent or worsening symptoms require more than repeatedly changing the pack.",
+    "image": "assets/safeguard-10.svg",
+    "preview": "Change the load before the load changes the person. Sometimes adjusting a ruck is not enough. If weight is contributing to worsening discomfort, movement problems or inability to maintain a reasonable pace, reducing or redistributing it can keep the participant and crew moving effectively. Trigger: load is clearly contributing to a developing problem. After:",
+    "related": [
+      {
+        "id": "safeguard-2",
+        "number": 2,
+        "title": "Load Check"
+      },
+      {
+        "id": "safeguard-6",
+        "number": 6,
+        "title": "Something Changed"
+      },
+      {
+        "id": "safeguard-11",
+        "number": 11,
+        "title": "Pace Reset"
+      },
+      {
+        "id": "safeguard-12",
+        "number": 12,
+        "title": "Pause, Then Decide"
+      }
+    ],
+    "transcript": "‹\n10 / 16\n›\n×\n#10 Load Down\nSAFEGUARD   3–6 MIN\n“Change the load before the load changes the person.”\nIntroduction\nSometimes adjusting a ruck is not enough.\nIf weight is contributing to worsening discomfort, movement\nproblems or inability to maintain a reasonable pace, reducing\nor redistributing it can keep the participant and crew moving\neffectively.\nWhen To Use\n–\nTrigger: Load is clearly contributing to a developing\n\nproblem.\n–\nAfter: Basic pack adjustment has not solved it.\n–\nGood for: Long sessions, unexpected fatigue, difficult\n\nconditions.\nSteps\n1.\nStop somewhere sensible.\n2.\nCheck whether fit or load position can be corrected first.\n3.\nIf the problem remains, reduce or redistribute some\nweight.\n4.\nIf another participant takes additional weight, make sure\nthe new load is reasonable for them too.\n5.\nResume at an appropriate pace.\n6.\nRecheck after several minutes.\nTips\n–\nDo not move a problem from one person to another.\n–\nLoad reduction is an adaptation, not a punishment or\n\nfailure.\n–\nAvoid competitive pressure around who carries the most.\n–\nIf reducing load does not solve the underlying problem,\n\nreconsider continuing.\n–\nPersistent or worsening symptoms require more than\n\nrepeatedly changing the pack.\nOrigin\nCrewTactics\nRelated Cards\n#2 Load Check\n#6 Something Changed\n#11 Pace Reset\n#12 Pause, Then Decide\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-11",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 11,
+    "title": "Pace Reset",
+    "duration": "2–4 min",
+    "durationSource": "2–4 MIN",
+    "subtype": "",
+    "search": "11 pace reset safeguard 2–4 min if the crew cannot sustain the pace, it is the wrong pace. a pace that works for the front of the group may not work for the group. repeated gaps, poor recovery, visible strain or someone constantly having to catch up are useful signals that the current pace needs reconsideration. trigger: repeated gaps or repeated catch-up effort. good for: mixed fitness levels, hills, difficult terrain, heat. avoid: waiting until someone is completely detached from the group. regroup somewhere sensible. identify whether the current pace is creating the problem. set a clearly slower pace for the next section. start together. observe whether gaps and recovery improve. adjust again if necessary. do not single someone out publicly unless necessary. terrain can change the right pace quickly. a slower pace may reduce repeated catch-up effort and stop-start movement. do not use speed as a test of whether somebody is “really” struggling. if slowing down does not solve the problem, look at load, route or participant condition.",
+    "image": "assets/safeguard-11.svg",
+    "preview": "If the crew cannot sustain the pace, it is the wrong pace. A pace that works for the front of the group may not work for the group. Repeated gaps, poor recovery, visible strain or someone constantly having to catch up are useful signals that the current pace needs reconsideration. Trigger: repeated gaps or repeated catch-up effort. Good for: mixed fitness le",
+    "related": [
+      {
+        "id": "safeguard-6",
+        "number": 6,
+        "title": "Something Changed"
+      },
+      {
+        "id": "safeguard-7",
+        "number": 7,
+        "title": "Watch the Back"
+      },
+      {
+        "id": "safeguard-10",
+        "number": 10,
+        "title": "Load Down"
+      },
+      {
+        "id": "safeguard-12",
+        "number": 12,
+        "title": "Pause, Then Decide"
+      }
+    ],
+    "transcript": "‹\n11 / 16\n›\n×\n#11 Pace Reset\nSAFEGUARD   2–4 MIN\n“If the crew cannot sustain the pace, it is the wrong\npace.”\nIntroduction\nA pace that works for the front of the group may not work for\nthe group.\nRepeated gaps, poor recovery, visible strain or someone\nconstantly having to catch up are useful signals that the\ncurrent pace needs reconsideration.\nWhen To Use\n–\nTrigger: Repeated gaps or repeated catch-up effort.\n–\nGood for: Mixed fitness levels, hills, difficult terrain, heat.\n–\nAvoid: Waiting until someone is completely detached from\n\nthe group.\nSteps\n1.\nRegroup somewhere sensible.\n2.\nIdentify whether the current pace is creating the problem.\n3.\nSet a clearly slower pace for the next section.\n4.\nStart together.\n5.\nObserve whether gaps and recovery improve.\n6.\nAdjust again if necessary.\nTips\n–\nDo not single someone out publicly unless necessary.\n–\nTerrain can change the right pace quickly.\n–\nA slower pace may reduce repeated catch-up effort and\n\nstop-start movement.\n–\nDo not use speed as a test of whether somebody is “really”\n\nstruggling.\n–\nIf slowing down does not solve the problem, look at load,\n\nroute or participant condition.\nOrigin\nCrewTactics\nRelated Cards\n#6 Something Changed\n#7 Watch the Back\n#10 Load Down\n#12 Pause, Then Decide\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-12",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 12,
+    "title": "Pause, Then Decide",
+    "duration": "2–5 min",
+    "durationSource": "2–5 MIN",
+    "subtype": "",
+    "search": "12 pause, then decide safeguard 2–5 min continuing is a decision too. groups can continue with an original plan simply because they have already started it. when something meaningful changes, stop long enough to decide whether the original plan still makes sense. trigger: worsening condition, participant problem, route issue, time loss, weather change. best with: situations where several adaptations are possible. good for: preventing automatic continuation. stop in a sensible place. state what has changed. ask: “what happens if we continue exactly as we are?” choose the simplest reasonable option: continue; modify; reduce load; slow down; shorten; turn around; stop. tell the crew what is changing. reassess if conditions continue to develop. do not turn this into a formal risk matrix. use the information you actually have. changing the plan is not automatically the cautious option; sometimes continuing after a small adjustment is reasonable. worsening or potentially serious conditions justify a lower threshold for stopping and seeking appropriate help. do not continue just because you have already come this far. distance already completed does not make the next section safer.",
+    "image": "assets/safeguard-12.svg",
+    "preview": "Continuing is a decision too. Groups can continue with an original plan simply because they have already started it. When something meaningful changes, stop long enough to decide whether the original plan still makes sense. Trigger: worsening condition, participant problem, route issue, time loss, weather change. Best with: situations where several adaptatio",
+    "related": [
+      {
+        "id": "safeguard-4",
+        "number": 4,
+        "title": "Conditions Changed"
+      },
+      {
+        "id": "safeguard-5",
+        "number": 5,
+        "title": "Know the Way Out"
+      },
+      {
+        "id": "safeguard-10",
+        "number": 10,
+        "title": "Load Down"
+      },
+      {
+        "id": "safeguard-11",
+        "number": 11,
+        "title": "Pace Reset"
+      }
+    ],
+    "transcript": "‹\n12 / 16\n›\n×\n#12 Pause, Then Decide\nSAFEGUARD   2–5 MIN\n“Continuing is a decision too.”\nIntroduction\nGroups can continue with an original plan simply because\nthey have already started it.\nWhen something meaningful changes, stop long enough to\ndecide whether the original plan still makes sense.\nWhen To Use\n–\nTrigger: Worsening condition, participant problem, route\n\nissue, time loss, weather change.\n–\nBest with: Situations where several adaptations are\n\npossible.\n–\nGood for: Preventing automatic continuation.\nSteps\n1.\nStop in a sensible place.\n2.\nState what has changed.\n3.\nAsk: “What happens if we continue exactly as we are?”\n4.\nChoose the simplest reasonable option: continue; modify;\nreduce load; slow down; shorten; turn around; stop.\n5.\nTell the crew what is changing.\n6.\nReassess if conditions continue to develop.\nTips\n–\nDo not turn this into a formal risk matrix.\n–\nUse the information you actually have.\n–\nChanging the plan is not automatically the cautious option;\n\nsometimes continuing after a small adjustment is\n\nreasonable.\n–\nWorsening or potentially serious conditions justify a lower\n\nthreshold for stopping and seeking appropriate help.\n–\nDo not continue just because you have already come this\n\nfar. Distance already completed does not make the next\n\nsection safer.\nOrigin\nCrewTactics\nRelated Cards\n#4 Conditions Changed\n#5 Know the Way Out\n#10 Load Down\n#11 Pace Reset\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-13",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 13,
+    "title": "Regroup Means Regroup",
+    "duration": "30 SEC–2 min",
+    "durationSource": "30 SEC–2 MIN",
+    "subtype": "",
+    "search": "13 regroup means regroup safeguard 30 sec–2 min do not leave until the crew is here. people are often separated at the exact moment the group believes it has regrouped. a simple habit prevents somebody being left behind at junctions, crossings, stops, gates, toilets, shops or transport points. best with: almost every group session. especially useful: large groups, urban routes, crowded areas. trigger: any stop after the crew has stretched out. first arrivals stop somewhere that does not obstruct traffic or other users. wait for the full crew. make sure everyone is there before moving again. if somebody is missing, establish who before anybody simply assumes where they are. move only once everyone is there, or the missing person’s location and situation are known and the crew has deliberately decided how to proceed. do not regroup in a dangerous place simply because it is convenient. large crews may use a quick count if visual recognition is difficult. crossings and junctions deserve particular attention. the last person through matters as much as the first. avoid repeatedly stopping immediately after the final participant catches up; give people a fair chance to recover.",
+    "image": "assets/safeguard-13.svg",
+    "preview": "Do not leave until the crew is here. People are often separated at the exact moment the group believes it has regrouped. A simple habit prevents somebody being left behind at junctions, crossings, stops, gates, toilets, shops or transport points. Best with: almost every group session. Especially useful: large groups, urban routes, crowded areas. Trigger: any",
+    "related": [
+      {
+        "id": "safeguard-7",
+        "number": 7,
+        "title": "Watch the Back"
+      },
+      {
+        "id": "safeguard-9",
+        "number": 9,
+        "title": "Name the Hazard"
+      },
+      {
+        "id": "safeguard-14",
+        "number": 14,
+        "title": "Last Seen"
+      }
+    ],
+    "transcript": "‹\n13 / 16\n›\n×\n#13 Regroup Means Regroup\nSAFEGUARD   30 SEC–2 MIN\n“Do not leave until the crew is here.”\nIntroduction\nPeople are often separated at the exact moment the group\nbelieves it has regrouped.\nA simple habit prevents somebody being left behind at\njunctions, crossings, stops, gates, toilets, shops or transport\npoints.\nWhen To Use\n–\nBest with: Almost every group session.\n–\nEspecially useful: Large groups, urban routes, crowded\n\nareas.\n–\nTrigger: Any stop after the crew has stretched out.\nSteps\n1.\nFirst arrivals stop somewhere that does not obstruct\ntraffic or other users.\n2.\nWait for the full crew.\n3.\nMake sure everyone is there before moving again.\n4.\nIf somebody is missing, establish who before anybody\nsimply assumes where they are.\n5.\nMove only once everyone is there, or the missing person’s\nlocation and situation are known and the crew has\ndeliberately decided how to proceed.\nTips\n–\nDo not regroup in a dangerous place simply because it is\n\nconvenient.\n–\nLarge crews may use a quick count if visual recognition is\n\ndifficult.\n–\nCrossings and junctions deserve particular attention.\n–\nThe last person through matters as much as the first.\n–\nAvoid repeatedly stopping immediately after the final\n\nparticipant catches up; give people a fair chance to recover.\nOrigin\nCrewTactics\nRelated Cards\n#7 Watch the Back\n#9 Name the Hazard\n#14 Last Seen\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-14",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 14,
+    "title": "Last Seen",
+    "duration": "5–8 min",
+    "durationSource": "5–8 MIN",
+    "subtype": "",
+    "search": "14 last seen safeguard 5–8 min start with what you actually know. if somebody is unexpectedly missing from the group, poor information quickly creates confusion. this short scenario practises the first useful questions without turning the crew into a search-and-rescue team. best with: an occasional planned scenario. good for: larger crews, unfamiliar routes, complex urban environments. avoid: running it in a way that genuinely loses or scares a participant. at a safe stop, give the crew a hypothetical: “one participant is missing from the group.” identify exactly who is missing. establish where they were last seen, roughly when, and what was happening at the time. separate confirmed information from guesses. decide the immediate sensible action for the situation: contact them, check an obvious nearby location, remain in place, or seek appropriate outside help. end the exercise before it becomes a search simulation. do not secretly hide a participant. do not send people wandering off alone as part of the exercise. “i don’t know” is better than invented information. actual urgency depends heavily on context. this card teaches initial information discipline, not lost-person search tactics.",
+    "image": "assets/safeguard-14.svg",
+    "preview": "Start with what you actually know. If somebody is unexpectedly missing from the group, poor information quickly creates confusion. This short scenario practises the first useful questions without turning the crew into a search-and-rescue team. Best with: an occasional planned scenario. Good for: larger crews, unfamiliar routes, complex urban environments. Av",
+    "related": [
+      {
+        "id": "safeguard-7",
+        "number": 7,
+        "title": "Watch the Back"
+      },
+      {
+        "id": "safeguard-13",
+        "number": 13,
+        "title": "Regroup Means Regroup"
+      },
+      {
+        "id": "safeguard-16",
+        "number": 16,
+        "title": "Call for Help"
+      }
+    ],
+    "transcript": "‹\n14 / 16\n›\n×\n#14 Last Seen\nSAFEGUARD   5–8 MIN\n“Start with what you actually know.”\nIntroduction\nIf somebody is unexpectedly missing from the group, poor\ninformation quickly creates confusion.\nThis short scenario practises the first useful questions\nwithout turning the crew into a search-and-rescue team.\nWhen To Use\n–\nBest with: An occasional planned scenario.\n–\nGood for: Larger crews, unfamiliar routes, complex urban\n\nenvironments.\n–\nAvoid: Running it in a way that genuinely loses or scares a\n\nparticipant.\nSteps\n1.\nAt a safe stop, give the crew a hypothetical: “One\nparticipant is missing from the group.”\n2.\nIdentify exactly who is missing.\n3.\nEstablish where they were last seen, roughly when, and\nwhat was happening at the time.\n4.\nSeparate confirmed information from guesses.\n5.\nDecide the immediate sensible action for the situation:\ncontact them, check an obvious nearby location, remain in\nplace, or seek appropriate outside help.\n6.\nEnd the exercise before it becomes a search simulation.\nTips\n–\nDo not secretly hide a participant.\n–\nDo not send people wandering off alone as part of the\n\nexercise.\n–\n“I don’t know” is better than invented information.\n–\nActual urgency depends heavily on context.\n–\nThis card teaches initial information discipline, not\n\nlost-person search tactics.\nOrigin\nCrewTactics\nRelated Cards\n#7 Watch the Back\n#13 Regroup Means Regroup\n#16 Call for Help\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-15",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 15,
+    "title": "Stop the Group",
+    "duration": "4–6 min",
+    "durationSource": "4–6 MIN",
+    "subtype": "",
+    "search": "15 stop the group safeguard 4–6 min one problem should not create three more. when somebody suddenly needs attention, everyone tends to focus on that person. meanwhile the rest of the crew may still be standing in traffic, blocking a path, getting cold, spreading out, or becoming confused. this card practises managing the whole situation. best with: an occasional simple scenario. good for: crew leaders and regular participants. trigger: one participant needs immediate attention or can no longer continue normally. stop the crew. move the group to the safest practical nearby position if the current location creates another hazard. make sure the participant who needs attention is not left alone unnecessarily. keep the rest of the crew together and accounted for. determine whether the situation can be managed with a simple adaptation or whether appropriate outside help is needed. communicate what the rest of the crew should do next. do not crowd the participant. do not let everybody independently start solving the same problem. the card does not teach first aid or diagnosis. traffic, weather and terrain still matter while attention is focused elsewhere. if emergency help is needed, use #16 call for help.",
+    "image": "assets/safeguard-15.svg",
+    "preview": "One problem should not create three more. When somebody suddenly needs attention, everyone tends to focus on that person. Meanwhile the rest of the crew may still be standing in traffic, blocking a path, getting cold, spreading out, or becoming confused. This card practises managing the whole situation. Best with: an occasional simple scenario. Good for: cre",
+    "related": [
+      {
+        "id": "safeguard-12",
+        "number": 12,
+        "title": "Pause, Then Decide"
+      },
+      {
+        "id": "safeguard-13",
+        "number": 13,
+        "title": "Regroup Means Regroup"
+      },
+      {
+        "id": "safeguard-16",
+        "number": 16,
+        "title": "Call for Help"
+      }
+    ],
+    "transcript": "‹\n15 / 16\n›\n×\n#15 Stop the Group\nSAFEGUARD   4–6 MIN\n“One problem should not create three more.”\nIntroduction\nWhen somebody suddenly needs attention, everyone tends to\nfocus on that person.\nMeanwhile the rest of the crew may still be standing in traffic,\nblocking a path, getting cold, spreading out, or becoming\nconfused.\nThis card practises managing the whole situation.\nWhen To Use\n–\nBest with: An occasional simple scenario.\n–\nGood for: Crew leaders and regular participants.\n–\nTrigger: One participant needs immediate attention or can\n\nno longer continue normally.\nSteps\n1.\nStop the crew.\n2.\nMove the group to the safest practical nearby position if\nthe current location creates another hazard.\n3.\nMake sure the participant who needs attention is not left\nalone unnecessarily.\n4.\nKeep the rest of the crew together and accounted for.\n5.\nDetermine whether the situation can be managed with a\nsimple adaptation or whether appropriate outside help is\nneeded.\n6.\nCommunicate what the rest of the crew should do next.\nTips\n–\nDo not crowd the participant.\n–\nDo not let everybody independently start solving the same\n\nproblem.\n–\nThe card does not teach first aid or diagnosis.\n–\nTraffic, weather and terrain still matter while attention is\n\nfocused elsewhere.\n–\nIf emergency help is needed, use #16 Call for Help.\nOrigin\nCrewTactics\nRelated Cards\n#12 Pause, Then Decide\n#13 Regroup Means Regroup\n#16 Call for Help\n← Swipe to navigate →"
+  },
+  {
+    "id": "safeguard-16",
+    "category": "Safeguard",
+    "catKey": "safeguard",
+    "symbol": "▲",
+    "color": "#BF3422",
+    "dark": "#8E261C",
+    "number": 16,
+    "title": "Call for Help",
+    "duration": "5–8 min",
+    "durationSource": "5–8 MIN",
+    "subtype": "",
+    "search": "16 call for help safeguard 5–8 min useful information gets help to the right place. calling for outside assistance is easier when the caller can explain what has happened and where the crew actually is. practise clear emergency communication without diagnosing or treating anyone. best with: an occasional scenario. good for: unfamiliar routes, parks, woodland and mixed urban/outdoor areas. important: in a real emergency, call the appropriate local emergency service immediately rather than delaying to run the card. give the crew a simple hypothetical situation requiring outside help. one participant acts as the caller. give: what happened; location; number of people involved; immediate hazards; callback details. give a usable location: street name, junction, landmark, map position, coordinates, trail marker, or another reliable reference. answer questions clearly and avoid guessing. follow instructions from the actual emergency service in a real incident. describe what can be observed rather than inventing a diagnosis. a phone map may give a better location than a vague place name. if practical and safe, one person can meet responders at a clear nearby access point and guide them to the group. keep the participant and crew managed during the call. know the local emergency numbers and procedures where you operate.",
+    "image": "assets/safeguard-16.svg",
+    "preview": "Useful information gets help to the right place. Calling for outside assistance is easier when the caller can explain what has happened and where the crew actually is. Practise clear emergency communication without diagnosing or treating anyone. Best with: an occasional scenario. Good for: unfamiliar routes, parks, woodland and mixed urban/outdoor areas. Imp",
+    "related": [
+      {
+        "id": "safeguard-5",
+        "number": 5,
+        "title": "Know the Way Out"
+      },
+      {
+        "id": "safeguard-14",
+        "number": 14,
+        "title": "Last Seen"
+      },
+      {
+        "id": "safeguard-15",
+        "number": 15,
+        "title": "Stop the Group"
+      }
+    ],
+    "transcript": "‹\n16 / 16\n›\n×\n#16 Call for Help\nSAFEGUARD   5–8 MIN\n“Useful information gets help to the right place.”\nIntroduction\nCalling for outside assistance is easier when the caller can\nexplain what has happened and where the crew actually is.\nPractise clear emergency communication without diagnosing\nor treating anyone.\nWhen To Use\n–\nBest with: An occasional scenario.\n–\nGood for: Unfamiliar routes, parks, woodland and mixed\n\nurban/outdoor areas.\n–\nImportant: In a real emergency, call the appropriate local\n\nemergency service immediately rather than delaying to run\n\nthe card.\nSteps\n1.\nGive the crew a simple hypothetical situation requiring\noutside help.\n2.\nOne participant acts as the caller.\n3.\nGive: what happened; location; number of people involved;\nimmediate hazards; callback details.\n4.\nGive a usable location: street name, junction, landmark,\nmap position, coordinates, trail marker, or another reliable\nreference.\n5.\nAnswer questions clearly and avoid guessing.\n6.\nFollow instructions from the actual emergency service in a\nreal incident.\nTips\n–\nDescribe what can be observed rather than inventing a\n\ndiagnosis.\n–\nA phone map may give a better location than a vague place\n\nname.\n–\nIf practical and safe, one person can meet responders at a\n\nclear nearby access point and guide them to the group.\n–\nKeep the participant and crew managed during the call.\n–\nKnow the local emergency numbers and procedures where\n\nyou operate.\nOrigin\nCrewTactics\nRelated Cards\n#5 Know the Way Out\n#14 Last Seen\n#15 Stop the Group\n← Swipe to navigate →"
+  },
+  {
+    "id": "movement-1",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 1,
+    "title": "Close the Gap",
+    "duration": "8–15 min",
+    "durationSource": "8–15 min",
+    "subtype": "",
+    "search": "1 close the gap movement 8–15 min",
+    "image": "assets/movement-1.webp",
+    "preview": "\"Stay connected without turning every gap into a stop.\" Groups often solve poor pacing by letting gaps grow, then waiting. Here, the crew adjusts speed early enough to stay connected while moving.",
+    "related": [
+      {
+        "id": "movement-2",
+        "number": 2,
+        "title": "Pace Setter"
+      },
+      {
+        "id": "movement-5",
+        "number": 5,
+        "title": "Partner Pace Match"
+      },
+      {
+        "id": "movement-7",
+        "number": 7,
+        "title": "Compress and Expand"
+      }
+    ]
+  },
+  {
+    "id": "movement-2",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 2,
+    "title": "Pace Setter",
+    "duration": "10–20 min",
+    "durationSource": "10–20 min",
+    "subtype": "",
+    "search": "2 pace setter movement 10–20 min",
+    "image": "assets/movement-2.webp",
+    "preview": "\"Set a pace the crew can actually use.” Choosing a good group pace is a skill. Participants take turns setting a pace the whole crew can sustain.",
+    "related": [
+      {
+        "id": "movement-1",
+        "number": 1,
+        "title": "Close the Gap"
+      },
+      {
+        "id": "movement-3",
+        "number": 3,
+        "title": "Pace by Feel"
+      },
+      {
+        "id": "movement-4",
+        "number": 4,
+        "title": "Steady Climb"
+      }
+    ]
+  },
+  {
+    "id": "movement-3",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 3,
+    "title": "Pace by Feel",
+    "duration": "10–20 min",
+    "durationSource": "10–20 min",
+    "subtype": "",
+    "search": "3 pace by feel movement 10–20 min",
+    "image": "assets/movement-3.webp",
+    "preview": "\"How close can you get without checking?” This activity practises estimating time or distance without checking a phone or watch continuously.",
+    "related": [
+      {
+        "id": "movement-2",
+        "number": 2,
+        "title": "Pace Setter"
+      },
+      {
+        "id": "movement-4",
+        "number": 4,
+        "title": "Steady Climb"
+      },
+      {
+        "id": "movement-14",
+        "number": 14,
+        "title": "Route Choice"
+      }
+    ]
+  },
+  {
+    "id": "movement-4",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 4,
+    "title": "Steady Climb",
+    "duration": "5–15 min",
+    "durationSource": "5–15 min",
+    "subtype": "",
+    "search": "4 steady climb movement 5–15 min",
+    "image": "assets/movement-4.webp",
+    "preview": "“Climb without spending everything in the first minute.” A climb changes effort quickly. The aim is a pace the crew can manage smoothly instead of starting too hard.",
+    "related": [
+      {
+        "id": "movement-1",
+        "number": 1,
+        "title": "Close the Gap"
+      },
+      {
+        "id": "movement-2",
+        "number": 2,
+        "title": "Pace Setter"
+      },
+      {
+        "id": "movement-15",
+        "number": 15,
+        "title": "Strong Finish"
+      }
+    ]
+  },
+  {
+    "id": "movement-5",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 5,
+    "title": "Partner Pace Match",
+    "duration": "8–15 min",
+    "durationSource": "8–15 min",
+    "subtype": "",
+    "search": "5 partner pace match movement 8–15 min",
+    "image": "assets/movement-5.webp",
+    "preview": "“Walk with someone, not just beside them.” Two people can walk beside each other without really matching pace. This activity makes each pair find a speed that works for both.",
+    "related": [
+      {
+        "id": "movement-1",
+        "number": 1,
+        "title": "Close the Gap"
+      },
+      {
+        "id": "movement-2",
+        "number": 2,
+        "title": "Pace Setter"
+      },
+      {
+        "id": "movement-8",
+        "number": 8,
+        "title": "Load Share"
+      }
+    ]
+  },
+  {
+    "id": "movement-6",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 6,
+    "title": "Formation Flow",
+    "duration": "10–20 min",
+    "durationSource": "10–20 min",
+    "subtype": "",
+    "search": "6 formation flow movement 10–20 min",
+    "image": "assets/movement-6.webp",
+    "preview": "“Change shape when the route changes.” Different surroundings suit different ways of moving. Practise shifting between a normal group, pairs and single file as the route changes.",
+    "related": [
+      {
+        "id": "movement-7",
+        "number": 7,
+        "title": "Compress and Expand"
+      },
+      {
+        "id": "movement-11",
+        "number": 11,
+        "title": "Terrain Call"
+      },
+      {
+        "id": "movement-1",
+        "number": 1,
+        "title": "Close the Gap"
+      }
+    ]
+  },
+  {
+    "id": "movement-7",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 7,
+    "title": "Compress and Expand",
+    "duration": "5–10 min",
+    "durationSource": "5–10 min",
+    "subtype": "",
+    "search": "7 compress and expand movement 5–10 min",
+    "image": "assets/movement-7.webp",
+    "preview": "\"Get through the narrow part without losing the group.” Keep the crew connected through one narrow section, then restore normal spacing.",
+    "related": [
+      {
+        "id": "movement-6",
+        "number": 6,
+        "title": "Formation Flow"
+      },
+      {
+        "id": "movement-11",
+        "number": 11,
+        "title": "Terrain Call"
+      },
+      {
+        "id": "movement-1",
+        "number": 1,
+        "title": "Close the Gap"
+      }
+    ]
+  },
+  {
+    "id": "movement-8",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 8,
+    "title": "Load Share",
+    "duration": "10–25 min",
+    "durationSource": "10–25 min",
+    "subtype": "",
+    "search": "8 load share movement 10–25 min",
+    "image": "assets/movement-8.webp",
+    "preview": "“The load belongs to the crew, not one person.” A shared load works best when the crew manages it deliberately. Rotate before fatigue or rushed handovers make the task harder.",
+    "related": [
+      {
+        "id": "movement-9",
+        "number": 9,
+        "title": "Load Budget"
+      },
+      {
+        "id": "movement-10",
+        "number": 10,
+        "title": "Awkward Together"
+      },
+      {
+        "id": "movement-5",
+        "number": 5,
+        "title": "Partner Pace Match"
+      }
+    ]
+  },
+  {
+    "id": "movement-9",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 9,
+    "title": "Load Budget",
+    "duration": "15–30 min",
+    "durationSource": "15–30 min",
+    "subtype": "",
+    "search": "9 load budget movement 15–30 min",
+    "image": "assets/movement-9.webp",
+    "preview": "“Distribute the work, then keep adjusting.” The crew shares agreed loads, then adjusts the distribution as terrain, pace or fatigue changes.",
+    "related": [
+      {
+        "id": "movement-8",
+        "number": 8,
+        "title": "Load Share"
+      },
+      {
+        "id": "movement-10",
+        "number": 10,
+        "title": "Awkward Together"
+      },
+      {
+        "id": "movement-14",
+        "number": 14,
+        "title": "Route Choice"
+      }
+    ]
+  },
+  {
+    "id": "movement-10",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 10,
+    "title": "Awkward Together",
+    "duration": "10–20 min",
+    "durationSource": "10–20 min",
+    "subtype": "",
+    "search": "10 awkward together movement 10–20 min",
+    "image": "assets/movement-10.webp",
+    "preview": "“Some things are easy only after people stop working separately.” A bulky shared object makes people coordinate position, pace and handovers. Keep it manageable; coordination is the challenge.",
+    "related": [
+      {
+        "id": "movement-8",
+        "number": 8,
+        "title": "Load Share"
+      },
+      {
+        "id": "movement-9",
+        "number": 9,
+        "title": "Load Budget"
+      },
+      {
+        "id": "movement-13",
+        "number": 13,
+        "title": "Plan, Do, Improve"
+      }
+    ]
+  },
+  {
+    "id": "movement-11",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 11,
+    "title": "Terrain Call",
+    "duration": "10–15 min",
+    "durationSource": "10–15 min",
+    "subtype": "",
+    "search": "11 terrain call movement 10–15 min",
+    "image": "assets/movement-11.webp",
+    "preview": "“Notice the change before you are already in it.” Surface, width and slope can change how a group moves. Practise noticing changes early enough to adjust before reaching them.",
+    "related": [
+      {
+        "id": "movement-6",
+        "number": 6,
+        "title": "Formation Flow"
+      },
+      {
+        "id": "movement-7",
+        "number": 7,
+        "title": "Compress and Expand"
+      },
+      {
+        "id": "movement-12",
+        "number": 12,
+        "title": "Route Awareness"
+      }
+    ]
+  },
+  {
+    "id": "movement-12",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 12,
+    "title": "Route Awareness",
+    "duration": "10–20 min",
+    "durationSource": "10–20 min",
+    "subtype": "",
+    "search": "12 route awareness movement 10–20 min",
+    "image": "assets/movement-12.webp",
+    "preview": "“Keep a picture of the route while your feet are busy.” People can follow a group without knowing where they are. Keep simple orientation in the background while the crew moves.",
+    "related": [
+      {
+        "id": "movement-11",
+        "number": 11,
+        "title": "Terrain Call"
+      },
+      {
+        "id": "movement-14",
+        "number": 14,
+        "title": "Route Choice"
+      },
+      {
+        "id": "movement-3",
+        "number": 3,
+        "title": "Pace by Feel"
+      }
+    ]
+  },
+  {
+    "id": "movement-13",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 13,
+    "title": "Plan, Do, Improve",
+    "duration": "10–20 min",
+    "durationSource": "10–20 min",
+    "subtype": "",
+    "search": "13 plan, do, improve movement 10–20 min",
+    "image": "assets/movement-13.webp",
+    "preview": "“Do the job once. Then make the method better.” Complete a simple transport task, improve the method, then repeat it. The aim is better organisation, not simply more effort.",
+    "related": [
+      {
+        "id": "movement-10",
+        "number": 10,
+        "title": "Awkward Together"
+      },
+      {
+        "id": "movement-9",
+        "number": 9,
+        "title": "Load Budget"
+      },
+      {
+        "id": "movement-14",
+        "number": 14,
+        "title": "Route Choice"
+      }
+    ]
+  },
+  {
+    "id": "movement-14",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 14,
+    "title": "Route Choice",
+    "duration": "10–25 min",
+    "durationSource": "10–25 min",
+    "subtype": "",
+    "search": "14 route choice movement 10–25 min",
+    "image": "assets/movement-14.webp",
+    "preview": "\"The shortest route is not automatically the best route.” Choose between two real route options by considering terrain, distance, effort and the crew.",
+    "related": [
+      {
+        "id": "movement-4",
+        "number": 4,
+        "title": "Steady Climb"
+      },
+      {
+        "id": "movement-9",
+        "number": 9,
+        "title": "Load Budget"
+      },
+      {
+        "id": "movement-12",
+        "number": 12,
+        "title": "Route Awareness"
+      }
+    ]
+  },
+  {
+    "id": "movement-15",
+    "category": "Movement",
+    "catKey": "movement",
+    "symbol": "○",
+    "color": "#7E3B16",
+    "dark": "#56270F",
+    "number": 15,
+    "title": "Strong Finish",
+    "duration": "5–10 min",
+    "durationSource": "5–10 min",
+    "subtype": "",
+    "search": "15 strong finish movement 5–10 min",
+    "image": "assets/movement-15.webp",
+    "preview": "“Finish strongly enough that the crew still finishes together.” Finish with the strongest pace the whole crew can sustain together—not a race.",
+    "related": [
+      {
+        "id": "movement-1",
+        "number": 1,
+        "title": "Close the Gap"
+      },
+      {
+        "id": "movement-4",
+        "number": 4,
+        "title": "Steady Climb"
+      },
+      {
+        "id": "movement-2",
+        "number": 2,
+        "title": "Pace Setter"
+      }
+    ]
+  },
+  {
+    "id": "social-1",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 1,
+    "title": "Put the Glass Down",
+    "duration": "10 min",
+    "durationSource": "10 min",
+    "subtype": "REFLECTION",
+    "search": "1 put the glass down social reflection 10 minutes",
+    "image": "assets/social-1.webp",
+    "preview": "\"The longer you hold something, the heavier it feels.\" A cup of water may feel light at first. Hold it for long enough and it starts to hurt. Stress can work the same way. This card helps people notice what they are carrying and choose a next step.",
+    "related": [
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      }
+    ]
+  },
+  {
+    "id": "social-2",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 2,
+    "title": "A Message Back",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "2 a message back social reflection 20 minutes",
+    "image": "assets/social-2.webp",
+    "preview": "“What would you go back and tell yourself?” Think of an earlier version of yourself. Not to judge them or rewrite the past. Just to ask: what do you know now that would have helped then?",
+    "related": [
+      {
+        "id": "social-1",
+        "number": 1,
+        "title": "Put the Glass Down"
+      }
+    ]
+  },
+  {
+    "id": "social-3",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 3,
+    "title": "Things We Changed Our Minds About",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "3 things we changed our minds about social reflection 20 minutes",
+    "image": "assets/social-3.webp",
+    "preview": "\"Changing your mind is not the same as losing.\" This card is not about winning an argument. It is about noticing how people learn, update and grow.",
+    "related": [
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-4",
+        "number": 4,
+        "title": "Things That Endure"
+      }
+    ]
+  },
+  {
+    "id": "social-4",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 4,
+    "title": "Things That Endure",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "4 things that endure social reflection 20 minutes",
+    "image": "assets/social-4.webp",
+    "preview": "“What lasts—and why?” Some things last because people care for them, repair them, return to them, or allow them to change. This card asks what has endured and what keeps it alive.",
+    "related": [
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-3",
+        "number": 3,
+        "title": "Things We Changed Our Minds About"
+      }
+    ]
+  },
+  {
+    "id": "social-9",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 9,
+    "title": "Something I Was Wrong About",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "9 something i was wrong about social reflection 20 minutes",
+    "image": "assets/social-9.webp",
+    "preview": "“What is something you were simply wrong about?” Everyone gets things wrong. Sometimes we lacked information. Sometimes we made an assumption. Sometimes experience showed us something different. Being able to say “I was wrong” should be ordinary.",
+    "related": [
+      {
+        "id": "social-3",
+        "number": 3,
+        "title": "Things We Changed Our Minds About"
+      },
+      {
+        "id": "social-16",
+        "number": 16,
+        "title": "Something I Learned Late"
+      }
+    ]
+  },
+  {
+    "id": "social-11",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 11,
+    "title": "Something I Want to Get Better At",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "11 something i want to get better at social reflection 20 minutes",
+    "image": "assets/social-11.webp",
+    "preview": "\"What would you genuinely like to become a little better at?” This is not about your biggest weakness. Think smaller. Cooking. Listening. Remembering names. Fixing things. Asking for help. Running downhill. Saying no. Being on time. Something where being a little better would be useful. VWaihan Tea lian",
+    "related": [
+      {
+        "id": "social-16",
+        "number": 16,
+        "title": "Something I Learned Late"
+      },
+      {
+        "id": "social-19",
+        "number": 19,
+        "title": "Pass It On"
+      },
+      {
+        "id": "social-14",
+        "number": 14,
+        "title": "What Deserves More Time?"
+      }
+    ]
+  },
+  {
+    "id": "social-12",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 12,
+    "title": "A Place That Stayed With Me",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "BELONGING",
+    "search": "12 a place that stayed with me social belonging 20 minutes",
+    "image": "assets/social-12.webp",
+    "preview": "\"What place do you still think about?” Some places stay with us long after we leave them. It might be a mountain, another country or a childhood home. It might also be a kitchen, bus stop, workshop, campsite or ordinary street. The place matters because something about being there stayed with you.",
+    "related": [
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-4",
+        "number": 4,
+        "title": "Things That Endure"
+      },
+      {
+        "id": "social-17",
+        "number": 17,
+        "title": "Someone Who Left a Mark"
+      }
+    ]
+  },
+  {
+    "id": "social-14",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 14,
+    "title": "What Deserves More Time?",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "14 what deserves more time? social reflection 20 minutes",
+    "image": "assets/social-14.webp",
+    "preview": "\"What in your life would you give more time to?\" Time gets spent whether we choose carefully or not. Sometimes the things that matter most are not the things receiving most of it. This is not a productivity exercise. It is simply a chance to notice the difference.",
+    "related": [
+      {
+        "id": "social-1",
+        "number": 1,
+        "title": "Put the Glass Down"
+      },
+      {
+        "id": "social-15",
+        "number": 15,
+        "title": "A Small Thing That Matters"
+      },
+      {
+        "id": "social-11",
+        "number": 11,
+        "title": "Something I Want to Get Better At"
+      },
+      {
+        "id": "social-16",
+        "number": 16,
+        "title": "Something I Learned Late"
+      }
+    ]
+  },
+  {
+    "id": "social-15",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 15,
+    "title": "A Small Thing That Matters",
+    "duration": "15 min",
+    "durationSource": "15 min",
+    "subtype": "CONNECTION",
+    "search": "15 a small thing that matters social connection 15 minutes social-8 A Small Thing That Matters CONNECTION",
+    "image": "assets/social-15.webp",
+    "preview": "\"What small thing makes your life better?\" Not everything important is big. A morning coffee. Walking home instead of taking the bus. Someone remembering your name. Clean sheets. A favourite bench. Ten quiet minutes before everyone wakes up. Small things can carry a surprising amount of weight in everyday life. This card is simply about noticing one of them.",
+    "related": [
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-4",
+        "number": 4,
+        "title": "Things That Endure"
+      },
+      {
+        "id": "social-14",
+        "number": 14,
+        "title": "What Deserves More Time?"
+      }
+    ],
+    "transcript": "“What small thing makes your life better?”\n\nIntroduction\nNot everything important is big. A morning coffee. Walking home instead of taking the bus. Someone remembering your name. Clean sheets. A favourite bench. Ten quiet minutes before everyone wakes up. Small things can carry a surprising amount of weight in everyday life. This card is simply about noticing one of them.\n\nWhen to use\nAny relaxed, conversational part of the ruck. Best with pairs or groups of three. Good for new groups or people who do not know each other well. Avoid overthinking the question.\n\nSteps\n1. Think of one small thing that reliably makes your day a little better.\n2. Complete the sentence: “One small thing I really appreciate is…”\n3. Tell the other person why.\n4. The listener can ask: “How did that become your thing?”\n5. Switch roles.\nIf there is time, ask: “Have you had enough of it lately?”\n\nTips\nSmall really does mean small. It does not need to be meaningful or impressive. Funny answers are welcome. Do not turn someone's answer into advice. Let the conversation wander naturally.\n\nOrigin: CrewTactics."
+  },
+  {
+    "id": "social-16",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 16,
+    "title": "Something I Learned Late",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "16 something i learned late social reflection 20 minutes social-5 Something I Learned Late REFLECTION",
+    "image": "assets/social-16.webp",
+    "preview": "\"What do you know now that took you a while to learn?\" Some lessons arrive later than we would have liked. Maybe you learned that asking for help is easier than fixing everything alone. Maybe you finally learned how to cook rice properly. The lesson can be serious, practical or completely ordinary. The point is not to regret learning it late. It is to notice",
+    "related": [
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-3",
+        "number": 3,
+        "title": "Things We Changed Our Minds About"
+      },
+      {
+        "id": "social-19",
+        "number": 19,
+        "title": "Pass It On"
+      }
+    ],
+    "transcript": "“What do you know now that took you a while to learn?”\n\nIntroduction\nSome lessons arrive later than we would have liked. Maybe you learned that asking for help is easier than fixing everything alone. Maybe you finally learned how to cook rice properly. The lesson can be serious, practical or completely ordinary. The point is not to regret learning it late. It is to notice what experience eventually taught you.\n\nWhen to use\nA steady conversational stretch. Best with pairs or groups of three. Good for crews with mixed ages and backgrounds. Avoid turning answers into lectures for younger participants.\n\nSteps\n1. Think of something you understand now that you did not understand earlier.\n2. Complete the sentence: “It took me a while to learn that…”\n3. Explain how you eventually learned it.\n4. The listener asks: “Do you think the earlier version of you would have listened?”\n5. Switch roles.\n\nTips\nPractical lessons count. There does not need to be a dramatic story. Speak from your own experience. Do not tell other people what they should have learned. “I am still learning it” is a perfectly good answer.\n\nOrigin: CrewTactics."
+  },
+  {
+    "id": "social-17",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 17,
+    "title": "Someone Who Left a Mark",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "CONNECTION",
+    "search": "17 someone who left a mark social connection 20 minutes social-6 People Who Left a Mark CONNECTION",
+    "image": "assets/social-17.webp",
+    "preview": "\"Who changed something in you without necessarily knowing it?\" Not everyone who influences us knows they did. It might have been a teacher, neighbour, colleague, friend, relative, coach or someone you knew only briefly. Sometimes a sentence, an example or a small act stays with us long after the person has moved on.",
+    "related": [
+      {
+        "id": "social-4",
+        "number": 4,
+        "title": "Things That Endure"
+      },
+      {
+        "id": "social-19",
+        "number": 19,
+        "title": "Pass It On"
+      },
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-16",
+        "number": 16,
+        "title": "Something I Learned Late"
+      }
+    ],
+    "transcript": "“Who changed something in you without necessarily knowing it?”\n\nIntroduction\nNot everyone who influences us knows they did. It might have been a teacher, neighbour, colleague, friend, relative, coach or someone you knew only briefly. Sometimes a sentence, an example or a small act stays with us long after the person has moved on.\n\nWhen to use\nA calm part of the ruck. Best with pairs. Good for building connection without requiring very personal disclosure. The person can be living or dead, close or barely known.\n\nSteps\n1. Think of one person who left some kind of positive mark on you.\n2. Say who they were.\n3. Explain what they did, said or showed you.\n4. Ask: “Do they know they had that effect?”\n5. If not, consider: “Would you ever tell them?”\nThere is no requirement to actually contact them.\n\nTips\nThis is about influence, not choosing the “best person” you know. Small encounters count. Let people keep names or details private. Do not assume every important relationship was simple. Keep the emphasis on what stayed with you.\n\nOrigin: CrewTactics."
+  },
+  {
+    "id": "social-18",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 18,
+    "title": "The Good Advice I Ignored",
+    "duration": "15 min",
+    "durationSource": "15 min",
+    "subtype": "CURIOSITY",
+    "search": "18 the good advice i ignored social curiosity 15 minutes social-10 The Good Advice I Ignored REFLECTION",
+    "image": "assets/social-18.webp",
+    "preview": "\"What advice did you ignore that turned out to be right?” Most of us have been given good advice and ignored it completely. Sometimes we thought we knew better. Sometimes the timing was wrong. Sometimes we simply had to find out for ourselves. This one can be serious. It can also be about buying bad shoes. Alam Ta lien",
+    "related": [
+      {
+        "id": "social-3",
+        "number": 3,
+        "title": "Things We Changed Our Minds About"
+      },
+      {
+        "id": "social-16",
+        "number": 16,
+        "title": "Something I Learned Late"
+      },
+      {
+        "id": "social-2",
+        "number": 2,
+        "title": "A Message Back"
+      },
+      {
+        "id": "social-19",
+        "number": 19,
+        "title": "Pass It On"
+      }
+    ],
+    "transcript": "“What advice did you ignore that turned out to be right?”\n\nIntroduction\nMost of us have been given good advice and ignored it completely. Sometimes we thought we knew better. Sometimes the timing was wrong. Sometimes we simply had to find out for ourselves. This one can be serious. It can also be about buying bad shoes.\n\nWhen to use\nWhen the group needs something lighter. Best with pairs, small groups or the whole crew. Good for mixed groups and newer participants. Avoid “I told you so”.\n\nSteps\n1. Think of one piece of advice you ignored.\n2. Tell the group: “Someone told me…”\n3. Explain why you ignored it.\n4. Finish: “They were right about…”\n5. Optional follow-up: “Would you listen now?”\n\nTips\nFunny examples are encouraged. Nobody gets points for having the biggest mistake. Do not use another participant's story to prove your own point. Keep unsolicited advice out of the exercise. Sometimes ignoring advice was still reasonable at the time.\n\nOrigin: CrewTactics."
+  },
+  {
+    "id": "social-19",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 19,
+    "title": "Pass It On",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "CONNECTION",
+    "search": "19 pass it on social connection 20 minutes social-13 Something Someone Taught Me CONNECTION",
+    "image": "assets/social-19.webp",
+    "preview": "\"What did someone teach you that you still use?\" A surprising amount of what we know came from another person. How to sharpen a knife. How to listen. How to make a particular meal. How to pack properly. How to speak up. How to repair something instead of throwing it away. Knowledge moves between people. This card asks where one piece of yours came from.",
+    "related": [
+      {
+        "id": "social-4",
+        "number": 4,
+        "title": "Things That Endure"
+      },
+      {
+        "id": "social-17",
+        "number": 17,
+        "title": "Someone Who Left a Mark"
+      },
+      {
+        "id": "social-16",
+        "number": 16,
+        "title": "Something I Learned Late"
+      },
+      {
+        "id": "social-23",
+        "number": 23,
+        "title": "Something Worth Keeping"
+      },
+      {
+        "id": "social-18",
+        "number": 18,
+        "title": "The Good Advice I Ignored"
+      }
+    ],
+    "transcript": "“What did someone teach you that you still use?”\n\nIntroduction\nA surprising amount of what we know came from another person. How to sharpen a knife. How to listen. How to make a particular meal. How to pack properly. How to speak up. How to repair something instead of throwing it away. Knowledge moves between people. This card asks where one piece of yours came from.\n\nWhen to use\nAny steady conversational section. Best with pairs or groups of three. Good for groups with different ages, jobs, cultures or experience. “Teach” does not mean formal teaching.\n\nSteps\n1. Think of something another person taught you that you still use.\n2. Say what it is.\n3. Tell the story of who taught you.\n4. Ask: “Have you ever taught it to someone else?”\n5. If not: “Who might you pass it on to?”\n\nTips\nSkills, habits and ways of thinking all count. The teacher does not need to have been an expert. Ordinary skills often make the best stories. This is not a competition about who knows the most. If someone becomes curious, continue the conversation after the exercise.\n\nOrigin: CrewTactics."
+  },
+  {
+    "id": "social-20",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 20,
+    "title": "A Win Worth Noticing",
+    "duration": "15 min",
+    "durationSource": "15 min",
+    "subtype": "CELEBRATION",
+    "search": "20 a win worth noticing social celebration 15 minutes",
+    "image": "assets/social-20.webp",
+    "preview": "“What have you done recently that deserves a little credit?” We are often quick to move from one thing to the next. Finished something? On to the next task. Got through a difficult week? Monday comes anyway.",
+    "related": [
+      {
+        "id": "social-21",
+        "number": 21,
+        "title": "Better Than Expected"
+      },
+      {
+        "id": "social-24",
+        "number": 24,
+        "title": "Something Ahead"
+      }
+    ]
+  },
+  {
+    "id": "social-21",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 21,
+    "title": "Better Than Expected",
+    "duration": "15 min",
+    "durationSource": "15 min",
+    "subtype": "CURIOSITY",
+    "search": "21 better than expected social curiosity 15 minutes",
+    "image": "assets/social-21.webp",
+    "preview": "\"What turned out better than you expected?\" Not every surprise is bad. A place you expected to dislike. A person you misjudged. Something you were nervous about. A trip, job, meal, hobby or random decision that turned out surprisingly well. This card is about the pleasant occasions when reality beat the forecast.",
+    "related": [
+      {
+        "id": "social-3",
+        "number": 3,
+        "title": "Things We Changed Our Minds About"
+      },
+      {
+        "id": "social-20",
+        "number": 20,
+        "title": "A Win Worth Noticing"
+      }
+    ]
+  },
+  {
+    "id": "social-22",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 22,
+    "title": "Making a Place Yours",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "BELONGING",
+    "search": "22 making a place yours social belonging 20 minutes",
+    "image": "assets/social-22.webp",
+    "preview": "\"What would make this place feel a little more like home?” Not everyone knows where they are going to live five years from now. People move for work, study, relationships, opportunity or simply because life took them somewhere. You can like a city and still wonder whether you belong there. This card is not about deciding whether to stay or leave. It asks a s",
+    "related": [
+      {
+        "id": "social-15",
+        "number": 15,
+        "title": "A Small Thing That Matters"
+      },
+      {
+        "id": "social-4",
+        "number": 4,
+        "title": "Things That Endure"
+      }
+    ]
+  },
+  {
+    "id": "social-23",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 23,
+    "title": "Something Worth Keeping",
+    "duration": "20 min",
+    "durationSource": "20 min",
+    "subtype": "REFLECTION",
+    "search": "23 something worth keeping social reflection 20 minutes social-7 Something Worth Keeping REFLECTION",
+    "image": "assets/social-23.webp",
+    "preview": "\"What is something we should not be too quick to leave behind?” Newer is not automatically better. Some old habits, traditions, skills and ways of treating people remain useful because they solve a human problem rather well. Repairing something. Eating together. Knowing your neighbours. Writing things down. Showing up when you said you would. This card asks ",
+    "related": [
+      {
+        "id": "social-4",
+        "number": 4,
+        "title": "Things That Endure"
+      },
+      {
+        "id": "social-19",
+        "number": 19,
+        "title": "Pass It On"
+      }
+    ],
+    "transcript": "“What is something we should not be too quick to leave behind?”\n\nIntroduction\nNewer is not automatically better. Some old habits, traditions, skills and ways of treating people remain useful because they solve a human problem rather well. Repairing something. Eating together. Knowing your neighbours. Writing things down. Showing up when you said you would. This card asks what is still worth carrying forward.\n\nWhen to use\nDuring an easy conversational section. Best with groups of two or three. Good for mixed generations and backgrounds. Avoid turning the conversation into “everything was better before”.\n\nSteps\n1. Think of something from the past that you believe is still worth keeping.\n2. Complete: “I hope we don't lose…”\n3. Explain what value it still provides.\n4. Ask: “What disappears if we stop doing it?”\n5. Optional: “Does it need to change in order to survive?”\n\nTips\nTraditions are allowed to evolve. Old does not automatically mean good. New does not automatically mean bad. Personal practices count. Listen for the reason beneath the answer.\n\nOrigin: CrewTactics."
+  },
+  {
+    "id": "social-24",
+    "category": "Social",
+    "catKey": "social",
+    "symbol": "◇",
+    "color": "#1D4ED8",
+    "dark": "#173BA3",
+    "number": 24,
+    "title": "Something Ahead",
+    "duration": "15 min",
+    "durationSource": "15 min",
+    "subtype": "REFLECTION",
+    "search": "24 something ahead social reflection 15 minutes",
+    "image": "assets/social-24.webp",
+    "preview": "“What are you genuinely looking forward to?” Conversation often gravitates toward what needs fixing. Deadlines. Problems. Things we should have done. This one deliberately looks the other way. What is somewhere ahead of you that you are pleased is coming? It can be tomorrow or next year. Big or very small.",
+    "related": [
+      {
+        "id": "social-15",
+        "number": 15,
+        "title": "A Small Thing That Matters"
+      },
+      {
+        "id": "social-20",
+        "number": 20,
+        "title": "A Win Worth Noticing"
+      }
+    ]
+  }
+];
+const CARD_ALIASES = {
+  "social-8": "social-15",
+  "social-5": "social-16",
+  "social-6": "social-17",
+  "social-10": "social-18",
+  "social-13": "social-19",
+  "social-7": "social-23",
+  "legacy-ritual-4": "ritual-11",
+  "legacy-ritual-5": "safeguard-2"
+};
