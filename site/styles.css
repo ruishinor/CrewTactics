@@ -157,3 +157,10 @@ body.light .topbar{background:transparent;border:0}
 .browse-btn:hover{background:var(--panel2)}
 .detail-body:focus-visible{outline:2px solid var(--focus);outline-offset:-3px}
 @media(max-width:350px){.topline .brand{flex-basis:auto;min-width:0}.brand-title{font-size:1.25rem}}
+
+/* Preserve all subtype choices without a second wall of chips on phones. */
+.subtype-compact{display:none}
+.brand-title .crew,.brand-title .tactics,.about-brand .crew,.about-brand .tactics{display:inline-block;white-space:nowrap}
+.about-card .about-brand{margin:0;min-width:0;font-size:clamp(1.25rem,4vw,1.65rem);line-height:1.2}
+.sheet-close{flex:none}
+@media(max-width:560px){.subtype-row.show .subchips{display:none}.subtype-row.show .subtype-compact{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.subtype-compact label{font-size:.84rem;color:var(--soft)}.subtype-compact select{flex:1;min-width:0;max-width:100%;min-height:44px;font:inherit;font-size:.88rem;border:1px solid #667187;border-radius:8px;background:var(--panel);color:var(--text);padding:6px 8px}body.light .subtype-compact select{border-color:#748295}}

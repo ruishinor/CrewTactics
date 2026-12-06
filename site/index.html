@@ -11,7 +11,7 @@
 <div id="app" class="shell">
   <header class="topbar">
     <div class="topline">
-      <h1 class="brand"><button id="brandBtn" class="brand-button" type="button" aria-label="About CrewTactics"><span class="brand-title"><span class="crew">CREW</span>TACTICS</span></button></h1>
+      <h1 class="brand"><button id="brandBtn" class="brand-button" type="button" aria-label="About CrewTactics"><span class="brand-title"><span class="crew">CREW</span><span class="tactics">TACTICS</span></span></button></h1>
       <div class="actions">
         <button id="settingsBtn" class="iconbtn" aria-label="Open settings and help" title="Settings">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.8 1.8 0 0 0 .36 1.98l.06.06-2.83 2.83-.06-.06A1.8 1.8 0 0 0 15 19.45a1.8 1.8 0 0 0-1.08 1.64V21h-4v-.09A1.8 1.8 0 0 0 8.85 19.3a1.8 1.8 0 0 0-1.98.36l-.06.06-2.83-2.83.06-.06A1.8 1.8 0 0 0 4.4 14.9a1.8 1.8 0 0 0-1.64-1.08H2.7v-4h.09A1.8 1.8 0 0 0 4.4 8.75a1.8 1.8 0 0 0-.36-1.98l-.06-.06 2.83-2.83.06.06a1.8 1.8 0 0 0 1.98.36A1.8 1.8 0 0 0 9.93 2.7h4v.09A1.8 1.8 0 0 0 15 4.4a1.8 1.8 0 0 0 1.98-.36l.06-.06 2.83 2.83-.06.06a1.8 1.8 0 0 0-.36 1.98 1.8 1.8 0 0 0 1.64 1.08h.09v4h-.09A1.8 1.8 0 0 0 19.4 15Z"/></svg>
@@ -29,7 +29,7 @@
     </div>
     <div id="searchMeta" class="searchmeta" hidden></div>
     <div id="catScroller" class="chipscroll"><div id="catChips" class="chips"></div></div>
-    <div id="subtypeRow" class="subtype-row"><div id="subtypeChips" class="subchips"></div></div>
+    <div id="subtypeRow" class="subtype-row"><div id="subtypeChips" class="subchips"></div><div class="subtype-compact"><label for="subtypeSelect">Conversation type</label><select id="subtypeSelect"></select></div></div>
     <div class="statusrow"><span id="resultLabel" aria-live="polite">85 cards</span><div class="browse-actions">        <button id="randomBtn" class="browse-btn" aria-label="Open a random visible card" title="Random card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/><circle cx="16" cy="8" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8" cy="16" r="1.2" fill="currentColor"/><circle cx="16" cy="16" r="1.2" fill="currentColor"/></svg><span>Random</span>
         </button>
@@ -79,9 +79,9 @@
 </div>
 
 
-<div id="aboutSheet" class="sheet" role="dialog" aria-modal="true" aria-label="About CrewTactics">
+<div id="aboutSheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
   <section class="sheet-card about-card">
-    <div class="sheet-head"><div class="about-brand"><span class="crew">CREW</span>TACTICS</div><button id="aboutClose" class="sheet-close" aria-label="Close About CrewTactics">×</button></div>
+    <div class="sheet-head"><h2 class="about-brand" id="aboutTitle"><span class="crew">CREW</span><span class="tactics">TACTICS</span></h2><button id="aboutClose" class="sheet-close" aria-label="Close About CrewTactics">×</button></div>
     <h3>How to Use</h3>
     <ul>
       <li>Tap any card to view its full details.</li>

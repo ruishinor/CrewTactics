@@ -52,14 +52,18 @@ function renderCategoryChips(){
  }));
 }
 function renderSubtypeChips(){
- if(state.cat!=="social"){els.subrow.classList.remove("show");els.subchips.innerHTML="";return}
+ const select=document.getElementById("subtypeSelect");
+ if(state.cat!=="social"){els.subrow.classList.remove("show");els.subchips.innerHTML="";select.innerHTML="";return}
  const subs=["REFLECTION","CONNECTION","CELEBRATION","BELONGING","CURIOSITY","TEAM"];
  const sc={}; subs.forEach(s=>sc[s]=CARDS.filter(c=>c.catKey==="social"&&c.subtype===s).length);
+ const choices=[["all","All types",fixedCounts.social],...subs.filter(s=>sc[s]).map(s=>[s.toLowerCase(),s[0]+s.slice(1).toLowerCase(),sc[s]])];
  els.subrow.classList.add("show");
- els.subchips.innerHTML=[["all","All",fixedCounts.social],...subs.filter(s=>sc[s]).map(s=>[s.toLowerCase(),s,sc[s]])]
-   .map(([k,n,c])=>`<button class="subchip ${state.subtype===k?'active':''}" aria-pressed="${state.subtype===k}" data-sub="${k}">${n} ${c}</button>`).join("");
+ els.subchips.innerHTML=choices.map(([k,n,c])=>`<button class="subchip ${state.subtype===k?'active':''}" aria-pressed="${state.subtype===k}" data-sub="${k}">${n} (${c})</button>`).join("");
+ select.innerHTML=choices.map(([k,n,c])=>`<option value="${k}">${n} (${c})</option>`).join("");
+ select.value=state.subtype;
  els.subchips.querySelectorAll(".subchip").forEach(b=>b.addEventListener("click",()=>{state.subtype=b.dataset.sub;renderAll();els.subchips.querySelector(`[data-sub="${state.subtype}"]`)?.focus({preventScroll:true})}));
 }
+document.getElementById("subtypeSelect").onchange=e=>{state.subtype=e.target.value;renderAll();};
 function metaHTML(c, includeCategory=true){
  return [includeCategory?c.symbol+" "+c.category+" #"+c.number:"#"+c.number,c.duration,c.subtype?c.subtype.toLowerCase().replace(/^./,s=>s.toUpperCase()):""].filter(Boolean).join(" · ");
 }
