@@ -721,7 +721,9 @@ const CARDS = [
         "Start small: timekeeping, organising a regroup, managing one piece of shared equipment, or coordinating one short task."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Take one real job. Own it.”\nIntroduction\nLeadership does not have to begin with running the whole session. Give one participant responsibility for one real, bounded task. They decide how to handle it, keep track of it, and make sure it gets done or properly handed over. The task should matter, but mistakes should remain easy to correct.\nWhen to use\n- Good for: Newer participants or first leadership opportunities.\n- Best with: Real session tasks rather than invented exercises.\n- Leader note: Give ownership, not constant supervision.\n- Avoid: Tasks where a mistake could create a serious safety problem.\nSteps\n1. Choose one useful task with a clear end point.\n2. Give it to one participant and explain the desired outcome.\n3. Make clear what they can decide themselves.\n4. Let them handle it without unnecessary intervention.\n5. Check the result when the task finishes.\n6. If responsibility continues, hand it over clearly.\nTips\n- Start small: timekeeping, organising a regroup, managing one piece of shared equipment, or coordinating one short task.\n- Do not give detailed instructions and then call it ownership.\n- A participant can ask for help without giving up ownership.\n- As people gain experience, they can offer to take ownership of something that genuinely needs doing.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-2",
@@ -780,7 +782,9 @@ const CARDS = [
         "Leave out background information that does not change what people do."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Give people what they need to act.”\nIntroduction\nA useful brief does not contain everything the speaker knows. It gives the crew enough information to understand what is happening, what they need to do, and anything that matters before they start. This card practises getting there quickly.\nWhen to use\n- Before: A route section, challenge, regroup or change.\n- Good for: Participants who tend to over-explain or assume others already know.\n- Best with: Real instructions.\n- Avoid: Turning the time limit into a speed-speaking contest.\nSteps\n1. Give one participant something real to explain.\n2. Give them a moment to organise their thoughts.\n3. They brief the crew in roughly 30 seconds.\n4. The crew should understand the objective, what happens next and any important constraint.\n5. Clarify anything essential that was missed.\n6. Continue the session.\nTips\n- Clear matters more than fast.\n- Leave out background information that does not change what people do.\n- Names, direction, timing and responsibility often matter more than explanation.\n- If the task is complicated, use the principle rather than worshipping the timer.\n- This can be done casually without announcing it as an exercise.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-3",
@@ -839,7 +843,9 @@ const CARDS = [
         "Ask \"What are we doing?\", not \"Were you listening?\""
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Saying it is not the same as being understood.”\nIntroduction\nInstructions can sound perfectly clear to the person giving them and still produce different interpretations. This card checks the result of the communication rather than the speaker's intention.\nWhen to use\n- After: A brief, change or multi-step instruction.\n- Good for: Tasks where misunderstanding would create confusion.\n- Best with: Short practical instructions.\n- Avoid: Making participants repeat sentences word for word.\nSteps\n1. One participant gives the instruction normally.\n2. Ask another person to explain what they think happens next.\n3. They use their own words.\n4. Compare their understanding with the intended plan.\n5. Fix only the points that matter.\n6. Start the task.\nTips\n- This is a check, not a memory test.\n- Ask “What are we doing?”, not “Were you listening?”\n- Different wording is fine if the meaning is correct.\n- If several people misunderstood the same point, improve the original explanation.\n- Rotate who gives and receives instructions.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-4",
@@ -898,7 +904,9 @@ const CARDS = [
         "This is not a navigation test."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“For the next section, you own what happens next.”\nIntroduction\nOne participant takes responsibility for the next real section of the ruck. They are not expected to become the permanent leader. They simply own a bounded period where they must keep track of direction, progress, communication and the crew.\nWhen to use\n- During: Ordinary movement.\n- Good for: Combining several leadership behaviours naturally.\n- Best with: A straightforward section with manageable consequences.\n- Avoid: Complex road crossings, difficult terrain or situations where the established leader needs direct control.\nSteps\n1. Define where the participant's responsibility begins and ends.\n2. Give them the information they genuinely need.\n3. They coordinate the section.\n4. They communicate route, pace or regroup changes when needed.\n5. The established leader steps in for safety, significant session consequences, or when the task is no longer recoverable by the participant.\n6. At the agreed point, responsibility ends or is handed over.\nTips\n- This is not a navigation test.\n- The participant may ask others for information.\n- Good leadership may include slowing down, regrouping or changing the approach.\n- Avoid correcting every small imperfection.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-5",
@@ -957,7 +965,9 @@ const CARDS = [
         "The delegated tasks should be meaningful."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“One objective. Decide who owns what.”\nIntroduction\nGive one participant an objective that contains several small tasks. Their job is not to do everything. Their job is to decide how the work should be divided, make ownership clear, and keep the pieces connected.\nWhen to use\n- Good for: Delegation and coordination.\n- Best with: Three or more participants.\n- During: A practical crew task or short challenge.\n- Avoid: Creating unnecessary jobs merely to make the exercise complicated.\nSteps\n1. Give one participant a clear objective with two or three parts.\n2. Let them decide what they will handle and what others should own.\n3. They assign the work and confirm that everyone understands.\n4. Start the task.\n5. Halfway through, allow the lead to change responsibilities if the original allocation is not working.\n6. Finish when the objective is complete.\nTips\n- The delegated tasks should be meaningful.\n- Do not require equal work. Use people where they make sense.\n- Good delegation still requires awareness of what is happening.\n- If the lead starts doing everything themselves, let the consequence become visible before coaching.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-6",
@@ -1016,7 +1026,9 @@ const CARDS = [
         "Let the pair divide responsibility naturally."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Share responsibility without assuming the other person handled it.”\nIntroduction\nTwo participants jointly own one task. Before starting, they must decide how responsibility will be divided. The exercise exposes a common problem in shared leadership: everyone thinks someone else has something covered.\nWhen to use\n- Good for: Participants ready for more than individual micro-tasks.\n- Best with: Practical tasks containing several parts.\n- Avoid: Roles that need one clear safety decision-maker.\n- Leader note: Observe the coordination between the pair, not just the final result.\nSteps\n1. Give two participants one shared objective.\n2. Give them a short moment to organise themselves.\n3. They state who owns which parts.\n4. Start the task.\n5. They communicate changes between themselves as needed.\n6. Finish when the objective is complete.\nTips\n- Shared leadership should not mean duplicated leadership.\n- Let the pair divide responsibility naturally.\n- They may renegotiate roles during the task.\n- Watch for assumptions rather than demanding constant communication.\n- Keep the objective simple enough that managing the partnership remains the main challenge.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-7",
@@ -1075,7 +1087,9 @@ const CARDS = [
         "Keep traffic and route safety under normal leader oversight."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Keep the whole crew inside the same plan.”\nIntroduction\nA crew can still be physically together while operating on different information. One participant takes responsibility for making sure everyone who needs the plan, change, or instruction actually gets it.\nWhen to use\n- During: Moving sections where information can easily be missed.\n- Good for: Medium or larger crews.\n- Best with: Changes, instructions or decisions that affect the whole group.\n- Avoid: Treating different walking speeds as misconduct.\nSteps\n1. Give one participant responsibility for keeping the crew informed during the section.\n2. Define what information matters.\n3. As the group moves, they notice who may have missed a change or instruction.\n4. They use regrouping, direct communication or another participant to close the gap.\n5. Check that the relevant people now understand.\n6. Continue.\nTips\n- The objective is shared information, not a tight formation.\n- Physical separation is only one way information gaps appear.\n- Do not force someone to maintain an unsuitable pace.\n- The lead can use other participants to help keep people connected.\n- Keep traffic and route safety under normal leader oversight.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-8",
@@ -1134,7 +1148,9 @@ const CARDS = [
         "Avoid reopening minor decisions unless you have information that could materially change them."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Everyone can contribute. Someone still needs to own the decision.”\nIntroduction\nGroups become difficult to coordinate when several people give competing directions at once. For one bounded task, make decision ownership explicit while keeping input open.\nWhen to use\n- Good for: Busy or talkative groups.\n- During: Tasks with several possible approaches.\n- Best with: Situations where participants have useful ideas.\n- Avoid: Using the card to silence disagreement.\nSteps\n1. Name one participant as the decision owner for the task.\n2. Make clear that everyone may still provide relevant information.\n3. The decision owner listens, decides and communicates what the group will do.\n4. Once the decision is clear, move forward with it unless relevant new information appears.\n5. New important information can reopen the decision.\n6. Responsibility ends with the task.\nTips\n- “One voice” means clear ownership, not one person doing all the talking.\n- Useful challenge is allowed.\n- The lead does not need to use every suggestion.\n- Avoid reopening minor decisions unless you have information that could materially change them.\n- Keep the role temporary.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-9",
@@ -1193,7 +1209,9 @@ const CARDS = [
         "Avoid endless information gathering for small decisions."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Good judgement includes knowing when someone else should answer.”\nIntroduction\nLeadership does not mean personally deciding everything. When a small issue appears, the responsible participant chooses between acting with the information available, finding one missing piece of information, or asking someone better placed to decide.\nWhen to use\n- Good for: Judgement and confidence.\n- Best with: Real low-consequence questions.\n- Leader note: Asking for help can be the correct outcome.\n- Avoid: Manufactured dilemmas with hidden “right” answers.\nSteps\n1. Give the participant responsibility for a small decision.\n2. They identify what they currently know.\n3. They choose one action: decide, find out, or ask.\n4. They act on that choice.\n5. Once enough information exists, make the decision.\n6. Continue.\nTips\n- Do not reward speed by itself.\n- Several answers may be reasonable.\n- Avoid endless information gathering for small decisions.\n- Asking a knowledgeable person is different from handing every decision upward.\n- Make consequences appropriate for the participant's experience.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-10",
@@ -1252,7 +1270,9 @@ const CARDS = [
         "There does not need to be one perfect order."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Not everything needs attention at the same time.”\nIntroduction\nSeveral small demands arrive together. One participant has to decide what should happen first, what can wait, and what can be given to someone else.\nWhen to use\n- Good for: Prioritisation.\n- Best with: Two or three simple competing tasks.\n- During: A real activity where multiple needs naturally appear.\n- Avoid: Artificial emergencies or safety-critical overload.\nSteps\n1. Give the participant responsibility for the objective.\n2. Present or identify two or three small demands.\n3. They decide what needs attention first.\n4. They state what will happen now, later, or through someone else.\n5. Start with the first priority.\n6. Reassess if circumstances change.\nTips\n- There does not need to be one perfect order.\n- Delegating something is a valid prioritisation decision.\n- Look for participants who try to do all tasks personally.\n- The lead should be able to explain their order in plain language.\n- More demands do not automatically make the exercise better.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-11",
@@ -1311,7 +1331,9 @@ const CARDS = [
         "Preserve the objective when useful, not the original method."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“The original plan stopped working. Make another one.”\nIntroduction\nReal sessions change. A route closes. A location is occupied. Equipment is unavailable. Timing slips. A planned activity no longer fits. One participant adapts the plan without turning a minor disruption into a crisis.\nWhen to use\n- Trigger: A genuine change during the session.\n- Good for: Flexible leadership.\n- Best with: Problems where several reasonable alternatives exist.\n- Avoid: Inventing dramatic emergency scenarios.\nSteps\n1. State what has changed.\n2. Give one participant responsibility for the adjustment.\n3. They identify what the crew is still trying to achieve.\n4. They choose a workable alternative.\n5. They communicate the new plan clearly.\n6. Continue.\nTips\n- Preserve the objective when useful, not the original method.\n- Simple alternatives are usually better than elaborate ones.\n- Ask others for local knowledge when needed.\n- A Plan B can also mean dropping the activity.\n- Keep established leader control over genuine safety decisions.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-12",
@@ -1370,7 +1392,9 @@ const CARDS = [
         "Smaller does not automatically mean worse."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“If the full plan no longer fits, make it smaller.”\nIntroduction\nSometimes the right adaptation is not a clever replacement. It is doing less. This card practises reducing an objective when available time, people, energy or conditions no longer support the original version.\nWhen to use\n- Trigger: The original objective is becoming unrealistic.\n- Good for: Scope control and proportionate decisions.\n- Best with: Activities that can be shortened or simplified.\n- Avoid: Treating unnecessary persistence as leadership.\nSteps\n1. Identify what constraint has changed.\n2. State the essential outcome.\n3. Remove or simplify anything that is no longer worth the cost.\n4. Tell the crew what is changing.\n5. Run the smaller plan.\n6. Finish cleanly rather than trying to recover every lost element.\nTips\n- Smaller does not automatically mean worse.\n- Protect the useful part of the activity.\n- Do not create avoidable time pressure to save a plan.\n- A participant should be able to explain what they removed and why.\n- This is especially useful when session timing starts slipping.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-13",
@@ -1429,7 +1453,9 @@ const CARDS = [
         "Reset early rather than adding more instructions."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“If the group is confused, stop adding more instructions.”\nIntroduction\nSometimes a task is technically still running but coordination has broken down. People are doing different things, responsibilities are unclear, or instructions are piling on top of previous instructions. The useful leadership move may be to stop briefly and reset.\nWhen to use\n- Trigger: Visible confusion or conflicting action.\n- Good for: Recovering coordination.\n- Best with: Tasks where stopping is safe and easy.\n- Avoid: Waiting until frustration has already escalated.\nSteps\n1. Pause the task.\n2. State the objective again in one sentence.\n3. Identify what is currently unclear.\n4. Clarify responsibilities or the next action.\n5. Check that people understand.\n6. Restart.\nTips\n- Reset early rather than adding more instructions.\n- Do not turn the pause into a lecture.\n- Fix only what caused the problem.\n- If the plan itself is bad, change it rather than merely repeating it.\n- A reset is a normal tool, not an admission of failure.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-14",
@@ -1488,7 +1514,9 @@ const CARDS = [
         "Aim for roughly one minute, not exactly sixty seconds."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Leave the next person with the information they actually need.”\nIntroduction\nResponsibility becomes distributed only if it can move between people without losing important information. This card practises a short, practical handover.\nWhen to use\n- Before: Changing route lead, task owner, timekeeper or another session responsibility.\n- Good for: Regular rotation.\n- Best with: Real roles.\n- Avoid: Turning a simple handover into a formal briefing ceremony.\nSteps\n1. Identify the incoming participant.\n2. The current owner explains what the crew is doing, where things stand, what happens next, and anything unresolved.\n3. The incoming person asks any necessary questions.\n4. Confirm who now owns the responsibility.\n5. Continue.\nTips\n- Aim for roughly one minute, not exactly sixty seconds.\n- Do not retell the whole history.\n- Mention unresolved problems rather than hiding them.\n- The receiver shares responsibility for asking when something is unclear.\n- Use it during ordinary role changes; it does not need a formal start.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-15",
@@ -1547,7 +1575,9 @@ const CARDS = [
         "Facts, observations and useful options usually help more than running commentary."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Help the person leading without trying to become the person leading.”\nIntroduction\nA capable crew needs useful followers as much as capable leaders. Participants practise giving the current lead relevant information, assistance or perspective without flooding them with advice or competing for control.\nWhen to use\n- Good for: Established groups where several people have experience.\n- During: Planning, route choices or team tasks.\n- Best with: Situations where different people know different things.\n- Avoid: Treating silence as good followership.\nSteps\n1. Make responsibility for the task clear.\n2. Other participants notice information that may help the current lead.\n3. Before speaking, they ask whether it changes the decision or helps the task.\n4. Give the information briefly.\n5. Let the responsible person decide what to do with it.\n6. Continue supporting the agreed plan.\nTips\n- Facts, observations and useful options usually help more than running commentary.\n- The lead does not need to accept every suggestion.\n- Do not repeat the same point simply because your suggestion was not chosen.\n- Useful support can also mean taking a task when asked.\n- Use Raise It Clearly when the issue is a concern or contradiction that needs explicit challenge.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-16",
@@ -1606,7 +1636,9 @@ const CARDS = [
         "Separate observation from assumption."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“If something matters, make it easy for the group to understand why.”\nIntroduction\nSupporting the current lead does not mean staying quiet when something important has been missed. This card practises raising a concern clearly without turning every disagreement into a contest for control.\nWhen to use\n- Good for: Constructive challenge.\n- Best with: Real low-stakes problems or observations.\n- Examples: Missing information, unclear ownership, wrong assumption, overlooked constraint.\n- Avoid: Creating arguments for entertainment.\nSteps\n1. Identify the issue.\n2. State what you observed.\n3. Explain briefly why it matters.\n4. Add a practical suggestion if you have one.\n5. Let the responsible person respond or decide.\n6. If new information changes the situation, adapt.\nTips\n- Separate observation from assumption.\n- Keep the message proportionate to the issue.\n- A concern does not need a ready-made solution.\n- If the matter is immediate safety, raise it directly rather than waiting for the exercise format.\n- Challenge the problem, not the person.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-17",
@@ -1665,7 +1697,9 @@ const CARDS = [
         "Silence is not the goal. Appropriate support is."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Do not solve every problem before someone else gets a chance.”\nIntroduction\nExperienced crew members can unintentionally prevent others from developing. For one bounded task, the more experienced participants deliberately make space for someone else to lead. They still contribute when needed. They simply stop automatically taking over.\nWhen to use\n- Good for: Established crews with several confident regulars.\n- Best with: A newer or quieter participant holding a manageable responsibility.\n- Avoid: Withholding genuinely important safety information.\n- Leader note: This card is aimed as much at experienced followers as the person leading.\nSteps\n1. Give one participant ownership of a bounded task.\n2. Tell experienced members that their job is to support rather than take over.\n3. Let the participant make ordinary decisions.\n4. Others provide information when useful.\n5. Step in for safety, significant session consequences, or when the task is no longer recoverable by the participant.\n6. Finish the task under the assigned lead.\nTips\n- Silence is not the goal. Appropriate support is.\n- Small imperfect decisions are part of learning.\n- Do not manufacture failure to “teach a lesson.”\n- Watch for people answering questions that were directed to the current lead.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-18",
