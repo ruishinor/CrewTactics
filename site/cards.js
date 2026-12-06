@@ -4119,7 +4119,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“The longer you hold something, the heavier it feels.”\nIntroduction\nA cup of water may feel light at first. Hold it for long enough and it starts to hurt. Stress can work the same way. This card helps people notice what they are carrying and choose a next step.\nWhen to use\n- Trigger: When the group feels tense, distracted, or stuck on the same problem\n- Best with: The full crew or pairs\n- Avoid: When urgent action is needed or someone is in acute distress\nSteps\n1. Hold up a cup or bottle of water and ask: “How heavy is this?”\n2. Make the point: the weight stays the same, but it feels heavier the longer you hold it.\n3. Ask each person to think privately of one thing they have been carrying for too long.\n4. Choose one response: Act, Ask, Schedule, or Rest.\n5. Close with: Putting the glass down does not remove the problem. It means choosing when and how to carry it.\nTips\n- Nobody has to say what they chose\n- Do not turn it into therapy\n- Keep it practical and brief\n- Setting something down is a pause, not denial\nOrigin\nGlass of water stress parable",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-2",
@@ -4168,7 +4170,9 @@ const CARDS = [
         "Share the message, not your whole life story"
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What would you go back and tell yourself?”\nIntroduction\nThink of an earlier version of yourself. Not to judge them or rewrite the past. Just to ask: what do you know now that would have helped then?\nWhen to use\n- Trigger: During a steady, conversational stretch\n- Best with: Pairs or groups of three\n- Avoid: When rushed or right after conflict\nSteps\n1. Pick a point in your life: a hard period, a big decision, or simply yourself five or ten years ago.\n2. Answer the question: What would you go back and tell that version of yourself?\n3. Each person gets up to 5 minutes. The listener does not interrupt or try to fix.\n4. Ask one follow-up: Why that message?\n5. Close with: Is any part of that message still useful to you now?\nTips\n- Share the message, not your whole life story\n- Passing is allowed\n- The answer can be simple\n- Personal stories stay in the group\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-3",
@@ -4223,7 +4227,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Changing your mind is not the same as losing.”\nIntroduction\nThis card is not about winning an argument. It is about noticing how people learn, update and grow.\nWhen to use\n- Trigger: During a steady, conversational stretch\n- Best with: Pairs or groups of three\n- Avoid: When it becomes a debate or right after conflict\nSteps\n1. Think of something you genuinely changed your mind about.\n2. Start with: “I used to think...”\n3. Then answer: What challenged it?\n4. Continue with: “Now I think...”\n5. Close with: What might still change your mind again?\nTips\n- Focus on your own change, not what others should believe\n- Listen to understand, not to cross-examine\n- A small change is enough\n- “I am still unsure” is a valid answer\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-4",
@@ -4278,7 +4284,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What lasts—and why?”\nIntroduction\nSome things last because people care for them, repair them, return to them, or allow them to change. This card asks what has endured and what keeps it alive.\nWhen to use\n- Trigger: During a steady, quieter stretch\n- Best with: Pairs or groups of three\n- Avoid: When rushed; the story behind the answer matters\nSteps\n1. Think of one thing that has endured in your life.\n2. Name it: a friendship, place, habit, lesson, object, or tradition.\n3. Ask: Why did this last when other things did not?\n4. Ask: What did it take to keep it alive?\n5. Close with: What do you want to help endure?\nTips\n- Old does not automatically mean valuable\n- Not everything that endures should continue\n- Ordinary examples are often the strongest\n- Ask what kept it alive, not just what it is\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-9",
@@ -4333,7 +4341,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What is something you were simply wrong about?”\nIntroduction\nEveryone gets things wrong. Sometimes we lacked information. Sometimes we made an assumption. Sometimes experience showed us something different. Being able to say “I was wrong” should be ordinary.\nWhen to use\n- Trigger: During a relaxed conversational stretch\n- Best with: Pairs or groups of three\n- Avoid: Immediately after an argument\nSteps\n1. Think of something you once got wrong.\n2. Complete: “I used to think...”\n3. Then: “I was wrong because...”\n4. Ask: “How did you find out?”\n5. Finish with what you think now.\nTips\n- Start light if you want\n- Nobody has to confess anything serious\n- Do not debate another person's answer\n- Do not use old views against someone later\n- Being uncertain now is allowed\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-11",
@@ -4393,7 +4403,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What would you genuinely like to become a little better at?”\nIntroduction\nThis is not about your biggest weakness. Think smaller. Cooking. Listening. Remembering names. Fixing things. Asking for help. Running downhill. Saying no. Being on time. Something where being a little better would be useful.\nWhen to use\n- Trigger: During a steady section of the ruck\n- Best with: Pairs\n- Avoid: Turning it into performance reviews\nSteps\n1. Choose one thing you would like to improve.\n2. Complete: “I'd like to get better at...”\n3. Explain why that matters to you.\n4. Ask: “What would being a little better actually look like?”\n5. Name one small way you could practise it.\nTips\n- Keep the improvement realistic\n- No need for measurable goals\n- Do not diagnose each other's weaknesses\n- Offer advice only if asked\n- Something fun counts\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-12",
@@ -4452,7 +4464,9 @@ const CARDS = [
         "It does not need to be beautiful"
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What place do you still think about?”\nIntroduction\nSome places stay with us long after we leave them. It might be a mountain, another country or a childhood home. It might also be a kitchen, bus stop, workshop, campsite or ordinary street. The place matters because something about being there stayed with you.\nWhen to use\n- Trigger: When the route gives you time to look around\n- Best with: Pairs\n- Especially good: While moving through changing surroundings\nSteps\n1. Think of a place you still remember clearly.\n2. Describe it to the other person.\n3. Answer: “What makes that place stay with you?”\n4. Ask: “If you went back now, what do you think would feel different?”\n5. Switch roles.\nTips\n- It does not need to be beautiful\n- Ordinary places count\n- Describe what you remember seeing, hearing or doing\n- The story matters more than the location\n- Passing is allowed\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-14",
@@ -4517,7 +4531,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What in your life would you give more time to?”\nIntroduction\nTime gets spent whether we choose carefully or not. Sometimes the things that matter most are not the things receiving most of it. This is not a productivity exercise. It is simply a chance to notice the difference.\nWhen to use\n- Trigger: During a calm part of the ruck\n- Best with: Pairs\n- Avoid: Turning it into goal-setting or time-management coaching\nSteps\n1. Think of something you would genuinely like to give more time to.\n2. Complete: “I'd like to make more time for...”\n3. Explain why.\n4. Ask: “What keeps getting the time instead?”\n5. Stop there unless the person wants to explore it further.\nTips\n- No action plan is required\n- Rest and doing nothing are valid answers\n- Do not judge how another person spends their time\n- Avoid unsolicited solutions\n- Sometimes noticing is enough\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-15",
@@ -4897,7 +4913,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What have you done recently that deserves a little credit?”\nIntroduction\nWe are often quick to move from one thing to the next. Finished something? On to the next task. Got through a difficult week? Monday comes anyway. Improved at something? Now we notice what we still cannot do. This card creates a few minutes to acknowledge something that went well. It does not have to be a major achievement.\nWhen to use\n- Trigger: Near the end of a ruck, month or difficult period\n- Best with: Any group size\n- Good for: Raising the energy without forced positivity\n- Important: Small wins count\nSteps\n1. Think back over the last few weeks.\n2. Pick one thing you are glad you did, finished, handled or improved.\n3. Complete the sentence: “One thing I will give myself some credit for is...”\n4. Briefly explain why it mattered.\n5. The others respond simply: “Nice.” “Well done.” “Good work.”\n6. No analysis required.\nTips\n- Do not minimise your answer after sharing it\n- Do not compare achievements\n- Getting through something can count\n- Starting can count\n- Stopping something that was not working can count\n- Let acknowledgment be enough\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-21",
@@ -4952,7 +4970,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What turned out better than you expected?”\nIntroduction\nNot every surprise is bad. A place you expected to dislike. A person you misjudged. Something you were nervous about. A trip, job, meal, hobby or random decision that turned out surprisingly well. This card is about the pleasant occasions when reality beat the forecast.\nWhen to use\n- Trigger: When you want an easy, positive conversation\n- Best with: Pairs, threes or the whole crew\n- Good for: New participants\n- Avoid: Requiring a major life story\nSteps\n1. Think of something you did not expect much from.\n2. Complete: “I did not expect much from..., but...”\n3. Explain what surprised you.\n4. The listener asks: “What changed your first impression?”\n5. Switch.\nTips\n- Food, places and hobbies are excellent answers\n- People can be answers too, but speak respectfully\n- Recent examples are fine\n- Let this one stay light if that is where it goes\n- No deeper meaning is required\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-22",
@@ -5007,7 +5027,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What would make this place feel a little more like home?”\nIntroduction\nNot everyone knows where they are going to live five years from now. People move for work, study, relationships, opportunity or simply because life took them somewhere. You can like a city and still wonder whether you belong there. This card is not about deciding whether to stay or leave. It asks a smaller and more useful question: while you are here, what would make the place feel more like yours?\nWhen to use\n- Trigger: Particularly useful in cities with newcomers, expats or people who have moved from elsewhere\n- Best with: Pairs or groups of three\n- Good for: Both long-term locals and recent arrivals\n- Leader note: Home here means a sense of familiarity or belonging, not necessarily your permanent home\nSteps\n1. Think about the place where you live now.\n2. Name one thing you already like about living there.\n3. Ask: “What would make this place feel a little more like home?”\n4. It might be: knowing more people; finding favourite places; learning the language; joining something regularly; understanding the city better; having people over; spending more time outdoors; finding a community.\n5. Finish with: “Is there one small thing you could try?” No decision about staying is required.\nTips\n- Do not pressure anyone to love where they live\n- Leaving can be a valid future choice\n- Avoid turning this into immigration or relocation advice\n- Locals can answer too: places can stop feeling like ours\n- Focus on what creates belonging, not what someone should do\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-23",
@@ -5118,7 +5140,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What are you genuinely looking forward to?”\nIntroduction\nConversation often gravitates toward what needs fixing. Deadlines. Problems. Things we should have done. This one deliberately looks the other way. What is somewhere ahead of you that you are pleased is coming? It can be tomorrow or next year. Big or very small.\nWhen to use\n- Trigger: When the crew needs an easy lift\n- Best with: Any group size\n- Good for: Starting or finishing a ruck\n- Avoid: Assuming everyone has a major plan or milestone\nSteps\n1. Think of one thing you are looking forward to.\n2. Complete: “Something ahead that I'm looking forward to is...”\n3. Tell the others why.\n4. Ask: “What part of it are you looking forward to most?”\n5. Switch. If someone cannot think of anything big, narrow it down: “What are you looking forward to this week?”\nTips\n- A meal counts\n- A quiet Sunday counts\n- Seeing someone counts\n- Finishing something counts\n- Do not rank answers by importance\n- Anticipation itself is the point\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   }
 ];
 const CARD_ALIASES = {
