@@ -3222,7 +3222,9 @@ const CARDS = [
         "Shorten the segment for a new crew."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Stay connected without turning every gap into a stop.”\nIntroduction\nGroups often solve poor pacing by letting gaps grow, then waiting. Here, the crew adjusts speed early enough to stay connected while moving.\nWhen to use\n- Trigger: The group keeps stretching out.\n- Best with: Normal or longer sections with mixed walking speeds.\n- Avoid: Sections where people need extra space for safety.\nSteps\n1. Choose a suitable segment and set the goal: stay connected without stopping to regroup.\n2. The front adjusts pace as soon as meaningful gaps appear.\n3. Anyone can call for an easier pace; do not wait for someone to fall well behind.\n4. Finish the segment as one moving group.\nTips\n- The fastest sustainable pace is not automatically the right pace.\n- Shorten the segment for a new crew.\n- Notice the gap before asking the person at the rear to solve it.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-2",
@@ -3281,7 +3283,9 @@ const CARDS = [
         "The pace setter may deliberately slow down or speed up."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Set a pace the crew can actually use.”\nIntroduction\nChoosing a good group pace is a skill. Participants take turns setting a pace the whole crew can sustain.\nWhen to use\n- Good for: Sharing responsibility for group movement.\n- Best with: A steady route where pacing matters.\n- Leader note: This is not a speed competition.\nSteps\n1. Choose a suitable section and turn length.\n2. One participant moves to the front and sets the pace.\n3. They check whether the crew stays connected and adjust when needed.\n4. After a few minutes, another participant takes over.\n5. Continue through several pace setters.\nTips\n- Three to five minutes per turn is usually enough.\n- The pace setter may deliberately slow down or speed up.\n- Look back rather than assume everyone is fine.\n- Judge success by group movement, not individual speed.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-3",
@@ -3340,7 +3344,9 @@ const CARDS = [
         "Use time or distance, not both at once."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“How close can you get without checking?”\nIntroduction\nThis activity practises estimating time or distance without checking a phone or watch continuously.\nWhen to use\n- Good for: Pace awareness and estimation.\n- Best with: A known or measurable route segment.\n- Use when: People rely heavily on devices.\n- Avoid: Routes where time pressure would encourage unsafe movement.\nSteps\n1. Choose either a time target or a distance target.\n2. Participants check the starting point, then put devices away.\n3. Move at a normal sustainable pace.\n4. Participants indicate when they think the target has been reached.\n5. Check the actual result and compare.\nTips\n- Use time or distance, not both at once.\n- Accuracy matters more than speed.\n- Repeat on different terrain; hills, load and fatigue can change judgement.\n- Do not let participants use someone else's watch.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-4",
@@ -3399,7 +3405,9 @@ const CARDS = [
         "Short climbs work well for newer participants."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Climb without spending everything in the first minute.”\nIntroduction\nA climb changes effort quickly. The aim is a pace the crew can manage smoothly instead of starting too hard.\nWhen to use\n- Best with: A suitable hill or stair section.\n- Good for: Effort management under load.\n- Use when: The crew tends to surge and then stop.\n- Avoid: Slippery, crowded or unsuitable climbs.\nSteps\n1. Choose a climb that fits the crew.\n2. Set the goal: steady movement, not maximum speed.\n3. Start conservatively and adjust before gaps grow.\n4. Keep communication possible as effort rises.\n5. Slow down, pause or adapt if the crew needs it.\nTips\n- Short climbs work well for newer participants.\n- Start easy; increase only if appropriate.\n- On stairs, leave enough room for secure footing.\n- A second attempt can aim for smoother pacing, not faster time.\n- Reduce pace, distance or load when needed.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-5",
@@ -3457,7 +3465,9 @@ const CARDS = [
         "Matching pace does not mean the slower person must speed up."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Walk with someone, not just beside them.”\nIntroduction\nTwo people can walk beside each other without really matching pace. This activity makes each pair find a speed that works for both.\nWhen to use\n- Good for: Mixed abilities and unfamiliar participants.\n- Best with: Continuous walking sections.\n- Use when: People naturally split into fixed speed groups.\n- After: A normal warm-up period.\nSteps\n1. Form pairs.\n2. Each pair agrees on a pace both can sustain.\n3. Walk together for several minutes without one person drifting ahead.\n4. Change partners and repeat with the new person.\nTips\n- Matching pace does not mean the slower person must speed up.\n- Use simple communication rather than silent guessing.\n- Do not pair people as “strong” and “weak.”\n- Keep the overall crew connected while pairs work.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-6",
@@ -3515,7 +3525,9 @@ const CARDS = [
         "Let the route drive the change."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Change shape when the route changes.”\nIntroduction\nDifferent surroundings suit different ways of moving. Practise shifting between a normal group, pairs and single file as the route changes.\nWhen to use\n- Best with: Mixed urban routes.\n- Good for: Group coordination while moving.\n- Use when: People block paths or lose contact during transitions.\n- Avoid: Busy areas where training would inconvenience others.\nSteps\n1. Explain three arrangements: normal group, pairs and single file.\n2. Start moving normally.\n3. As the route changes, identify which arrangement fits best.\n4. Change while moving where practical, then keep adapting as conditions change.\nTips\n- Use ordinary language, not formation jargon.\n- Let the route drive the change.\n- Rotate who notices when a change is needed.\n- Other road and path users take priority.\n- For one narrow constraint, use #7 Compress and Expand.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-7",
@@ -3573,7 +3585,9 @@ const CARDS = [
         "The goal is flow, not speed; watch both the front and rear."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Get through the narrow part without losing the group.”\nIntroduction\nKeep the crew connected through one narrow section, then restore normal spacing.\nWhen to use\n- Trigger: A safe narrow section is coming up.\n- Good for: Urban routes, mixed paths and larger groups.\n- Avoid: Crowded areas where practising would obstruct others.\nSteps\n1. Before the narrow section, close unnecessary gaps.\n2. Move through in an appropriate line or compact arrangement.\n3. Those exiting clear the section without disappearing ahead.\n4. Once everyone is clear, return to normal spacing.\nTips\n- The goal is flow, not speed; watch both the front and rear.\n- Let the public pass; do not treat the route as private training space.\n- Use #6 Formation Flow for arrangement changes across a whole route.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-8",
@@ -3631,7 +3645,9 @@ const CARDS = [
         "Keep handovers controlled; do not throw or drop the load."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“The load belongs to the crew, not one person.”\nIntroduction\nA shared load works best when the crew manages it deliberately. Rotate before fatigue or rushed handovers make the task harder.\nWhen to use\n- Best with: A suitable shared load such as a sandbag.\n- Good for: Load rotation, communication and shared physical work.\n- Avoid: Objects unsafe or awkward to transfer.\nSteps\n1. Choose a manageable shared load and route segment.\n2. The first participant begins carrying.\n3. Ask for a change while the load is still controlled.\n4. Hand it over deliberately and continue rotating through the crew.\nTips\n- Turns do not need to be equal; participants may shorten a turn or pass.\n- Change before exhaustion, not after it.\n- Keep handovers controlled; do not throw or drop the load.\n- For progression, set a maximum carrying interval.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-9",
@@ -3689,7 +3705,9 @@ const CARDS = [
         "Equal weight is not automatically the best distribution."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Distribute the work, then keep adjusting.”\nIntroduction\nThe crew shares agreed loads, then adjusts the distribution as terrain, pace or fatigue changes.\nWhen to use\n- Best with: Shared loads, or personal rucks whose owners agree can be redistributed.\n- Good for: Longer sections where workload may change.\n- Leader note: Distribute work; do not rank people.\nSteps\n1. Identify which loads can be redistributed and who is willing to carry them.\n2. Agree an initial distribution.\n3. Move for an agreed section.\n4. Reassess, redistribute where useful and continue.\nTips\n- Equal weight is not automatically the best distribution.\n- Adjust load to the people, route and duration.\n- Speak up before a load becomes a problem.\n- Try one redistribution even if the first plan works.\n- Do not turn the exercise into a judgement of fitness.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-10",
@@ -3747,7 +3765,9 @@ const CARDS = [
         "Set the object down before any handover that cannot be made cleanly while moving."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Some things are easy only after people stop working separately.”\nIntroduction\nA bulky shared object makes people coordinate position, pace and handovers. Keep it manageable; coordination is the challenge.\nWhen to use\n- Best with: A stable, manageable object and clear route where it can be set down.\n- Avoid: Sharp, fragile, unstable, rolling or excessively heavy objects.\nSteps\n1. Choose an object light enough to set down under control.\n2. Agree the destination and how many people will start carrying.\n3. Move at a controlled pace and communicate before changing grip, position or carrier.\n4. Finish without sacrificing control for speed.\nTips\n- Use a bulky, manageable object; if none is suitable, use another card.\n- Use only objects you may move, with hands and feet clear of pinch or crush points.\n- Set the object down before any handover that cannot be made cleanly while moving.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-11",
@@ -3806,7 +3826,9 @@ const CARDS = [
         "Keep calls short and only call features that change movement."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Notice the change before you are already in it.”\nIntroduction\nSurface, width and slope can change how a group moves. Practise noticing changes early enough to adjust before reaching them.\nWhen to use\n- Best with: Routes with natural changes and room to pay attention while moving.\n- Use when: The group reacts late to stairs, slopes or narrow sections.\n- Avoid: Turning every minor feature into a warning.\nSteps\n1. Choose one participant near the front to make terrain calls.\n2. Continue at normal pace.\n3. Call relevant changes briefly: for example stairs, gravel, steep descent or narrow path.\n4. Make the needed movement change, such as pace, spacing or single file.\n5. Rotate the caller after several minutes.\nTips\n- Keep calls short and only call features that change movement.\n- The caller does not control the group; reduce leader prompting in later rounds.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-12",
@@ -3864,7 +3886,9 @@ const CARDS = [
         "Keep questions practical; looking back at major turns can help."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Keep a picture of the route while your feet are busy.”\nIntroduction\nPeople can follow a group without knowing where they are. Keep simple orientation in the background while the crew moves.\nWhen to use\n- Good for: Route familiarity and attention.\n- Best with: Routes with clear landmarks or turns.\n- Avoid: Navigation tasks that distract from safe movement.\nSteps\n1. Choose a route section and ask participants to keep track as they move.\n2. Notice useful landmarks, major turns and general direction.\n3. At a natural pause or easy section, ask one question such as “Which way did we come from?”\n4. Near the end, identify the main route back without turning it into detailed navigation.\nTips\n- Keep questions practical; looking back at major turns can help.\n- Do not turn it into a memory contest.\n- Accuracy matters more than confidence.\n- Repeat on familiar as well as new routes.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-13",
@@ -3923,7 +3947,9 @@ const CARDS = [
         "Look for smoother handovers, fewer stops or less wasted effort."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Do the job once. Then make the method better.”\nIntroduction\nComplete a simple transport task, improve the method, then repeat it. The aim is better organisation, not simply more effort.\nWhen to use\n- Best with: A safe shared object and short route.\n- Good for: Team problem-solving through physical work.\n- Avoid: Tasks where failure could cause meaningful injury.\nSteps\n1. Give the crew a simple task: move a suitable object from here to there.\n2. Allow a brief planning period.\n3. Complete the first attempt.\n4. Take about one minute to identify one or two useful changes.\n5. Repeat with the revised method.\nTips\n- Improvement does not have to mean faster.\n- Look for smoother handovers, fewer stops or less wasted effort.\n- Keep the object and route the same; let participants develop the solution.\n- Stop if “improvement” starts to mean taking more physical risk.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-14",
@@ -3982,7 +4008,9 @@ const CARDS = [
         "Consider the actual crew and carried load."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“The shortest route is not automatically the best route.”\nIntroduction\nChoose between two real route options by considering terrain, distance, effort and the crew.\nWhen to use\n- Best with: Two pre-checked routes to the same destination.\n- Use when: Terrain offers a genuine trade-off.\n- Leader note: Both options must already be acceptable.\nSteps\n1. Present two route options to the same destination.\n2. Give the relevant differences: for example distance, hill, stairs or surface.\n3. Give the crew a short period to choose.\n4. Complete the chosen route.\n5. At the destination, check briefly whether the reasoning matched the movement.\nTips\n- Do not hide critical route information to manufacture difficulty.\n- Consider the actual crew and carried load.\n- The longer route may still be easier.\n- Keep the review short; reuse the card when conditions change the trade-off.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-15",
@@ -4039,7 +4067,9 @@ const CARDS = [
         "This is a controlled increase, not a sprint."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Finish strongly enough that the crew still finishes together.”\nIntroduction\nFinish with the strongest pace the whole crew can sustain together—not a race.\nWhen to use\n- Best with: A clear final route segment.\n- Use when: The group has capacity left for a deliberate increase.\n- Avoid: Sessions where people are already struggling to continue safely.\nSteps\n1. Choose a final segment and set the target: strongest sustainable crew pace, not maximum individual speed.\n2. Increase pace while the crew stays connected and in control.\n3. Anyone can call steady; reduce pace immediately if the increase is not working.\n4. Hold the best sustainable group pace to the finish.\nTips\n- This is a controlled increase, not a sprint.\n- The front should adjust before the rear has to chase.\n- Skip it when the crew has already had enough physical load.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-1",
