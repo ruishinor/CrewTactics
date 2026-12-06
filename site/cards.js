@@ -239,7 +239,9 @@ const CARDS = [
         "Anyone needing more time should say so."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Do not restart while half the crew is still stopped.”\nIntroduction\nAfter a proper stop, make the restart deliberate.\nFinish eating, adjusting gear or packing before people begin drifting away. The habit keeps the group together without needing commands or countdowns.\nWhen to use\n- Trigger: Longer stops or breaks where people unpack or spread out.\n- Best with: Larger groups.\n- Good for: Food, equipment and planned breaks.\n- Not needed: Every short pause.\nSteps\n1. Give a brief warning that the stop is ending.\n2. Let people finish what they are doing.\n3. Check that nobody is still packing or adjusting.\n4. Bring the crew together.\n5. Move off together.\nTips\n- Give people warning rather than suddenly leaving.\n- Anyone needing more time should say so.\n- Keep the restart ordinary, not theatrical.\n- After a long stop, start moving easily.\n- Use normal spoken language.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-5",
@@ -298,7 +300,9 @@ const CARDS = [
         "If someone needs actual recovery or help, deal with that first."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Notice it. Then move on.”\nIntroduction\nAfter a genuinely difficult section, briefly acknowledge that the crew completed it.\nIt gives the crew a moment to notice what they just completed before moving on.\nWhen to use\n- Trigger: A demanding hill, carry, weather section or long push.\n- Best with: Something the crew experienced together.\n- Avoid: Inventing hardship just to create a moment.\n- Frequency: Occasional.\nSteps\n1. Regroup somewhere sensible.\n2. Let everyone arrive and settle.\n3. Briefly acknowledge what was completed.\n4. Check that people are ready.\n5. Continue.\nTips\n- One sentence is enough.\n- Do not rank who struggled most.\n- Skip motivational speeches.\n- Difficulty will feel different to different people.\n- Humour is fine.\n- If someone needs actual recovery or help, deal with that first.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-6",
@@ -357,7 +361,9 @@ const CARDS = [
         "Do not make faster participants repeatedly race ahead and return."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“End as a crew, not as a collection of finish times.”\nIntroduction\nRegroup shortly before the endpoint and complete the final section together.\nPeople may have moved at different speeds or carried different loads. The shared finish creates a clear endpoint without pretending everyone had the same experience.\nWhen to use\n- Best with: Most sessions.\n- Especially useful: When the group has spread out.\n- Before: The agreed endpoint.\n- Avoid: Making someone continue when they should stop or adapt.\nSteps\n1. Choose a practical regroup point near the finish.\n2. Let the crew come back together.\n3. Make any necessary adjustments.\n4. Walk the final section at a shared pace.\n5. Mark clearly when the session is finished.\nTips\n- The final section can be very short.\n- This is not about equal performance.\n- Unloading or adapting is always allowed.\n- Do not make faster participants repeatedly race ahead and return.\n- Keep the finish natural.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-7",
@@ -416,7 +422,9 @@ const CARDS = [
         "Do not turn every answer into a lesson."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What from today is worth remembering?”\nIntroduction\nAt the end, give people the option to name one thing worth carrying forward.\nIt can be practical, funny or ordinary. The purpose is useful recall, not deep reflection.\nWhen to use\n- Best with: Sessions that produced something worth remembering.\n- Good for: New routes, first attempts or changed conditions.\n- After: The physical session is finished.\n- Avoid: Forcing everyone to invent an insight.\nSteps\n1. Gather briefly.\n2. Ask: “One useful thing from today?”\n3. Keep answers to a sentence or two.\n4. Passing is allowed.\n5. Finish when the useful points have been heard.\nTips\n- Concrete answers are better than impressive ones.\n- “That café has a toilet” counts.\n- Do not interrogate answers.\n- Do not turn every answer into a lesson.\n- The leader does not need the final word.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-8",
@@ -475,7 +483,9 @@ const CARDS = [
         "Keep ownership obvious."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Do not leave equipment to somebody else's memory.”\nIntroduction\nMake equipment responsibility part of finishing.\nBorrowed and shared gear should leave with a known person rather than being forgotten or assumed to belong to somebody else.\nWhen to use\n- Best with: Shared or borrowed equipment.\n- Good for: Sandbags, plates, straps, lights, kits and loaner rucks.\n- After: The physical session.\n- Leader note: Equipment responsibility belongs to the crew, not automatically the organiser.\nSteps\n1. Gather equipment being put down or returned.\n2. Return borrowed items.\n3. Confirm who is taking shared gear.\n4. Check the immediate area.\n5. Flag damaged, wet or missing equipment before leaving.\nTips\n- Keep ownership obvious.\n- Label shared gear where useful.\n- Avoid “someone probably has it.”\n- Cleaning and repair can normally happen later.\n- Regular members should gradually do this without prompting.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-9",
@@ -534,7 +544,9 @@ const CARDS = [
         "Nobody should be pressured to handle waste."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“When the crew leaves, it should not leave a mess behind.”\nIntroduction\nBefore leaving a stop or endpoint, check the immediate area.\nTake responsibility for what the crew brought. Where sensible, pick up a little ordinary litter as well.\nWhen to use\n- Best with: Stops, parks, trails and regular meeting points.\n- Good for: Places the crew uses repeatedly.\n- Avoid: Hazardous, sharp or unknown waste.\n- Frequency: Whenever there is something to deal with.\nSteps\n1. Look around before leaving.\n2. Collect the crew's rubbish and belongings.\n3. If sensible, pick up nearby ordinary litter.\n4. Leave hazardous or suspicious material alone.\n5. Dispose of collected waste properly.\nTips\n- Start with the crew's own rubbish and belongings.\n- This does not need to become a clean-up event.\n- Use gloves where appropriate.\n- Nobody should be pressured to handle waste.\n- No photos or praise are required.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-10",
@@ -593,7 +605,9 @@ const CARDS = [
         "Keep it brief."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Notice what matters without turning it into a leaderboard.”\nIntroduction\nSome moments deserve to be noticed because they connect one session to the larger story of the crew.\nThat might be a first ruck, a return, an anniversary or something significant completed together.\nWhen to use\n- Trigger: A genuine first, return, anniversary or shared achievement.\n- Best with: Milestones that actually matter to the person or crew.\n- Avoid: Inventing milestones simply to create recognition.\n- Frequency: Occasional.\nSteps\n1. Identify the milestone.\n2. If it concerns one person, check with them before acknowledging it publicly.\n3. Name what happened plainly.\n4. Give the crew a moment to acknowledge it.\n5. Continue or close normally.\nTips\n- Keep it brief.\n- Do not compare milestones.\n- Speed, distance and load are not the only things worth noticing.\n- A first session can matter.\n- Returning after time away can matter.\n- Let traditions develop naturally.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-11",
