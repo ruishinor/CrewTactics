@@ -11,7 +11,7 @@
 <div id="app" class="shell">
   <header class="topbar">
     <div class="topline">
-      <button id="brandBtn" class="brand brand-button" type="button" aria-label="About CrewTactics"><div class="brand-title"><span class="crew">CREW</span>TACTICS</div><div id="topCount" class="countline">82 of 82 cards</div></button>
+      <button id="brandBtn" class="brand brand-button" type="button" aria-label="About CrewTactics"><span class="brand-title"><span class="crew">CREW</span>TACTICS</span><span id="topCount" class="countline">85 cards</span></button>
       <div class="actions">
         <button id="randomBtn" class="iconbtn" aria-label="Open a random visible card" title="Random card">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/><circle cx="16" cy="8" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8" cy="16" r="1.2" fill="currentColor"/><circle cx="16" cy="16" r="1.2" fill="currentColor"/></svg>
@@ -33,33 +33,31 @@
       <input id="searchInput" class="search" type="search" placeholder="Search cards" autocomplete="off" aria-label="Search cards">
       <button id="clearSearch" class="clear" aria-label="Clear search">×</button>
     </div>
-    <div id="searchMeta" class="searchmeta"></div>
+    <div id="searchMeta" class="searchmeta" hidden></div>
     <div id="catScroller" class="chipscroll"><div id="catChips" class="chips"></div></div>
     <div id="subtypeRow" class="subtype-row"><div id="subtypeChips" class="subchips"></div></div>
-    <div class="statusrow"><span id="resultLabel" aria-live="polite">85 cards</span><span>Tap a card to open</span></div>
+    <div class="statusrow"><span id="resultLabel" aria-live="polite">85 cards</span></div>
   </section>
 
   <main id="deck" class="deck"></main>
   <div id="empty" class="empty">No cards match the current filters.</div>
 </div>
 
-<div id="detailModal" class="modal" role="dialog" aria-modal="true" aria-label="Card detail">
+<div id="detailModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
   <div id="detailInner" class="modal-inner">
-    <div id="imageWrap" class="imagewrap">
-      <img id="detailImg" class="detailimg" alt="">
-      <button class="hotspot hot-prev" id="hotPrev" aria-label="Previous card"></button>
-      <button class="hotspot hot-next" id="hotNext" aria-label="Next card"></button>
-      <button class="hotspot hot-close" id="hotClose" aria-label="Close card"></button>
-      <button class="detailfav" id="detailFav" aria-label="Toggle favorite"></button>
-    </div>
-    <details class="related-panel"><summary id="cardTextLabel">Card text preview (partial)</summary><p style="white-space:pre-line" id="cardTextPreview"></p></details><section id="relatedPanel" class="related-panel" aria-label="Related cards"><h3>Related Cards</h3><div id="relatedLinks" class="related-list"></div></section>
+    <header class="detail-header">
+      <div class="detail-title-row"><h2 id="detailTitle" tabindex="-1"></h2><button id="detailFav" class="favbtn" type="button" aria-label="Toggle favorite"></button><button id="dockClose" class="iconbtn detail-close" type="button" aria-label="Close card">×</button></div>
+      <p id="detailMeta" class="card-meta"></p>
+      <nav class="detail-nav" aria-label="Card navigation">
+        <button id="dockPrev" type="button" aria-label="Previous card">‹</button>
+        <span id="dockLabel" aria-live="polite"></span>
+        <button id="dockNext" type="button" aria-label="Next card">›</button>
+      </nav>
+    </header>
+    <div id="detailContent" class="detail-content"></div>
+    <section id="relatedPanel" class="related-panel" aria-labelledby="relatedTitle"><h3 id="relatedTitle">Related cards</h3><div id="relatedLinks" class="related-list"></div></section>
+    <details id="originalSource" class="original-source"><summary>Original card reference</summary><p id="sourceNote"></p><img id="detailImg" class="detailimg" alt=""></details>
   </div>
-  <nav class="detail-dock" aria-label="Card navigation">
-    <button id="dockPrev" aria-label="Previous card">‹</button>
-    <span id="dockLabel" class="docklabel"></span>
-    <button id="dockNext" aria-label="Next card">›</button>
-    <button id="dockClose" class="dockclose" aria-label="Close card">Close</button>
-  </nav>
 </div>
 
 <div id="settingsSheet" class="sheet" role="dialog" aria-modal="true" aria-label="Settings and help">
@@ -79,10 +77,10 @@
       <ul>
         <li>Tap any card to open the full card. Social prompts are optional.</li>
         <li>Use the star to add or remove a favorite. Favorites stay on this device/browser.</li>
-        <li>Swipe left/right in a card, use the card arrows, or use the bottom controls to navigate.</li>
+        <li>Use the arrows or swipe horizontally to move between cards.</li>
         <li>Category chips filter the deck. Social also has conversation filters. Passing is always allowed.</li>
         <li>Random chooses from the cards currently visible after filters and search.</li>
-        <li>Grid/List changes browsing density without changing card content.</li>
+        <li>Grid shows short descriptions; list is a compact title and metadata view.</li>
       </ul>
     </div>
     <h3>Information</h3>
@@ -117,7 +115,7 @@
     <div class="about-copy">
       <p><strong>CREWTACTICS</strong> is a civilian reference deck for civilian community capability building. It supports crews who train together to become more coordinated, connected, capable and useful to the people around them.</p>
       <p class="about-emphasis">Civilian capability. Shared effort. Practical leadership. Community support. No military or tactical cosplay.</p>
-      <p>The deck works fully offline. Favorites, theme and view preferences are stored only in this browser on this device.</p>
+      <p>A downloaded copy works offline. The hosted version needs a successful initial cache installation. Favorites, theme and view preferences are stored only in this browser on this device.</p>
     </div>
   </section>
 </div>

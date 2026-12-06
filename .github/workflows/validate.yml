@@ -39,6 +39,14 @@ jobs:
           python -m playwright install --with-deps chromium webkit
       - name: Test representative mobile interactions and offline reload
         run: python tests/smoke.py
+      - name: Upload visual review evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-review-${{ github.sha }}
+          path: review-evidence/
+          if-no-files-found: warn
+          retention-days: 7
       - name: Validate physical card layout and render print PDFs
         run: python tests/print_check.py
       - name: Upload static editions for review

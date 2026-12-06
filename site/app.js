@@ -10,7 +10,7 @@ const CFG = {
  movement:{name:"Movement",symbol:"○",color:"#7E3B16"},
  social:{name:"Social",symbol:"◇",color:"#1D4ED8"}
 };
-const starSVG = (fav=false)=>`<svg viewBox="0 0 24 24" fill="${fav?'#fbbf24':'none'}" stroke="${fav?'#fbbf24':'#fff'}" stroke-width="1.9" stroke-linejoin="round"><path d="m12 2.9 2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.2 6.38 20.2l1.07-6.27L2.9 9.5l6.3-.9L12 2.9Z"/></svg>`;
+const starSVG = (fav=false)=>`<svg viewBox="0 0 24 24" fill="${fav?'#fbbf24':'none'}" stroke="currentColor" aria-hidden="true" focusable="false" stroke-width="1.9" stroke-linejoin="round"><path d="m12 2.9 2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.2 6.38 20.2l1.07-6.27L2.9 9.5l6.3-.9L12 2.9Z"/></svg>`;
 const state = {cat:"all",subtype:"all",query:"",view:readPreference("ct:view","grid")==="list"?"list":"grid",active:null};
 let lastFocus=null, detailReturnId=null, settingsFocus=null, aboutFocus=null;
 let favorites = loadFavorites();
@@ -60,14 +60,18 @@ function renderSubtypeChips(){
    .map(([k,n,c])=>`<button class="subchip ${state.subtype===k?'active':''}" aria-pressed="${state.subtype===k}" data-sub="${k}">${n} ${c}</button>`).join("");
  els.subchips.querySelectorAll(".subchip").forEach(b=>b.addEventListener("click",()=>{state.subtype=b.dataset.sub;renderAll();els.subchips.querySelector(`[data-sub="${state.subtype}"]`)?.focus({preventScroll:true})}));
 }
+function metaHTML(c, includeCategory=true){
+ return [includeCategory?c.symbol+" "+c.category+" #"+c.number:"#"+c.number,c.duration,c.subtype?c.subtype.toLowerCase().replace(/^./,s=>s.toUpperCase()):""].filter(Boolean).map(escapeHTML).join(" · ");
+}
 function tileHTML(c){
  const fav=favorites.has(c.id);
- return `<article class="tile" aria-label="${c.category} card ${c.number}: ${escapeHTML(c.title)}" data-id="${c.id}" style="--family:${c.color};--family-dark:${c.dark}">
-   <div class="grid-content">
-     <div class="thumb-preview"><img loading="lazy" decoding="async" src="${c.image}" alt="" aria-hidden="true"><button class="favbtn thumb-fav ${fav?'isfav':''}" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove from':'Add to'} favorites">${starSVG(fav)}</button></div>
-     <div class="tile-footer"><div class="footer-kicker"><span class="footer-num">#${c.number}</span><span>${escapeHTML(c.category)}</span></div><button class="open-card footer-title" type="button">${escapeHTML(c.title)}</button><div class="footer-tags"><span>${c.symbol} ${escapeHTML(c.category)}</span><span>${escapeHTML(c.duration)}</span>${c.subtype?`<span>${escapeHTML(c.subtype)}</span>`:""}</div></div>
+ return `<article class="tile" data-id="${c.id}" style="--family:${c.color}">
+   <div class="tile-main">
+     <h2 class="tile-heading"><button class="open-card" type="button" aria-label="Open ${escapeHTML(c.title)}">${escapeHTML(c.title)}</button></h2>
+     <p class="card-meta">${metaHTML(c,!catOrder.includes(state.cat))}</p>
+     <p class="tile-description">${escapeHTML(c.print?.hook||c.preview||"")}</p>
    </div>
-   <div class="list-content"><div class="tile-top"><div class="num">#${c.number}</div><button class="favbtn ${fav?'isfav':''}" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove from':'Add to'} favorites">${starSVG(fav)}</button></div><div class="meta"><span class="familytag">${c.symbol} ${c.category.toUpperCase()}</span><span class="duration">${escapeHTML(c.duration)}</span></div><div class="title">${escapeHTML(c.title)}</div>${c.subtype?`<div class="subtype">${escapeHTML(c.subtype)}</div>`:""}<div class="preview">${escapeHTML(c.print?.hook||c.preview||"")}</div><button class="open-card openline" type="button">Open card</button></div>
+   <button class="favbtn ${fav?'isfav':''}" type="button" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove':'Add'} ${escapeHTML(c.title)} ${fav?'from':'to'} favorites">${starSVG(fav)}</button>
  </article>`;
 }
 function renderCards(){
@@ -76,8 +80,8 @@ function renderCards(){
  els.deck.innerHTML=list.map(tileHTML).join("");
  els.empty.classList.toggle("show",list.length===0);
  els.resultLabel.textContent=`${list.length} card${list.length===1?'':'s'}`;
- els.topCount.textContent=`${list.length} of ${CARDS.length} cards`;
- els.searchMeta.textContent=state.query?`${list.length} result${list.length===1?'':'s'} found`:"";
+ els.topCount.textContent=`${CARDS.length} cards`;
+ els.searchMeta.hidden=true;
  els.clear.classList.toggle("show",!!state.query); document.getElementById("randomBtn").disabled=!list.length;
  els.deck.querySelectorAll(".tile").forEach(tile=>{
    tile.addEventListener("click",e=>{if(e.target.closest(".favbtn"))return;openDetail(tile.dataset.id)});
@@ -95,13 +99,45 @@ function toggleFavorite(id){
 }
 function escapeHTML(s){return String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}
 function currentList(){return visibleCards()}
+// Present complete digital text when available. Only known historical UI chrome is removed.
+function nativeTranscript(c){
+ const lines=c.transcript.split(/\r?\n/);
+ const first=lines.findIndex(line=>/^[“"‘]/.test(line.trim()));
+ const from=first>=0?first:0;
+ const tail=lines.findIndex((line,i)=>i>from&&/^Related Cards\s*$/i.test(line.trim()));
+ const cleaned=lines.slice(from,tail>=0?tail:undefined).filter(line=>!/^←\s*Swipe to navigate\s*→$/i.test(line.trim()));
+ const sections=[];let current={heading:"",lines:[]};sections.push(current);
+ for(const line of cleaned){
+   const match=line.trim().match(/^(Introduction|When to use|Steps|Tips|Origin)(?::\s*(.*))?$/i);
+   if(match){current={heading:match[1],lines:match[2]?[match[2]]:[]};sections.push(current);}
+   else current.lines.push(line);
+ }
+ return sections.map(s=>{
+   const heading=s.heading?'<h3>'+escapeHTML(s.heading)+'</h3>':'';
+   const body=s.lines.join("\n").trim();
+   if(!body)return heading;
+   // Join source line wraps without deleting text; preserve numbering and bullets.
+   const groups=body.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
+   return heading+groups.map(x=>'<p class="source-text">'+escapeHTML(x)+'</p>').join("");
+ }).join("");
+}
+function renderDetailContent(c){
+ const p=c.print;
+ const source=document.getElementById("originalSource");
+ source.open=false;els.img.removeAttribute("src");
+ document.getElementById("sourceNote").textContent=c.transcript?"Archived artwork; historic navigation and counts are not live controls.":"The native text uses the available preview and print instructions. The original digital wording has not yet been fully transcribed.";
+ document.getElementById("detailContent").innerHTML=c.transcript?nativeTranscript(c):
+   `<p class="card-hook">${escapeHTML(p.hook)}</p><h3>Overview</h3><p>${escapeHTML(c.preview)}</p><h3>When to use</h3><ul>${p.contexts.map(x=>`<li><strong>${escapeHTML(x.label)}:</strong> ${escapeHTML(x.text)}</li>`).join("")}</ul><h3>Steps</h3><ol>${p.steps.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ol><h3>Tips</h3><ul>${p.tips.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ul><p class="source-note">From the print edition. Full original wording is in the reference below.</p>`;
+ if(c.catKey==="social")document.getElementById("detailContent").insertAdjacentHTML("beforeend","<p>Passing is always allowed. Keep names and details private if you prefer.</p>");
+ source.ontoggle=()=>{if(source.open&&state.active===c.id){els.img.src=c.image;els.img.alt=c.title+" — archived source card";}};
+}
 function openDetail(id){
  id=resolveId(id); const c=CARDS.find(x=>x.id===id); if(!c)return;
  if(!els.modal.classList.contains("open")){lastFocus=document.activeElement;detailReturnId=lastFocus?.closest(".tile")?.dataset.id||null;}
- state.active=id; els.img.src=c.image; els.img.alt=`${c.category} card ${c.number}: ${c.title}`;
- document.getElementById("cardTextPreview").textContent=(c.transcript||printInstructions(c)||c.preview||"")+(c.catKey==="social"?"\n\nPassing is always allowed. Keep names and details private if you prefer.":""); document.getElementById("cardTextLabel").textContent=c.transcript?"Card text":c.print?"Card instructions (print edition)":"Card text preview (partial)"; renderRelatedLinks(c);
+ state.active=id; document.getElementById("detailTitle").textContent=c.title; document.getElementById("detailMeta").textContent=metaHTML(c); renderDetailContent(c);
+ renderRelatedLinks(c);
  els.modal.classList.add("open"); els.app.inert=true; document.body.style.overflow="hidden"; updateDetailFavorite(); updateDock();
- setTimeout(()=>document.getElementById("hotClose").focus({preventScroll:true}),0);
+ document.getElementById("detailInner").scrollTop=0; if(!els.modal.contains(document.activeElement)||document.activeElement?.closest("#relatedPanel"))document.getElementById("detailTitle").focus({preventScroll:true});
 }
 function renderRelatedLinks(c){
  const box=document.getElementById("relatedLinks");
@@ -110,7 +146,7 @@ function renderRelatedLinks(c){
  box.innerHTML=rel.map(r=>`<button class="related-link" data-related="${r.id}">#${r.number} ${escapeHTML(r.title)}</button>`).join("");
  box.querySelectorAll(".related-link").forEach(b=>b.addEventListener("click",()=>{openDetail(b.dataset.related);document.getElementById("detailInner").scrollTop=0;}));
 }
-function closeDetail(){els.modal.classList.remove("open");els.img.removeAttribute("src");state.active=null;els.app.inert=false;document.body.style.overflow="";const replacement=[...els.deck.querySelectorAll(".tile")].find(t=>t.dataset.id===detailReturnId)?.querySelector(state.view==="list"?".list-content .open-card":".grid-content .open-card");if(lastFocus&&document.contains(lastFocus))lastFocus.focus({preventScroll:true});else (replacement||els.search).focus({preventScroll:true});lastFocus=null;detailReturnId=null;}
+function closeDetail(){els.modal.classList.remove("open");els.img.removeAttribute("src");state.active=null;els.app.inert=false;document.body.style.overflow="";const replacement=[...els.deck.querySelectorAll(".tile")].find(t=>t.dataset.id===detailReturnId)?.querySelector(".open-card");if(lastFocus&&document.contains(lastFocus))lastFocus.focus({preventScroll:true});else (replacement||els.search).focus({preventScroll:true});lastFocus=null;detailReturnId=null;}
 function navigate(delta){
  const list=currentList(); if(!list.length||!state.active)return;
  let i=list.findIndex(c=>c.id===state.active); if(i<0)i=delta>0?-1:0; i=(i+delta+list.length)%list.length; openDetail(list[i].id);
@@ -120,25 +156,25 @@ function updateDock(){
  const c=CARDS.find(x=>x.id===state.active); if(!c)return;
  const list=currentList(),i=list.findIndex(x=>x.id===c.id);
  els.dockLabel.textContent=`${c.category} #${c.number}${i>=0?` · ${i+1}/${list.length}`:""}`;
- for(const id of ["hotPrev","hotNext","dockPrev","dockNext"])document.getElementById(id).disabled=!list.length;
+ for(const id of ["dockPrev","dockNext"])document.getElementById(id).disabled=!list.length;
 }
 function updateDetailFavorite(){
  if(!state.active)return; const fav=favorites.has(state.active); els.detailFav.innerHTML=starSVG(fav);els.detailFav.classList.toggle("isfav",fav);els.detailFav.setAttribute("aria-pressed",String(fav));els.detailFav.setAttribute("aria-label",fav?"Remove from favorites":"Add to favorites");
 }
-document.getElementById("hotPrev").onclick=()=>navigate(-1);document.getElementById("dockPrev").onclick=()=>navigate(-1);
-document.getElementById("hotNext").onclick=()=>navigate(1);document.getElementById("dockNext").onclick=()=>navigate(1);
-document.getElementById("hotClose").onclick=closeDetail;document.getElementById("dockClose").onclick=closeDetail;
+document.getElementById("dockPrev").onclick=()=>navigate(-1);
+document.getElementById("dockNext").onclick=()=>navigate(1);
+document.getElementById("dockClose").onclick=closeDetail;
 els.detailFav.onclick=()=>toggleFavorite(state.active);
 els.modal.addEventListener("click",e=>{if(e.target===els.modal)closeDetail()});
 let touchX=null,touchY=null;
 els.modal.addEventListener("touchcancel",()=>{touchX=touchY=null;},{passive:true});
-els.modal.addEventListener("touchstart",e=>{if(e.touches.length!==1){touchX=touchY=null;return;}const t=e.changedTouches[0];touchX=t.clientX;touchY=t.clientY},{passive:true});
-els.modal.addEventListener("touchend",e=>{if(touchX===null)return;const t=e.changedTouches[0],dx=t.clientX-touchX,dy=t.clientY-touchY;touchX=touchY=null;if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.25)navigate(dx<0?1:-1)},{passive:true});
-document.addEventListener("keydown",e=>{if(document.getElementById("aboutSheet")?.classList.contains("open")){if(e.key==="Escape")closeAbout();return}if(els.settings.classList.contains("open")){if(e.key==="Escape")closeSettings();return}if(!els.modal.classList.contains("open"))return;if(e.key==="Escape")closeDetail();if(e.key==="ArrowLeft")navigate(-1);if(e.key==="ArrowRight")navigate(1)});
+els.modal.addEventListener("touchstart",e=>{if(e.touches.length!==1||e.target.closest("button,a,summary,#originalSource")){touchX=touchY=null;return;}const t=e.changedTouches[0];touchX=t.clientX;touchY=t.clientY},{passive:true});
+els.modal.addEventListener("touchend",e=>{if(touchX===null)return;const t=e.changedTouches[0],dx=t.clientX-touchX,dy=t.clientY-touchY;touchX=touchY=null;if(!window.getSelection()?.toString()&&Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.5)navigate(dx<0?1:-1)},{passive:true});
+document.addEventListener("keydown",e=>{if(document.getElementById("aboutSheet")?.classList.contains("open")){if(e.key==="Escape")closeAbout();return}if(els.settings.classList.contains("open")){if(e.key==="Escape")closeSettings();return}if(!els.modal.classList.contains("open"))return;if(e.key==="Escape")closeDetail();if(!window.getSelection()?.toString()&&!e.target.closest("#originalSource")){if(e.key==="ArrowLeft"){e.preventDefault();navigate(-1);}if(e.key==="ArrowRight"){e.preventDefault();navigate(1);}}});
 els.search.addEventListener("input",()=>{state.query=els.search.value;renderCards()});els.clear.onclick=()=>{els.search.value="";state.query="";els.search.focus();renderCards()};
 document.getElementById("randomBtn").onclick=()=>{const list=currentList();if(list.length)openDetail(list[Math.floor(Math.random()*list.length)].id)};
 document.getElementById("viewBtn").onclick=()=>{state.view=state.view==="grid"?"list":"grid";writePreference("ct:view",state.view);renderCards();updateViewIcon()};
-function updateViewIcon(){els.viewIcon.innerHTML=state.view==="grid"?'<rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/>':'<rect x="4" y="5" width="16" height="5" rx="1.3"/><rect x="4" y="14" width="16" height="5" rx="1.3"/>'}
+function updateViewIcon(){const btn=document.getElementById("viewBtn");btn.setAttribute("aria-label",state.view==="grid"?"Switch to list view":"Switch to grid view");btn.title=btn.getAttribute("aria-label");els.viewIcon.innerHTML=state.view==="grid"?'<rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/>':'<rect x="4" y="5" width="16" height="5" rx="1.3"/><rect x="4" y="14" width="16" height="5" rx="1.3"/>'}
 function openSettings(){settingsFocus=document.activeElement;els.settings.classList.add("open");els.app.inert=true;document.body.style.overflow="hidden";renderSettingsStats();document.getElementById("settingsClose").focus()}
 function closeSettings(){els.settings.classList.remove("open");els.app.inert=false;document.body.style.overflow="";if(settingsFocus&&document.contains(settingsFocus))settingsFocus.focus({preventScroll:true});settingsFocus=null}
 document.getElementById("settingsBtn").addEventListener("click",openSettings);document.getElementById("settingsClose").addEventListener("click",closeSettings);
@@ -173,7 +209,7 @@ document.addEventListener("keydown",e=>{
  const focusable=[...dialog.querySelectorAll('button:not(:disabled), a[href], input:not(:disabled), summary, [tabindex="0"]')].filter(el=>el.getClientRects().length&&getComputedStyle(el).visibility!=="hidden");
  if(!focusable.length)return;
  const first=focusable[0],last=focusable[focusable.length-1];
- if(e.shiftKey&&(document.activeElement===first||!dialog.contains(document.activeElement))){e.preventDefault();last.focus();}
+ if(e.shiftKey&&(document.activeElement===first||document.activeElement.id==="detailTitle"||!dialog.contains(document.activeElement))){e.preventDefault();last.focus();}
  else if(!e.shiftKey&&(document.activeElement===last||!dialog.contains(document.activeElement))){e.preventDefault();first.focus();}
 });
 if(document.documentElement.dataset.offline==="true"&&"serviceWorker" in navigator&&isSecureContext){
