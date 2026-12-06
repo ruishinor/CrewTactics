@@ -30,7 +30,33 @@
         "number": 13,
         "title": "Something Someone Taught Me"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-05",
+      "hook": "What do you know now that you wish you had understood earlier?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During a steady, conversational stretch"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Think of something you understand now that you did not understand earlier.",
+        "Complete: \"It took me too long to learn that...\"",
+        "Tell the other person how you learned it.",
+        "Ask one follow-up: \"Would you actually have listened if someone told you earlier?\"",
+        "Switch roles."
+      ],
+      "tips": [
+        "Do not turn your lesson into a rule for everyone",
+        "Passing is allowed"
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-6",
@@ -63,7 +89,33 @@
         "number": 13,
         "title": "Something Someone Taught Me"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-06",
+      "hook": "Who changed something in you without necessarily knowing it?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During an easy walking section"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs"
+        }
+      ],
+      "steps": [
+        "Think of one person who left a mark on you.",
+        "Say who they were without telling your whole history.",
+        "Answer: \"What did they do or say that stayed with you?\"",
+        "Ask: \"Do they know it mattered?\"",
+        "Switch roles."
+      ],
+      "tips": [
+        "Do not pressure anyone to identify the person",
+        "Passing is allowed"
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-7",
@@ -91,7 +143,33 @@
         "number": 13,
         "title": "Something Someone Taught Me"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-07",
+      "hook": "What is something from the past that we should keep doing?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During a relaxed conversational stretch"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Groups of two or three"
+        }
+      ],
+      "steps": [
+        "Think of something from the past you believe is worth keeping.",
+        "Complete: \"I think we should keep...\"",
+        "Explain what makes it valuable.",
+        "Ask: \"What would we lose if it disappeared?\"",
+        "Finish with: \"How could we actually keep it alive?\""
+      ],
+      "tips": [
+        "Avoid \"everything was better before\"",
+        "It can be practical, social or personal"
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-8",
@@ -119,7 +197,33 @@
         "number": 14,
         "title": "What Deserves More Time?"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-08",
+      "hook": "What small thing makes more difference to you than people might expect?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "Almost anytime"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or the whole crew"
+        }
+      ],
+      "steps": [
+        "Think of one small thing that matters to you.",
+        "Complete: \"A small thing that makes my life better is...\"",
+        "Explain why.",
+        "The listener asks: \"Why that?\"",
+        "Switch roles."
+      ],
+      "tips": [
+        "Do not search for something profound",
+        "Passing is allowed"
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-10",
@@ -152,7 +256,33 @@
         "number": 13,
         "title": "Something Someone Taught Me"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-10",
+      "hook": "What advice did someone give you that turned out to be right?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During an easy, social section of the ruck"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs"
+        }
+      ],
+      "steps": [
+        "Think of advice you once ignored.",
+        "Tell the other person what you were told.",
+        "Explain what you did instead.",
+        "Ask: \"When did you realise they were right?\"",
+        "Then ask: \"Why didn't you listen at the time?\""
+      ],
+      "tips": [
+        "Avoid turning it into \"I told you so\"",
+        "Funny examples are encouraged"
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   },
   {
     "id": "social-13",
@@ -190,6 +320,32 @@
         "number": 10,
         "title": "The Good Advice I Ignored"
       }
-    ]
+    ],
+    "print": {
+      "id": "SOC-13",
+      "hook": "What is something another person taught you that you still use?",
+      "contexts": [
+        {
+          "label": "USE WHEN",
+          "text": "During a steady conversational section"
+        },
+        {
+          "label": "BEST WITH",
+          "text": "Pairs or groups of three"
+        }
+      ],
+      "steps": [
+        "Think of something another person taught you.",
+        "Say what they taught you.",
+        "Explain how you still use it.",
+        "Ask: \"Why did that lesson stick?\"",
+        "Finish with: \"Have you passed it on?\""
+      ],
+      "tips": [
+        "Do not turn the conversation into showing off expertise",
+        "Practical skills count"
+      ],
+      "source": "CoreDeck 82 PrintMaster v1.0"
+    }
   }
 ]

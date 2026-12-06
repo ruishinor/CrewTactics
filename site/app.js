@@ -24,6 +24,7 @@ const els = {
  aboutCounts:document.getElementById("aboutCounts"), viewIcon:document.getElementById("viewIcon")
 };
 const catOrder=["ritual","leadership","safeguard","movement","social"];
+function printInstructions(c){const p=c.print;if(!p)return "";return [p.hook,...p.contexts.map(x=>`${x.label}: ${x.text}`),"How to use",...p.steps.map((x,i)=>`${i+1}. ${x}`),"Tips",...p.tips].join("\n");}
 function counts(){
  const o={}; catOrder.forEach(k=>o[k]=CARDS.filter(c=>c.catKey===k).length); return o;
 }
@@ -35,7 +36,7 @@ function visibleCards(){
    if(!["all","favorites"].includes(state.cat) && c.catKey!==state.cat) return false;
    if(state.cat==="social" && state.subtype!=="all" && (c.subtype||"").toLowerCase()!==state.subtype) return false;
    if(q){
-     const hay=[c.title,c.category,c.duration,c.durationSource,c.subtype,c.search,c.preview,c.transcript,...Object.keys(CARD_ALIASES).filter(id=>CARD_ALIASES[id]===c.id)].join(" ").toLowerCase();
+     const hay=[c.title,c.category,c.duration,c.durationSource,c.subtype,c.search,c.preview,c.transcript,printInstructions(c),...Object.keys(CARD_ALIASES).filter(id=>CARD_ALIASES[id]===c.id)].join(" ").toLowerCase();
      if(!hay.includes(q)) return false;
    }
    return true;
@@ -66,7 +67,7 @@ function tileHTML(c){
      <div class="thumb-preview"><img loading="lazy" decoding="async" src="${c.image}" alt="" aria-hidden="true"><button class="favbtn thumb-fav ${fav?'isfav':''}" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove from':'Add to'} favorites">${starSVG(fav)}</button></div>
      <div class="tile-footer"><div class="footer-kicker"><span class="footer-num">#${c.number}</span><span>${escapeHTML(c.category)}</span></div><button class="open-card footer-title" type="button">${escapeHTML(c.title)}</button><div class="footer-tags"><span>${c.symbol} ${escapeHTML(c.category)}</span><span>${escapeHTML(c.duration)}</span>${c.subtype?`<span>${escapeHTML(c.subtype)}</span>`:""}</div></div>
    </div>
-   <div class="list-content"><div class="tile-top"><div class="num">#${c.number}</div><button class="favbtn ${fav?'isfav':''}" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove from':'Add to'} favorites">${starSVG(fav)}</button></div><div class="meta"><span class="familytag">${c.symbol} ${c.category.toUpperCase()}</span><span class="duration">${escapeHTML(c.duration)}</span></div><div class="title">${escapeHTML(c.title)}</div>${c.subtype?`<div class="subtype">${escapeHTML(c.subtype)}</div>`:""}<div class="preview">${escapeHTML(c.preview||"")}</div><button class="open-card openline" type="button">Open card</button></div>
+   <div class="list-content"><div class="tile-top"><div class="num">#${c.number}</div><button class="favbtn ${fav?'isfav':''}" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove from':'Add to'} favorites">${starSVG(fav)}</button></div><div class="meta"><span class="familytag">${c.symbol} ${c.category.toUpperCase()}</span><span class="duration">${escapeHTML(c.duration)}</span></div><div class="title">${escapeHTML(c.title)}</div>${c.subtype?`<div class="subtype">${escapeHTML(c.subtype)}</div>`:""}<div class="preview">${escapeHTML(c.print?.hook||c.preview||"")}</div><button class="open-card openline" type="button">Open card</button></div>
  </article>`;
 }
 function renderCards(){
@@ -98,7 +99,7 @@ function openDetail(id){
  id=resolveId(id); const c=CARDS.find(x=>x.id===id); if(!c)return;
  if(!els.modal.classList.contains("open")){lastFocus=document.activeElement;detailReturnId=lastFocus?.closest(".tile")?.dataset.id||null;}
  state.active=id; els.img.src=c.image; els.img.alt=`${c.category} card ${c.number}: ${c.title}`;
- document.getElementById("cardTextPreview").textContent=(c.transcript||c.preview||"")+(c.catKey==="social"?"\n\nPassing is always allowed. Keep names and details private if you prefer.":""); document.getElementById("cardTextLabel").textContent=c.transcript?"Card text":"Card text preview (partial)"; renderRelatedLinks(c);
+ document.getElementById("cardTextPreview").textContent=(c.transcript||printInstructions(c)||c.preview||"")+(c.catKey==="social"?"\n\nPassing is always allowed. Keep names and details private if you prefer.":""); document.getElementById("cardTextLabel").textContent=c.transcript?"Card text":c.print?"Card instructions (print edition)":"Card text preview (partial)"; renderRelatedLinks(c);
  els.modal.classList.add("open"); els.app.inert=true; document.body.style.overflow="hidden"; updateDetailFavorite(); updateDock();
  setTimeout(()=>document.getElementById("hotClose").focus({preventScroll:true}),0);
 }
