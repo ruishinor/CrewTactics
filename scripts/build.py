@@ -37,7 +37,7 @@ def print_editions(cards):
         tips="".join(f'<li>{esc(x)}</li>' for x in p["tips"])
         front.append(f'<article class="paper-card front" data-card="{ident}" style="--color:{color}">{head}<p class="hook">{esc(p["hook"])}</p>{context}<footer>CREWTACTICS</footer></article>')
         back.append(f'<article class="paper-card back" data-card="{ident}" style="--color:{color}">{head}<h3>HOW TO USE</h3><ol>{steps}</ol><h3>TIPS</h3><ul>{tips}</ul><footer>CREWTACTICS</footer></article>')
-    nav='<nav aria-label="Print editions"><a href="print.html">Interleaved</a><a href="print-fronts.html">Fronts</a><a href="print-backs.html">Backs</a><a href="print-reference.html">Full card reference (A4)</a></nav>'
+    nav='<nav aria-label="Print editions"><a href="print.html">Interleaved</a><a href="print-fronts.html">Fronts</a><a href="print-backs.html">Backs</a><a href="print-reference.html">Source artwork reference (A4)</a></nav>'
     for name, pages in (("print.html",[page for pair in zip(front,back) for page in pair]),("print-fronts.html",front),("print-backs.html",back)):
         write(DIST/name,'<!doctype html><html lang="en"><meta charset="utf-8"><title>CrewTactics print cards</title><style>'+css+'</style><body>'+nav+"".join(pages)+'</body></html>')
 

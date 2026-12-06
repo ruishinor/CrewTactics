@@ -28,9 +28,9 @@ try:
             page.locator("#searchInput").fill("")
             page.locator("#randomBtn").click()
             expect(page.locator("#detailModal")).to_be_visible()
-            expect(page.locator("#dockLabel")).to_contain_text("Ritual")
+            expect(page.locator("#detailMeta")).to_contain_text("Ritual")
             page.locator("#dockNext").click()
-            expect(page.locator("#dockLabel")).to_contain_text("Ritual")
+            expect(page.locator("#detailMeta")).to_contain_text("Ritual")
             page.locator("#detailFav").click()
             expect(page.locator("#detailFav")).to_have_attribute("aria-pressed","true")
             page.locator("#dockClose").click()
@@ -43,14 +43,20 @@ try:
             for ident in ("social-15","ritual-11","safeguard-2"):
                 expect(page.locator(f'.tile[data-id="{ident}"]')).to_have_count(1)
             page.locator("#viewBtn").click()
+            expect(page.locator("#viewLabel")).to_have_text("Grid")
             expect(page.locator("body")).to_have_class(__import__("re").compile("listmode"))
             page.locator('[data-cat="social"]').click()
+            expect(page.locator(".tile")).to_have_count(18)
+            expect(page.locator("#subtypeSelect")).to_be_visible()
+            page.locator("#subtypeSelect").select_option("reflection")
+            expect(page.locator(".tile")).to_have_count(10)
+            page.locator("#subtypeSelect").select_option("all")
             expect(page.locator(".tile")).to_have_count(18)
             page.locator("#searchInput").fill("Something Someone Taught Me")
             expect(page.locator(".tile")).to_have_count(1)
             expect(page.locator(".tile")).to_have_attribute("data-id","social-19")
-            page.locator(".tile .list-content .open-card").click()
-            expect(page.locator("#cardTextLabel")).to_have_text("Card text")
+            page.locator(".tile .open-card").click()
+            expect(page.locator("#detailContent")).to_contain_text("What did someone teach you")
             page.keyboard.press("Escape")
             expect(page.locator("#detailModal")).not_to_be_visible()
             page.locator("#searchInput").fill("")
@@ -59,6 +65,104 @@ try:
             expect(page.locator("#settingsSheet")).to_be_visible()
             page.locator("#settingsClose").click()
             expect(page.locator("#settingsBtn")).to_be_focused()
+            # Native card UI: content hierarchy, single controls, reflow and target geometry.
+            for width in (320,390,768,1280):
+                page.set_viewport_size({"width":width,"height":844})
+                for theme in ("dark","light"):
+                    page.evaluate("(theme)=>applyTheme(theme)",theme)
+                    for view in ("grid","list"):
+                        page.evaluate("(view)=>{state.view=view;renderCards();updateViewIcon()}",view)
+                        page.locator('[data-cat="all"]').click()
+                        assert page.locator(".tile img").count()==0
+                        assert page.locator(".tile .open-card").count()==85
+                        assert page.locator(".tile .favbtn").count()==85
+                        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                        assert page.locator(".tile").first.locator(".favbtn").evaluate("(b)=>b.offsetWidth>=44&&b.offsetHeight>=44")
+                        page.locator('.tile[data-id="ritual-1"] .open-card').click()
+                        expect(page.locator("#detailTitle")).to_have_text("Ready in 60")
+                        expect(page.locator("#detailContent")).to_contain_text("Aim for regulars to do this without prompting.")
+                        expect(page.locator("#detailContent ol li")).to_have_count(5)
+                        expect(page.locator("#detailContent h3")).to_have_count(5)
+                        expect(page.locator("#detailImg")).not_to_be_visible()
+                        assert page.locator("#detailModal button[aria-label='Close card']").count()==1
+                        assert page.locator("#detailInner").evaluate("(el)=>el.scrollWidth<=el.clientWidth+1")
+                        page.keyboard.press("Escape")
+                        expect(page.locator('.tile[data-id="ritual-1"] .open-card')).to_be_focused()
+                        evidence=root/"review-evidence"
+                        evidence.mkdir(exist_ok=True)
+                        page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-{view}.png"))
+                        page.locator('.tile[data-id="ritual-1"] .open-card').click()
+                        page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-{view}-detail.png"))
+                        page.keyboard.press("Escape")
+            # All active content must render natively, not just a representative Ritual card.
+            page.evaluate("state.cat='all';state.subtype='all';state.query='';renderAll()")
+            assert page.evaluate("""() => CARDS.every(c=>{
+                openDetail(c.id);
+                const headings=[...document.querySelectorAll('#detailContent h3')].map(x=>x.textContent.toLowerCase());
+                return document.querySelector('#detailTitle').textContent===c.title &&
+                  ['introduction','when to use','steps','tips','origin'].every(x=>headings.includes(x)) &&
+                  document.querySelectorAll('#detailContent ol li').length>0 &&
+                  !document.querySelector('#detailImg').getAttribute('src');
+            })""")
+            page.keyboard.press("Escape")
+            # Contrast: text colors against the nearest opaque ancestor, on both themes.
+            contrast_check = r"""selectors => {
+                const rgb=s=>(s.match(/[\d.]+/g)||[]).map(Number);
+                const lum=a=>a.slice(0,3).map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4)
+                  .reduce((s,x,i)=>s+x*[.2126,.7152,.0722][i],0);
+                return selectors.map(sel=>{
+                  const e=document.querySelector(sel); const fg=rgb(getComputedStyle(e).color);
+                  let p=e,bg;while(p){bg=rgb(getComputedStyle(p).backgroundColor);if(bg.length===3||bg[3]===1)break;p=p.parentElement;}
+                  if(!p)return [sel,0];
+                  const x=lum(fg),y=lum(bg);return [sel,(Math.max(x,y)+.05)/(Math.min(x,y)+.05)];
+                });
+            }"""
+            for width in (320,390,1280):
+                page.set_viewport_size({"width":width,"height":844})
+                for theme in ("dark","light"):
+                    page.evaluate("(theme)=>applyTheme(theme)",theme)
+                    page.evaluate("state.view='grid';renderCards();updateViewIcon()")
+                    for selector,ratio in page.evaluate(contrast_check,[".tile-heading",".tile .card-meta",".tile-description",".chip.active","#resultLabel"]):
+                        assert ratio>=4.5,(selector,theme,ratio)
+                    page.locator('[data-cat="social"]').click()
+                    if width>560:
+                        expect(page.locator("#subtypeSelect")).not_to_be_visible()
+                        page.locator('[data-sub="reflection"]').click()
+                        expect(page.locator(".tile")).to_have_count(10)
+                        page.locator('[data-sub="all"]').click()
+                    page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-social.png"))
+                    page.locator('.tile[data-id="social-22"] .open-card').click()
+                    expect(page.locator("#detailContent")).to_contain_text("No decision about staying is required.")
+                    for selector,ratio in page.evaluate(contrast_check,["#detailTitle","#detailMeta","#detailContent","#dockLabel"]):
+                        assert ratio>=4.5,(selector,theme,ratio)
+                    page.locator("#detailBody").focus()
+                    page.keyboard.press("End")
+                    page.locator("#detailBody").evaluate("(e)=>e.scrollTop=e.scrollHeight")
+                    assert page.locator("#dockClose").evaluate("(e)=>{const r=e.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight;}")
+                    page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-long-detail-bottom.png"))
+                    page.locator("#dockClose").click()
+                    page.locator("#settingsBtn").click()
+                    page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-settings.png"))
+                    page.locator("#aboutBtn").click()
+                    assert page.locator("#aboutSheet .sheet-card").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+                    page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-about.png"))
+                    page.keyboard.press("Escape")
+                    page.locator("#searchInput").fill("no such card")
+                    expect(page.locator("#emptyMessage")).to_be_visible()
+                    page.locator("#resetFilters").click()
+                    expect(page.locator(".tile")).to_have_count(85)
+            # 200% root text size and 320px width: functional reflow, not zoom certification.
+            page.set_viewport_size({"width":320,"height":844})
+            page.evaluate("document.documentElement.style.fontSize='200%'")
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            page.locator('.tile[data-id="leadership-5"] .open-card').click()
+            assert page.locator("#detailInner").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+            assert page.locator("#detailBody").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+            page.screenshot(path=str(evidence/f"{engine.name}-320-200percent-detail.png"))
+            page.keyboard.press("Escape")
+            page.evaluate("document.documentElement.style.fontSize=''")
+            page.set_viewport_size({"width":390,"height":844})
+            page.evaluate("state.view='list';renderCards();updateViewIcon()")
             assert not errors, errors
             # Chromium exercises the service-worker generation with offline reload.
             # WebKit device/service-worker qualification remains separate.
@@ -68,7 +172,9 @@ try:
                 page.reload()
                 expect(page.locator(".tile")).to_have_count(85)
                 page.locator('[data-cat="ritual"]').click()
-                page.locator('.tile[data-id="ritual-11"] .list-content .open-card').click()
+                page.locator('.tile[data-id="ritual-11"] .open-card').click()
+                expect(page.locator("#detailContent")).to_contain_text("Settle first")
+                page.locator("#originalSource summary").click()
                 expect(page.locator("#detailImg")).to_be_visible()
                 page.wait_for_function("document.querySelector('#detailImg').complete && document.querySelector('#detailImg').naturalWidth > 0")
                 context.set_offline(False)

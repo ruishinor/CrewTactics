@@ -56,7 +56,9 @@ const CARDS = [
         "Keep it close to one minute."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Get sorted before the crew has to wait for you.”\nIntroduction\nA one-minute habit before departure.\nEveryone sorts their own pack, clothing, water and essentials before the crew starts moving. Over time, readiness should need less leader prompting.\nWhen to use\n- Best with: Most sessions.\n- Good for: New participants, borrowed gear, colder weather.\n- Before: Departure.\n- Leader note: This is preparation, not an inspection.\nSteps\n1. Tell the crew: “Ready in 60.”\n2. Check load, straps, clothing, shoes, water and essentials.\n3. Fix anything obvious now.\n4. Move to the departure point when ready.\n5. Start once the crew is ready.\nTips\n- Keep it close to one minute.\n- Help newcomers where needed.\n- Do not turn it into a long checklist.\n- If something needs proper attention, take the time.\n- Aim for regulars to do this without prompting.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-2",
@@ -115,7 +117,9 @@ const CARDS = [
         "Give information people can use."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Give people enough information to start well.”\nIntroduction\nGive the crew the minimum useful picture of the session before leaving.\nPeople should know roughly what they are doing without standing through a long briefing.\nWhen to use\n- Best with: Most sessions.\n- Especially useful: New routes, new people or changed plans.\n- Avoid: Turning it into a speech.\n- After: People are mostly ready to leave.\nSteps\n1. Get the crew's attention.\n2. Give the approximate distance or duration.\n3. Explain the broad route or session shape.\n4. Mention important stops, changes or unusual features.\n5. Take any essential questions.\n6. Start together.\nTips\n- Give information people can use.\n- Leave minor details until they matter.\n- Make basic expectations clear for newcomers.\n- Do not explain every turn.\n- Update the crew if the plan changes.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-3",
@@ -174,7 +178,9 @@ const CARDS = [
         "This is not meditation."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Start moving before filling the space.”\nIntroduction\nWalk the opening minutes without unnecessary conversation.\nIt gives people a simple transition from whatever came before the session into walking under load with the crew.\nWhen to use\n- Good for: Busy meeting points, noisy days, longer sessions.\n- Best with: An easy-to-follow opening section.\n- Avoid: Routes needing frequent instructions or traffic communication.\n- Frequency: Regularly if useful, not automatically.\nSteps\n1. Explain the quiet start before leaving.\n2. Start walking normally.\n3. Keep necessary route and safety communication.\n4. Let people settle into pace, load and surroundings.\n5. Return naturally to normal conversation after a few minutes.\nTips\n- This is not meditation.\n- Necessary communication always comes first.\n- Three minutes may be enough.\n- Do not police minor comments.\n- Drop the ritual if the crew consistently dislikes it.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-4",
@@ -233,7 +239,9 @@ const CARDS = [
         "Anyone needing more time should say so."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Do not restart while half the crew is still stopped.”\nIntroduction\nAfter a proper stop, make the restart deliberate.\nFinish eating, adjusting gear or packing before people begin drifting away. The habit keeps the group together without needing commands or countdowns.\nWhen to use\n- Trigger: Longer stops or breaks where people unpack or spread out.\n- Best with: Larger groups.\n- Good for: Food, equipment and planned breaks.\n- Not needed: Every short pause.\nSteps\n1. Give a brief warning that the stop is ending.\n2. Let people finish what they are doing.\n3. Check that nobody is still packing or adjusting.\n4. Bring the crew together.\n5. Move off together.\nTips\n- Give people warning rather than suddenly leaving.\n- Anyone needing more time should say so.\n- Keep the restart ordinary, not theatrical.\n- After a long stop, start moving easily.\n- Use normal spoken language.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-5",
@@ -292,7 +300,9 @@ const CARDS = [
         "If someone needs actual recovery or help, deal with that first."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Notice it. Then move on.”\nIntroduction\nAfter a genuinely difficult section, briefly acknowledge that the crew completed it.\nIt gives the crew a moment to notice what they just completed before moving on.\nWhen to use\n- Trigger: A demanding hill, carry, weather section or long push.\n- Best with: Something the crew experienced together.\n- Avoid: Inventing hardship just to create a moment.\n- Frequency: Occasional.\nSteps\n1. Regroup somewhere sensible.\n2. Let everyone arrive and settle.\n3. Briefly acknowledge what was completed.\n4. Check that people are ready.\n5. Continue.\nTips\n- One sentence is enough.\n- Do not rank who struggled most.\n- Skip motivational speeches.\n- Difficulty will feel different to different people.\n- Humour is fine.\n- If someone needs actual recovery or help, deal with that first.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-6",
@@ -351,7 +361,9 @@ const CARDS = [
         "Do not make faster participants repeatedly race ahead and return."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“End as a crew, not as a collection of finish times.”\nIntroduction\nRegroup shortly before the endpoint and complete the final section together.\nPeople may have moved at different speeds or carried different loads. The shared finish creates a clear endpoint without pretending everyone had the same experience.\nWhen to use\n- Best with: Most sessions.\n- Especially useful: When the group has spread out.\n- Before: The agreed endpoint.\n- Avoid: Making someone continue when they should stop or adapt.\nSteps\n1. Choose a practical regroup point near the finish.\n2. Let the crew come back together.\n3. Make any necessary adjustments.\n4. Walk the final section at a shared pace.\n5. Mark clearly when the session is finished.\nTips\n- The final section can be very short.\n- This is not about equal performance.\n- Unloading or adapting is always allowed.\n- Do not make faster participants repeatedly race ahead and return.\n- Keep the finish natural.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-7",
@@ -410,7 +422,9 @@ const CARDS = [
         "Do not turn every answer into a lesson."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What from today is worth remembering?”\nIntroduction\nAt the end, give people the option to name one thing worth carrying forward.\nIt can be practical, funny or ordinary. The purpose is useful recall, not deep reflection.\nWhen to use\n- Best with: Sessions that produced something worth remembering.\n- Good for: New routes, first attempts or changed conditions.\n- After: The physical session is finished.\n- Avoid: Forcing everyone to invent an insight.\nSteps\n1. Gather briefly.\n2. Ask: “One useful thing from today?”\n3. Keep answers to a sentence or two.\n4. Passing is allowed.\n5. Finish when the useful points have been heard.\nTips\n- Concrete answers are better than impressive ones.\n- “That café has a toilet” counts.\n- Do not interrogate answers.\n- Do not turn every answer into a lesson.\n- The leader does not need the final word.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-8",
@@ -469,7 +483,9 @@ const CARDS = [
         "Keep ownership obvious."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Do not leave equipment to somebody else's memory.”\nIntroduction\nMake equipment responsibility part of finishing.\nBorrowed and shared gear should leave with a known person rather than being forgotten or assumed to belong to somebody else.\nWhen to use\n- Best with: Shared or borrowed equipment.\n- Good for: Sandbags, plates, straps, lights, kits and loaner rucks.\n- After: The physical session.\n- Leader note: Equipment responsibility belongs to the crew, not automatically the organiser.\nSteps\n1. Gather equipment being put down or returned.\n2. Return borrowed items.\n3. Confirm who is taking shared gear.\n4. Check the immediate area.\n5. Flag damaged, wet or missing equipment before leaving.\nTips\n- Keep ownership obvious.\n- Label shared gear where useful.\n- Avoid “someone probably has it.”\n- Cleaning and repair can normally happen later.\n- Regular members should gradually do this without prompting.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-9",
@@ -528,7 +544,9 @@ const CARDS = [
         "Nobody should be pressured to handle waste."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“When the crew leaves, it should not leave a mess behind.”\nIntroduction\nBefore leaving a stop or endpoint, check the immediate area.\nTake responsibility for what the crew brought. Where sensible, pick up a little ordinary litter as well.\nWhen to use\n- Best with: Stops, parks, trails and regular meeting points.\n- Good for: Places the crew uses repeatedly.\n- Avoid: Hazardous, sharp or unknown waste.\n- Frequency: Whenever there is something to deal with.\nSteps\n1. Look around before leaving.\n2. Collect the crew's rubbish and belongings.\n3. If sensible, pick up nearby ordinary litter.\n4. Leave hazardous or suspicious material alone.\n5. Dispose of collected waste properly.\nTips\n- Start with the crew's own rubbish and belongings.\n- This does not need to become a clean-up event.\n- Use gloves where appropriate.\n- Nobody should be pressured to handle waste.\n- No photos or praise are required.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-10",
@@ -587,7 +605,9 @@ const CARDS = [
         "Keep it brief."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Notice what matters without turning it into a leaderboard.”\nIntroduction\nSome moments deserve to be noticed because they connect one session to the larger story of the crew.\nThat might be a first ruck, a return, an anniversary or something significant completed together.\nWhen to use\n- Trigger: A genuine first, return, anniversary or shared achievement.\n- Best with: Milestones that actually matter to the person or crew.\n- Avoid: Inventing milestones simply to create recognition.\n- Frequency: Occasional.\nSteps\n1. Identify the milestone.\n2. If it concerns one person, check with them before acknowledging it publicly.\n3. Name what happened plainly.\n4. Give the crew a moment to acknowledge it.\n5. Continue or close normally.\nTips\n- Keep it brief.\n- Do not compare milestones.\n- Speed, distance and load are not the only things worth noticing.\n- A first session can matter.\n- Returning after time away can matter.\n- Let traditions develop naturally.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-11",
@@ -701,7 +721,9 @@ const CARDS = [
         "Start small: timekeeping, organising a regroup, managing one piece of shared equipment, or coordinating one short task."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Take one real job. Own it.”\nIntroduction\nLeadership does not have to begin with running the whole session. Give one participant responsibility for one real, bounded task. They decide how to handle it, keep track of it, and make sure it gets done or properly handed over. The task should matter, but mistakes should remain easy to correct.\nWhen to use\n- Good for: Newer participants or first leadership opportunities.\n- Best with: Real session tasks rather than invented exercises.\n- Leader note: Give ownership, not constant supervision.\n- Avoid: Tasks where a mistake could create a serious safety problem.\nSteps\n1. Choose one useful task with a clear end point.\n2. Give it to one participant and explain the desired outcome.\n3. Make clear what they can decide themselves.\n4. Let them handle it without unnecessary intervention.\n5. Check the result when the task finishes.\n6. If responsibility continues, hand it over clearly.\nTips\n- Start small: timekeeping, organising a regroup, managing one piece of shared equipment, or coordinating one short task.\n- Do not give detailed instructions and then call it ownership.\n- A participant can ask for help without giving up ownership.\n- As people gain experience, they can offer to take ownership of something that genuinely needs doing.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-2",
@@ -760,7 +782,9 @@ const CARDS = [
         "Leave out background information that does not change what people do."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Give people what they need to act.”\nIntroduction\nA useful brief does not contain everything the speaker knows. It gives the crew enough information to understand what is happening, what they need to do, and anything that matters before they start. This card practises getting there quickly.\nWhen to use\n- Before: A route section, challenge, regroup or change.\n- Good for: Participants who tend to over-explain or assume others already know.\n- Best with: Real instructions.\n- Avoid: Turning the time limit into a speed-speaking contest.\nSteps\n1. Give one participant something real to explain.\n2. Give them a moment to organise their thoughts.\n3. They brief the crew in roughly 30 seconds.\n4. The crew should understand the objective, what happens next and any important constraint.\n5. Clarify anything essential that was missed.\n6. Continue the session.\nTips\n- Clear matters more than fast.\n- Leave out background information that does not change what people do.\n- Names, direction, timing and responsibility often matter more than explanation.\n- If the task is complicated, use the principle rather than worshipping the timer.\n- This can be done casually without announcing it as an exercise.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-3",
@@ -819,7 +843,9 @@ const CARDS = [
         "Ask \"What are we doing?\", not \"Were you listening?\""
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Saying it is not the same as being understood.”\nIntroduction\nInstructions can sound perfectly clear to the person giving them and still produce different interpretations. This card checks the result of the communication rather than the speaker's intention.\nWhen to use\n- After: A brief, change or multi-step instruction.\n- Good for: Tasks where misunderstanding would create confusion.\n- Best with: Short practical instructions.\n- Avoid: Making participants repeat sentences word for word.\nSteps\n1. One participant gives the instruction normally.\n2. Ask another person to explain what they think happens next.\n3. They use their own words.\n4. Compare their understanding with the intended plan.\n5. Fix only the points that matter.\n6. Start the task.\nTips\n- This is a check, not a memory test.\n- Ask “What are we doing?”, not “Were you listening?”\n- Different wording is fine if the meaning is correct.\n- If several people misunderstood the same point, improve the original explanation.\n- Rotate who gives and receives instructions.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-4",
@@ -878,7 +904,9 @@ const CARDS = [
         "This is not a navigation test."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“For the next section, you own what happens next.”\nIntroduction\nOne participant takes responsibility for the next real section of the ruck. They are not expected to become the permanent leader. They simply own a bounded period where they must keep track of direction, progress, communication and the crew.\nWhen to use\n- During: Ordinary movement.\n- Good for: Combining several leadership behaviours naturally.\n- Best with: A straightforward section with manageable consequences.\n- Avoid: Complex road crossings, difficult terrain or situations where the established leader needs direct control.\nSteps\n1. Define where the participant's responsibility begins and ends.\n2. Give them the information they genuinely need.\n3. They coordinate the section.\n4. They communicate route, pace or regroup changes when needed.\n5. The established leader steps in for safety, significant session consequences, or when the task is no longer recoverable by the participant.\n6. At the agreed point, responsibility ends or is handed over.\nTips\n- This is not a navigation test.\n- The participant may ask others for information.\n- Good leadership may include slowing down, regrouping or changing the approach.\n- Avoid correcting every small imperfection.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-5",
@@ -937,7 +965,9 @@ const CARDS = [
         "The delegated tasks should be meaningful."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“One objective. Decide who owns what.”\nIntroduction\nGive one participant an objective that contains several small tasks. Their job is not to do everything. Their job is to decide how the work should be divided, make ownership clear, and keep the pieces connected.\nWhen to use\n- Good for: Delegation and coordination.\n- Best with: Three or more participants.\n- During: A practical crew task or short challenge.\n- Avoid: Creating unnecessary jobs merely to make the exercise complicated.\nSteps\n1. Give one participant a clear objective with two or three parts.\n2. Let them decide what they will handle and what others should own.\n3. They assign the work and confirm that everyone understands.\n4. Start the task.\n5. Halfway through, allow the lead to change responsibilities if the original allocation is not working.\n6. Finish when the objective is complete.\nTips\n- The delegated tasks should be meaningful.\n- Do not require equal work. Use people where they make sense.\n- Good delegation still requires awareness of what is happening.\n- If the lead starts doing everything themselves, let the consequence become visible before coaching.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-6",
@@ -996,7 +1026,9 @@ const CARDS = [
         "Let the pair divide responsibility naturally."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Share responsibility without assuming the other person handled it.”\nIntroduction\nTwo participants jointly own one task. Before starting, they must decide how responsibility will be divided. The exercise exposes a common problem in shared leadership: everyone thinks someone else has something covered.\nWhen to use\n- Good for: Participants ready for more than individual micro-tasks.\n- Best with: Practical tasks containing several parts.\n- Avoid: Roles that need one clear safety decision-maker.\n- Leader note: Observe the coordination between the pair, not just the final result.\nSteps\n1. Give two participants one shared objective.\n2. Give them a short moment to organise themselves.\n3. They state who owns which parts.\n4. Start the task.\n5. They communicate changes between themselves as needed.\n6. Finish when the objective is complete.\nTips\n- Shared leadership should not mean duplicated leadership.\n- Let the pair divide responsibility naturally.\n- They may renegotiate roles during the task.\n- Watch for assumptions rather than demanding constant communication.\n- Keep the objective simple enough that managing the partnership remains the main challenge.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-7",
@@ -1055,7 +1087,9 @@ const CARDS = [
         "Keep traffic and route safety under normal leader oversight."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Keep the whole crew inside the same plan.”\nIntroduction\nA crew can still be physically together while operating on different information. One participant takes responsibility for making sure everyone who needs the plan, change, or instruction actually gets it.\nWhen to use\n- During: Moving sections where information can easily be missed.\n- Good for: Medium or larger crews.\n- Best with: Changes, instructions or decisions that affect the whole group.\n- Avoid: Treating different walking speeds as misconduct.\nSteps\n1. Give one participant responsibility for keeping the crew informed during the section.\n2. Define what information matters.\n3. As the group moves, they notice who may have missed a change or instruction.\n4. They use regrouping, direct communication or another participant to close the gap.\n5. Check that the relevant people now understand.\n6. Continue.\nTips\n- The objective is shared information, not a tight formation.\n- Physical separation is only one way information gaps appear.\n- Do not force someone to maintain an unsuitable pace.\n- The lead can use other participants to help keep people connected.\n- Keep traffic and route safety under normal leader oversight.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-8",
@@ -1114,7 +1148,9 @@ const CARDS = [
         "Avoid reopening minor decisions unless you have information that could materially change them."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Everyone can contribute. Someone still needs to own the decision.”\nIntroduction\nGroups become difficult to coordinate when several people give competing directions at once. For one bounded task, make decision ownership explicit while keeping input open.\nWhen to use\n- Good for: Busy or talkative groups.\n- During: Tasks with several possible approaches.\n- Best with: Situations where participants have useful ideas.\n- Avoid: Using the card to silence disagreement.\nSteps\n1. Name one participant as the decision owner for the task.\n2. Make clear that everyone may still provide relevant information.\n3. The decision owner listens, decides and communicates what the group will do.\n4. Once the decision is clear, move forward with it unless relevant new information appears.\n5. New important information can reopen the decision.\n6. Responsibility ends with the task.\nTips\n- “One voice” means clear ownership, not one person doing all the talking.\n- Useful challenge is allowed.\n- The lead does not need to use every suggestion.\n- Avoid reopening minor decisions unless you have information that could materially change them.\n- Keep the role temporary.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-9",
@@ -1173,7 +1209,9 @@ const CARDS = [
         "Avoid endless information gathering for small decisions."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Good judgement includes knowing when someone else should answer.”\nIntroduction\nLeadership does not mean personally deciding everything. When a small issue appears, the responsible participant chooses between acting with the information available, finding one missing piece of information, or asking someone better placed to decide.\nWhen to use\n- Good for: Judgement and confidence.\n- Best with: Real low-consequence questions.\n- Leader note: Asking for help can be the correct outcome.\n- Avoid: Manufactured dilemmas with hidden “right” answers.\nSteps\n1. Give the participant responsibility for a small decision.\n2. They identify what they currently know.\n3. They choose one action: decide, find out, or ask.\n4. They act on that choice.\n5. Once enough information exists, make the decision.\n6. Continue.\nTips\n- Do not reward speed by itself.\n- Several answers may be reasonable.\n- Avoid endless information gathering for small decisions.\n- Asking a knowledgeable person is different from handing every decision upward.\n- Make consequences appropriate for the participant's experience.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-10",
@@ -1232,7 +1270,9 @@ const CARDS = [
         "There does not need to be one perfect order."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Not everything needs attention at the same time.”\nIntroduction\nSeveral small demands arrive together. One participant has to decide what should happen first, what can wait, and what can be given to someone else.\nWhen to use\n- Good for: Prioritisation.\n- Best with: Two or three simple competing tasks.\n- During: A real activity where multiple needs naturally appear.\n- Avoid: Artificial emergencies or safety-critical overload.\nSteps\n1. Give the participant responsibility for the objective.\n2. Present or identify two or three small demands.\n3. They decide what needs attention first.\n4. They state what will happen now, later, or through someone else.\n5. Start with the first priority.\n6. Reassess if circumstances change.\nTips\n- There does not need to be one perfect order.\n- Delegating something is a valid prioritisation decision.\n- Look for participants who try to do all tasks personally.\n- The lead should be able to explain their order in plain language.\n- More demands do not automatically make the exercise better.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-11",
@@ -1291,7 +1331,9 @@ const CARDS = [
         "Preserve the objective when useful, not the original method."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“The original plan stopped working. Make another one.”\nIntroduction\nReal sessions change. A route closes. A location is occupied. Equipment is unavailable. Timing slips. A planned activity no longer fits. One participant adapts the plan without turning a minor disruption into a crisis.\nWhen to use\n- Trigger: A genuine change during the session.\n- Good for: Flexible leadership.\n- Best with: Problems where several reasonable alternatives exist.\n- Avoid: Inventing dramatic emergency scenarios.\nSteps\n1. State what has changed.\n2. Give one participant responsibility for the adjustment.\n3. They identify what the crew is still trying to achieve.\n4. They choose a workable alternative.\n5. They communicate the new plan clearly.\n6. Continue.\nTips\n- Preserve the objective when useful, not the original method.\n- Simple alternatives are usually better than elaborate ones.\n- Ask others for local knowledge when needed.\n- A Plan B can also mean dropping the activity.\n- Keep established leader control over genuine safety decisions.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-12",
@@ -1350,7 +1392,9 @@ const CARDS = [
         "Smaller does not automatically mean worse."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“If the full plan no longer fits, make it smaller.”\nIntroduction\nSometimes the right adaptation is not a clever replacement. It is doing less. This card practises reducing an objective when available time, people, energy or conditions no longer support the original version.\nWhen to use\n- Trigger: The original objective is becoming unrealistic.\n- Good for: Scope control and proportionate decisions.\n- Best with: Activities that can be shortened or simplified.\n- Avoid: Treating unnecessary persistence as leadership.\nSteps\n1. Identify what constraint has changed.\n2. State the essential outcome.\n3. Remove or simplify anything that is no longer worth the cost.\n4. Tell the crew what is changing.\n5. Run the smaller plan.\n6. Finish cleanly rather than trying to recover every lost element.\nTips\n- Smaller does not automatically mean worse.\n- Protect the useful part of the activity.\n- Do not create avoidable time pressure to save a plan.\n- A participant should be able to explain what they removed and why.\n- This is especially useful when session timing starts slipping.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-13",
@@ -1409,7 +1453,9 @@ const CARDS = [
         "Reset early rather than adding more instructions."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“If the group is confused, stop adding more instructions.”\nIntroduction\nSometimes a task is technically still running but coordination has broken down. People are doing different things, responsibilities are unclear, or instructions are piling on top of previous instructions. The useful leadership move may be to stop briefly and reset.\nWhen to use\n- Trigger: Visible confusion or conflicting action.\n- Good for: Recovering coordination.\n- Best with: Tasks where stopping is safe and easy.\n- Avoid: Waiting until frustration has already escalated.\nSteps\n1. Pause the task.\n2. State the objective again in one sentence.\n3. Identify what is currently unclear.\n4. Clarify responsibilities or the next action.\n5. Check that people understand.\n6. Restart.\nTips\n- Reset early rather than adding more instructions.\n- Do not turn the pause into a lecture.\n- Fix only what caused the problem.\n- If the plan itself is bad, change it rather than merely repeating it.\n- A reset is a normal tool, not an admission of failure.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-14",
@@ -1468,7 +1514,9 @@ const CARDS = [
         "Aim for roughly one minute, not exactly sixty seconds."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Leave the next person with the information they actually need.”\nIntroduction\nResponsibility becomes distributed only if it can move between people without losing important information. This card practises a short, practical handover.\nWhen to use\n- Before: Changing route lead, task owner, timekeeper or another session responsibility.\n- Good for: Regular rotation.\n- Best with: Real roles.\n- Avoid: Turning a simple handover into a formal briefing ceremony.\nSteps\n1. Identify the incoming participant.\n2. The current owner explains what the crew is doing, where things stand, what happens next, and anything unresolved.\n3. The incoming person asks any necessary questions.\n4. Confirm who now owns the responsibility.\n5. Continue.\nTips\n- Aim for roughly one minute, not exactly sixty seconds.\n- Do not retell the whole history.\n- Mention unresolved problems rather than hiding them.\n- The receiver shares responsibility for asking when something is unclear.\n- Use it during ordinary role changes; it does not need a formal start.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-15",
@@ -1527,7 +1575,9 @@ const CARDS = [
         "Facts, observations and useful options usually help more than running commentary."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Help the person leading without trying to become the person leading.”\nIntroduction\nA capable crew needs useful followers as much as capable leaders. Participants practise giving the current lead relevant information, assistance or perspective without flooding them with advice or competing for control.\nWhen to use\n- Good for: Established groups where several people have experience.\n- During: Planning, route choices or team tasks.\n- Best with: Situations where different people know different things.\n- Avoid: Treating silence as good followership.\nSteps\n1. Make responsibility for the task clear.\n2. Other participants notice information that may help the current lead.\n3. Before speaking, they ask whether it changes the decision or helps the task.\n4. Give the information briefly.\n5. Let the responsible person decide what to do with it.\n6. Continue supporting the agreed plan.\nTips\n- Facts, observations and useful options usually help more than running commentary.\n- The lead does not need to accept every suggestion.\n- Do not repeat the same point simply because your suggestion was not chosen.\n- Useful support can also mean taking a task when asked.\n- Use Raise It Clearly when the issue is a concern or contradiction that needs explicit challenge.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-16",
@@ -1586,7 +1636,9 @@ const CARDS = [
         "Separate observation from assumption."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“If something matters, make it easy for the group to understand why.”\nIntroduction\nSupporting the current lead does not mean staying quiet when something important has been missed. This card practises raising a concern clearly without turning every disagreement into a contest for control.\nWhen to use\n- Good for: Constructive challenge.\n- Best with: Real low-stakes problems or observations.\n- Examples: Missing information, unclear ownership, wrong assumption, overlooked constraint.\n- Avoid: Creating arguments for entertainment.\nSteps\n1. Identify the issue.\n2. State what you observed.\n3. Explain briefly why it matters.\n4. Add a practical suggestion if you have one.\n5. Let the responsible person respond or decide.\n6. If new information changes the situation, adapt.\nTips\n- Separate observation from assumption.\n- Keep the message proportionate to the issue.\n- A concern does not need a ready-made solution.\n- If the matter is immediate safety, raise it directly rather than waiting for the exercise format.\n- Challenge the problem, not the person.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-17",
@@ -1645,7 +1697,9 @@ const CARDS = [
         "Silence is not the goal. Appropriate support is."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Do not solve every problem before someone else gets a chance.”\nIntroduction\nExperienced crew members can unintentionally prevent others from developing. For one bounded task, the more experienced participants deliberately make space for someone else to lead. They still contribute when needed. They simply stop automatically taking over.\nWhen to use\n- Good for: Established crews with several confident regulars.\n- Best with: A newer or quieter participant holding a manageable responsibility.\n- Avoid: Withholding genuinely important safety information.\n- Leader note: This card is aimed as much at experienced followers as the person leading.\nSteps\n1. Give one participant ownership of a bounded task.\n2. Tell experienced members that their job is to support rather than take over.\n3. Let the participant make ordinary decisions.\n4. Others provide information when useful.\n5. Step in for safety, significant session consequences, or when the task is no longer recoverable by the participant.\n6. Finish the task under the assigned lead.\nTips\n- Silence is not the goal. Appropriate support is.\n- Small imperfect decisions are part of learning.\n- Do not manufacture failure to “teach a lesson.”\n- Watch for people answering questions that were directed to the current lead.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "leadership-18",
@@ -3168,7 +3222,9 @@ const CARDS = [
         "Shorten the segment for a new crew."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Stay connected without turning every gap into a stop.”\nIntroduction\nGroups often solve poor pacing by letting gaps grow, then waiting. Here, the crew adjusts speed early enough to stay connected while moving.\nWhen to use\n- Trigger: The group keeps stretching out.\n- Best with: Normal or longer sections with mixed walking speeds.\n- Avoid: Sections where people need extra space for safety.\nSteps\n1. Choose a suitable segment and set the goal: stay connected without stopping to regroup.\n2. The front adjusts pace as soon as meaningful gaps appear.\n3. Anyone can call for an easier pace; do not wait for someone to fall well behind.\n4. Finish the segment as one moving group.\nTips\n- The fastest sustainable pace is not automatically the right pace.\n- Shorten the segment for a new crew.\n- Notice the gap before asking the person at the rear to solve it.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-2",
@@ -3227,7 +3283,9 @@ const CARDS = [
         "The pace setter may deliberately slow down or speed up."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Set a pace the crew can actually use.”\nIntroduction\nChoosing a good group pace is a skill. Participants take turns setting a pace the whole crew can sustain.\nWhen to use\n- Good for: Sharing responsibility for group movement.\n- Best with: A steady route where pacing matters.\n- Leader note: This is not a speed competition.\nSteps\n1. Choose a suitable section and turn length.\n2. One participant moves to the front and sets the pace.\n3. They check whether the crew stays connected and adjust when needed.\n4. After a few minutes, another participant takes over.\n5. Continue through several pace setters.\nTips\n- Three to five minutes per turn is usually enough.\n- The pace setter may deliberately slow down or speed up.\n- Look back rather than assume everyone is fine.\n- Judge success by group movement, not individual speed.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-3",
@@ -3286,7 +3344,9 @@ const CARDS = [
         "Use time or distance, not both at once."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“How close can you get without checking?”\nIntroduction\nThis activity practises estimating time or distance without checking a phone or watch continuously.\nWhen to use\n- Good for: Pace awareness and estimation.\n- Best with: A known or measurable route segment.\n- Use when: People rely heavily on devices.\n- Avoid: Routes where time pressure would encourage unsafe movement.\nSteps\n1. Choose either a time target or a distance target.\n2. Participants check the starting point, then put devices away.\n3. Move at a normal sustainable pace.\n4. Participants indicate when they think the target has been reached.\n5. Check the actual result and compare.\nTips\n- Use time or distance, not both at once.\n- Accuracy matters more than speed.\n- Repeat on different terrain; hills, load and fatigue can change judgement.\n- Do not let participants use someone else's watch.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-4",
@@ -3345,7 +3405,9 @@ const CARDS = [
         "Short climbs work well for newer participants."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Climb without spending everything in the first minute.”\nIntroduction\nA climb changes effort quickly. The aim is a pace the crew can manage smoothly instead of starting too hard.\nWhen to use\n- Best with: A suitable hill or stair section.\n- Good for: Effort management under load.\n- Use when: The crew tends to surge and then stop.\n- Avoid: Slippery, crowded or unsuitable climbs.\nSteps\n1. Choose a climb that fits the crew.\n2. Set the goal: steady movement, not maximum speed.\n3. Start conservatively and adjust before gaps grow.\n4. Keep communication possible as effort rises.\n5. Slow down, pause or adapt if the crew needs it.\nTips\n- Short climbs work well for newer participants.\n- Start easy; increase only if appropriate.\n- On stairs, leave enough room for secure footing.\n- A second attempt can aim for smoother pacing, not faster time.\n- Reduce pace, distance or load when needed.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-5",
@@ -3403,7 +3465,9 @@ const CARDS = [
         "Matching pace does not mean the slower person must speed up."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Walk with someone, not just beside them.”\nIntroduction\nTwo people can walk beside each other without really matching pace. This activity makes each pair find a speed that works for both.\nWhen to use\n- Good for: Mixed abilities and unfamiliar participants.\n- Best with: Continuous walking sections.\n- Use when: People naturally split into fixed speed groups.\n- After: A normal warm-up period.\nSteps\n1. Form pairs.\n2. Each pair agrees on a pace both can sustain.\n3. Walk together for several minutes without one person drifting ahead.\n4. Change partners and repeat with the new person.\nTips\n- Matching pace does not mean the slower person must speed up.\n- Use simple communication rather than silent guessing.\n- Do not pair people as “strong” and “weak.”\n- Keep the overall crew connected while pairs work.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-6",
@@ -3461,7 +3525,9 @@ const CARDS = [
         "Let the route drive the change."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Change shape when the route changes.”\nIntroduction\nDifferent surroundings suit different ways of moving. Practise shifting between a normal group, pairs and single file as the route changes.\nWhen to use\n- Best with: Mixed urban routes.\n- Good for: Group coordination while moving.\n- Use when: People block paths or lose contact during transitions.\n- Avoid: Busy areas where training would inconvenience others.\nSteps\n1. Explain three arrangements: normal group, pairs and single file.\n2. Start moving normally.\n3. As the route changes, identify which arrangement fits best.\n4. Change while moving where practical, then keep adapting as conditions change.\nTips\n- Use ordinary language, not formation jargon.\n- Let the route drive the change.\n- Rotate who notices when a change is needed.\n- Other road and path users take priority.\n- For one narrow constraint, use #7 Compress and Expand.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-7",
@@ -3519,7 +3585,9 @@ const CARDS = [
         "The goal is flow, not speed; watch both the front and rear."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Get through the narrow part without losing the group.”\nIntroduction\nKeep the crew connected through one narrow section, then restore normal spacing.\nWhen to use\n- Trigger: A safe narrow section is coming up.\n- Good for: Urban routes, mixed paths and larger groups.\n- Avoid: Crowded areas where practising would obstruct others.\nSteps\n1. Before the narrow section, close unnecessary gaps.\n2. Move through in an appropriate line or compact arrangement.\n3. Those exiting clear the section without disappearing ahead.\n4. Once everyone is clear, return to normal spacing.\nTips\n- The goal is flow, not speed; watch both the front and rear.\n- Let the public pass; do not treat the route as private training space.\n- Use #6 Formation Flow for arrangement changes across a whole route.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-8",
@@ -3577,7 +3645,9 @@ const CARDS = [
         "Keep handovers controlled; do not throw or drop the load."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“The load belongs to the crew, not one person.”\nIntroduction\nA shared load works best when the crew manages it deliberately. Rotate before fatigue or rushed handovers make the task harder.\nWhen to use\n- Best with: A suitable shared load such as a sandbag.\n- Good for: Load rotation, communication and shared physical work.\n- Avoid: Objects unsafe or awkward to transfer.\nSteps\n1. Choose a manageable shared load and route segment.\n2. The first participant begins carrying.\n3. Ask for a change while the load is still controlled.\n4. Hand it over deliberately and continue rotating through the crew.\nTips\n- Turns do not need to be equal; participants may shorten a turn or pass.\n- Change before exhaustion, not after it.\n- Keep handovers controlled; do not throw or drop the load.\n- For progression, set a maximum carrying interval.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-9",
@@ -3635,7 +3705,9 @@ const CARDS = [
         "Equal weight is not automatically the best distribution."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Distribute the work, then keep adjusting.”\nIntroduction\nThe crew shares agreed loads, then adjusts the distribution as terrain, pace or fatigue changes.\nWhen to use\n- Best with: Shared loads, or personal rucks whose owners agree can be redistributed.\n- Good for: Longer sections where workload may change.\n- Leader note: Distribute work; do not rank people.\nSteps\n1. Identify which loads can be redistributed and who is willing to carry them.\n2. Agree an initial distribution.\n3. Move for an agreed section.\n4. Reassess, redistribute where useful and continue.\nTips\n- Equal weight is not automatically the best distribution.\n- Adjust load to the people, route and duration.\n- Speak up before a load becomes a problem.\n- Try one redistribution even if the first plan works.\n- Do not turn the exercise into a judgement of fitness.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-10",
@@ -3693,7 +3765,9 @@ const CARDS = [
         "Set the object down before any handover that cannot be made cleanly while moving."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Some things are easy only after people stop working separately.”\nIntroduction\nA bulky shared object makes people coordinate position, pace and handovers. Keep it manageable; coordination is the challenge.\nWhen to use\n- Best with: A stable, manageable object and clear route where it can be set down.\n- Avoid: Sharp, fragile, unstable, rolling or excessively heavy objects.\nSteps\n1. Choose an object light enough to set down under control.\n2. Agree the destination and how many people will start carrying.\n3. Move at a controlled pace and communicate before changing grip, position or carrier.\n4. Finish without sacrificing control for speed.\nTips\n- Use a bulky, manageable object; if none is suitable, use another card.\n- Use only objects you may move, with hands and feet clear of pinch or crush points.\n- Set the object down before any handover that cannot be made cleanly while moving.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-11",
@@ -3752,7 +3826,9 @@ const CARDS = [
         "Keep calls short and only call features that change movement."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Notice the change before you are already in it.”\nIntroduction\nSurface, width and slope can change how a group moves. Practise noticing changes early enough to adjust before reaching them.\nWhen to use\n- Best with: Routes with natural changes and room to pay attention while moving.\n- Use when: The group reacts late to stairs, slopes or narrow sections.\n- Avoid: Turning every minor feature into a warning.\nSteps\n1. Choose one participant near the front to make terrain calls.\n2. Continue at normal pace.\n3. Call relevant changes briefly: for example stairs, gravel, steep descent or narrow path.\n4. Make the needed movement change, such as pace, spacing or single file.\n5. Rotate the caller after several minutes.\nTips\n- Keep calls short and only call features that change movement.\n- The caller does not control the group; reduce leader prompting in later rounds.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-12",
@@ -3810,7 +3886,9 @@ const CARDS = [
         "Keep questions practical; looking back at major turns can help."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Keep a picture of the route while your feet are busy.”\nIntroduction\nPeople can follow a group without knowing where they are. Keep simple orientation in the background while the crew moves.\nWhen to use\n- Good for: Route familiarity and attention.\n- Best with: Routes with clear landmarks or turns.\n- Avoid: Navigation tasks that distract from safe movement.\nSteps\n1. Choose a route section and ask participants to keep track as they move.\n2. Notice useful landmarks, major turns and general direction.\n3. At a natural pause or easy section, ask one question such as “Which way did we come from?”\n4. Near the end, identify the main route back without turning it into detailed navigation.\nTips\n- Keep questions practical; looking back at major turns can help.\n- Do not turn it into a memory contest.\n- Accuracy matters more than confidence.\n- Repeat on familiar as well as new routes.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-13",
@@ -3869,7 +3947,9 @@ const CARDS = [
         "Look for smoother handovers, fewer stops or less wasted effort."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Do the job once. Then make the method better.”\nIntroduction\nComplete a simple transport task, improve the method, then repeat it. The aim is better organisation, not simply more effort.\nWhen to use\n- Best with: A safe shared object and short route.\n- Good for: Team problem-solving through physical work.\n- Avoid: Tasks where failure could cause meaningful injury.\nSteps\n1. Give the crew a simple task: move a suitable object from here to there.\n2. Allow a brief planning period.\n3. Complete the first attempt.\n4. Take about one minute to identify one or two useful changes.\n5. Repeat with the revised method.\nTips\n- Improvement does not have to mean faster.\n- Look for smoother handovers, fewer stops or less wasted effort.\n- Keep the object and route the same; let participants develop the solution.\n- Stop if “improvement” starts to mean taking more physical risk.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-14",
@@ -3928,7 +4008,9 @@ const CARDS = [
         "Consider the actual crew and carried load."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“The shortest route is not automatically the best route.”\nIntroduction\nChoose between two real route options by considering terrain, distance, effort and the crew.\nWhen to use\n- Best with: Two pre-checked routes to the same destination.\n- Use when: Terrain offers a genuine trade-off.\n- Leader note: Both options must already be acceptable.\nSteps\n1. Present two route options to the same destination.\n2. Give the relevant differences: for example distance, hill, stairs or surface.\n3. Give the crew a short period to choose.\n4. Complete the chosen route.\n5. At the destination, check briefly whether the reasoning matched the movement.\nTips\n- Do not hide critical route information to manufacture difficulty.\n- Consider the actual crew and carried load.\n- The longer route may still be easier.\n- Keep the review short; reuse the card when conditions change the trade-off.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "movement-15",
@@ -3985,7 +4067,9 @@ const CARDS = [
         "This is a controlled increase, not a sprint."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Finish strongly enough that the crew still finishes together.”\nIntroduction\nFinish with the strongest pace the whole crew can sustain together—not a race.\nWhen to use\n- Best with: A clear final route segment.\n- Use when: The group has capacity left for a deliberate increase.\n- Avoid: Sessions where people are already struggling to continue safely.\nSteps\n1. Choose a final segment and set the target: strongest sustainable crew pace, not maximum individual speed.\n2. Increase pace while the crew stays connected and in control.\n3. Anyone can call steady; reduce pace immediately if the increase is not working.\n4. Hold the best sustainable group pace to the finish.\nTips\n- This is a controlled increase, not a sprint.\n- The front should adjust before the rear has to chase.\n- Skip it when the crew has already had enough physical load.\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-1",
@@ -4035,7 +4119,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“The longer you hold something, the heavier it feels.”\nIntroduction\nA cup of water may feel light at first. Hold it for long enough and it starts to hurt. Stress can work the same way. This card helps people notice what they are carrying and choose a next step.\nWhen to use\n- Trigger: When the group feels tense, distracted, or stuck on the same problem\n- Best with: The full crew or pairs\n- Avoid: When urgent action is needed or someone is in acute distress\nSteps\n1. Hold up a cup or bottle of water and ask: “How heavy is this?”\n2. Make the point: the weight stays the same, but it feels heavier the longer you hold it.\n3. Ask each person to think privately of one thing they have been carrying for too long.\n4. Choose one response: Act, Ask, Schedule, or Rest.\n5. Close with: Putting the glass down does not remove the problem. It means choosing when and how to carry it.\nTips\n- Nobody has to say what they chose\n- Do not turn it into therapy\n- Keep it practical and brief\n- Setting something down is a pause, not denial\nOrigin\nGlass of water stress parable",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-2",
@@ -4084,7 +4170,9 @@ const CARDS = [
         "Share the message, not your whole life story"
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What would you go back and tell yourself?”\nIntroduction\nThink of an earlier version of yourself. Not to judge them or rewrite the past. Just to ask: what do you know now that would have helped then?\nWhen to use\n- Trigger: During a steady, conversational stretch\n- Best with: Pairs or groups of three\n- Avoid: When rushed or right after conflict\nSteps\n1. Pick a point in your life: a hard period, a big decision, or simply yourself five or ten years ago.\n2. Answer the question: What would you go back and tell that version of yourself?\n3. Each person gets up to 5 minutes. The listener does not interrupt or try to fix.\n4. Ask one follow-up: Why that message?\n5. Close with: Is any part of that message still useful to you now?\nTips\n- Share the message, not your whole life story\n- Passing is allowed\n- The answer can be simple\n- Personal stories stay in the group\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-3",
@@ -4139,7 +4227,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Changing your mind is not the same as losing.”\nIntroduction\nThis card is not about winning an argument. It is about noticing how people learn, update and grow.\nWhen to use\n- Trigger: During a steady, conversational stretch\n- Best with: Pairs or groups of three\n- Avoid: When it becomes a debate or right after conflict\nSteps\n1. Think of something you genuinely changed your mind about.\n2. Start with: “I used to think...”\n3. Then answer: What challenged it?\n4. Continue with: “Now I think...”\n5. Close with: What might still change your mind again?\nTips\n- Focus on your own change, not what others should believe\n- Listen to understand, not to cross-examine\n- A small change is enough\n- “I am still unsure” is a valid answer\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-4",
@@ -4194,7 +4284,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What lasts—and why?”\nIntroduction\nSome things last because people care for them, repair them, return to them, or allow them to change. This card asks what has endured and what keeps it alive.\nWhen to use\n- Trigger: During a steady, quieter stretch\n- Best with: Pairs or groups of three\n- Avoid: When rushed; the story behind the answer matters\nSteps\n1. Think of one thing that has endured in your life.\n2. Name it: a friendship, place, habit, lesson, object, or tradition.\n3. Ask: Why did this last when other things did not?\n4. Ask: What did it take to keep it alive?\n5. Close with: What do you want to help endure?\nTips\n- Old does not automatically mean valuable\n- Not everything that endures should continue\n- Ordinary examples are often the strongest\n- Ask what kept it alive, not just what it is\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-9",
@@ -4249,7 +4341,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What is something you were simply wrong about?”\nIntroduction\nEveryone gets things wrong. Sometimes we lacked information. Sometimes we made an assumption. Sometimes experience showed us something different. Being able to say “I was wrong” should be ordinary.\nWhen to use\n- Trigger: During a relaxed conversational stretch\n- Best with: Pairs or groups of three\n- Avoid: Immediately after an argument\nSteps\n1. Think of something you once got wrong.\n2. Complete: “I used to think...”\n3. Then: “I was wrong because...”\n4. Ask: “How did you find out?”\n5. Finish with what you think now.\nTips\n- Start light if you want\n- Nobody has to confess anything serious\n- Do not debate another person's answer\n- Do not use old views against someone later\n- Being uncertain now is allowed\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-11",
@@ -4309,7 +4403,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What would you genuinely like to become a little better at?”\nIntroduction\nThis is not about your biggest weakness. Think smaller. Cooking. Listening. Remembering names. Fixing things. Asking for help. Running downhill. Saying no. Being on time. Something where being a little better would be useful.\nWhen to use\n- Trigger: During a steady section of the ruck\n- Best with: Pairs\n- Avoid: Turning it into performance reviews\nSteps\n1. Choose one thing you would like to improve.\n2. Complete: “I'd like to get better at...”\n3. Explain why that matters to you.\n4. Ask: “What would being a little better actually look like?”\n5. Name one small way you could practise it.\nTips\n- Keep the improvement realistic\n- No need for measurable goals\n- Do not diagnose each other's weaknesses\n- Offer advice only if asked\n- Something fun counts\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-12",
@@ -4368,7 +4464,9 @@ const CARDS = [
         "It does not need to be beautiful"
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What place do you still think about?”\nIntroduction\nSome places stay with us long after we leave them. It might be a mountain, another country or a childhood home. It might also be a kitchen, bus stop, workshop, campsite or ordinary street. The place matters because something about being there stayed with you.\nWhen to use\n- Trigger: When the route gives you time to look around\n- Best with: Pairs\n- Especially good: While moving through changing surroundings\nSteps\n1. Think of a place you still remember clearly.\n2. Describe it to the other person.\n3. Answer: “What makes that place stay with you?”\n4. Ask: “If you went back now, what do you think would feel different?”\n5. Switch roles.\nTips\n- It does not need to be beautiful\n- Ordinary places count\n- Describe what you remember seeing, hearing or doing\n- The story matters more than the location\n- Passing is allowed\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-14",
@@ -4433,7 +4531,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What in your life would you give more time to?”\nIntroduction\nTime gets spent whether we choose carefully or not. Sometimes the things that matter most are not the things receiving most of it. This is not a productivity exercise. It is simply a chance to notice the difference.\nWhen to use\n- Trigger: During a calm part of the ruck\n- Best with: Pairs\n- Avoid: Turning it into goal-setting or time-management coaching\nSteps\n1. Think of something you would genuinely like to give more time to.\n2. Complete: “I'd like to make more time for...”\n3. Explain why.\n4. Ask: “What keeps getting the time instead?”\n5. Stop there unless the person wants to explore it further.\nTips\n- No action plan is required\n- Rest and doing nothing are valid answers\n- Do not judge how another person spends their time\n- Avoid unsolicited solutions\n- Sometimes noticing is enough\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-15",
@@ -4813,7 +4913,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What have you done recently that deserves a little credit?”\nIntroduction\nWe are often quick to move from one thing to the next. Finished something? On to the next task. Got through a difficult week? Monday comes anyway. Improved at something? Now we notice what we still cannot do. This card creates a few minutes to acknowledge something that went well. It does not have to be a major achievement.\nWhen to use\n- Trigger: Near the end of a ruck, month or difficult period\n- Best with: Any group size\n- Good for: Raising the energy without forced positivity\n- Important: Small wins count\nSteps\n1. Think back over the last few weeks.\n2. Pick one thing you are glad you did, finished, handled or improved.\n3. Complete the sentence: “One thing I will give myself some credit for is...”\n4. Briefly explain why it mattered.\n5. The others respond simply: “Nice.” “Well done.” “Good work.”\n6. No analysis required.\nTips\n- Do not minimise your answer after sharing it\n- Do not compare achievements\n- Getting through something can count\n- Starting can count\n- Stopping something that was not working can count\n- Let acknowledgment be enough\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-21",
@@ -4868,7 +4970,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What turned out better than you expected?”\nIntroduction\nNot every surprise is bad. A place you expected to dislike. A person you misjudged. Something you were nervous about. A trip, job, meal, hobby or random decision that turned out surprisingly well. This card is about the pleasant occasions when reality beat the forecast.\nWhen to use\n- Trigger: When you want an easy, positive conversation\n- Best with: Pairs, threes or the whole crew\n- Good for: New participants\n- Avoid: Requiring a major life story\nSteps\n1. Think of something you did not expect much from.\n2. Complete: “I did not expect much from..., but...”\n3. Explain what surprised you.\n4. The listener asks: “What changed your first impression?”\n5. Switch.\nTips\n- Food, places and hobbies are excellent answers\n- People can be answers too, but speak respectfully\n- Recent examples are fine\n- Let this one stay light if that is where it goes\n- No deeper meaning is required\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-22",
@@ -4923,7 +5027,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What would make this place feel a little more like home?”\nIntroduction\nNot everyone knows where they are going to live five years from now. People move for work, study, relationships, opportunity or simply because life took them somewhere. You can like a city and still wonder whether you belong there. This card is not about deciding whether to stay or leave. It asks a smaller and more useful question: while you are here, what would make the place feel more like yours?\nWhen to use\n- Trigger: Particularly useful in cities with newcomers, expats or people who have moved from elsewhere\n- Best with: Pairs or groups of three\n- Good for: Both long-term locals and recent arrivals\n- Leader note: Home here means a sense of familiarity or belonging, not necessarily your permanent home\nSteps\n1. Think about the place where you live now.\n2. Name one thing you already like about living there.\n3. Ask: “What would make this place feel a little more like home?”\n4. It might be: knowing more people; finding favourite places; learning the language; joining something regularly; understanding the city better; having people over; spending more time outdoors; finding a community.\n5. Finish with: “Is there one small thing you could try?” No decision about staying is required.\nTips\n- Do not pressure anyone to love where they live\n- Leaving can be a valid future choice\n- Avoid turning this into immigration or relocation advice\n- Locals can answer too: places can stop feeling like ours\n- Focus on what creates belonging, not what someone should do\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   },
   {
     "id": "social-23",
@@ -5034,7 +5140,9 @@ const CARDS = [
         "Passing is allowed. Keep personal details private if you prefer."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“What are you genuinely looking forward to?”\nIntroduction\nConversation often gravitates toward what needs fixing. Deadlines. Problems. Things we should have done. This one deliberately looks the other way. What is somewhere ahead of you that you are pleased is coming? It can be tomorrow or next year. Big or very small.\nWhen to use\n- Trigger: When the crew needs an easy lift\n- Best with: Any group size\n- Good for: Starting or finishing a ruck\n- Avoid: Assuming everyone has a major plan or milestone\nSteps\n1. Think of one thing you are looking forward to.\n2. Complete: “Something ahead that I'm looking forward to is...”\n3. Tell the others why.\n4. Ask: “What part of it are you looking forward to most?”\n5. Switch. If someone cannot think of anything big, narrow it down: “What are you looking forward to this week?”\nTips\n- A meal counts\n- A quiet Sunday counts\n- Seeing someone counts\n- Finishing something counts\n- Do not rank answers by importance\n- Anticipation itself is the point\nOrigin\nCrewTactics",
+    "transcriptSource": "OCR-assisted transcription of archived original WebP; source line wraps and punctuation normalized, known extraction errors corrected. Independent line-by-line verification outstanding."
   }
 ];
 const CARD_ALIASES = {

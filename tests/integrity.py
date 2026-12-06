@@ -20,6 +20,9 @@ by_id = {c["id"]:c for c in cards}
 for c in cards:
     assert c["id"] == f"{c['catKey']}-{c['number']}"
     assert c["title"] and c["duration"] and c["preview"]
+    assert c.get("transcript"), c["id"]
+    for heading in ("Introduction", "When to use", "Steps", "Tips", "Origin"):
+        assert re.search(r"^"+heading+r"(?::.*)?$", c["transcript"], re.M|re.I), (c["id"], heading)
     refs = [r["id"] for r in c["related"]]
     assert len(refs) == len(set(refs)) and c["id"] not in refs
     assert all(r["id"] in ids and by_id[r["id"]]["title"] == r["title"] and by_id[r["id"]]["number"] == r["number"] for r in c["related"])
@@ -56,4 +59,4 @@ for c in cards:
 assert any("informing the rest of the group" in x for x in by_id["safeguard-7"]["print"]["tips"])
 assert any("does not make the next section safer" in x for x in by_id["safeguard-12"]["print"]["tips"])
 assert any("guide them to the group" in x for x in by_id["safeguard-16"]["print"]["tips"])
-print("PASS: 85 active IDs, print instructions, original artwork, archives, aliases, references, generated SVGs")
+print("PASS: 85 active IDs and native content sections, print instructions, original artwork, archives, aliases, references, generated SVGs")
