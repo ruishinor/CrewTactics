@@ -118,3 +118,8 @@ button:disabled{opacity:.5;cursor:default}
 @media(max-width:560px){.shell{padding-inline:12px}.topline{gap:4px}.actions{gap:0}.deck{grid-template-columns:1fr;gap:8px}.modal{padding:6px}.modal-inner{padding:12px}.sheet{padding:8px}.sheet-card{max-height:calc(100dvh - 16px)}}
 @media(max-width:350px){.topline .brand{flex-basis:100%}.actions{margin-left:auto}.detail-title-row h2{font-size:1.25rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Keep category choices visible without repeating totals at narrow widths. */
+.topline h1{margin:0}.chip .chip-count{opacity:.8}.chip{font-weight:550}.tile-heading{font-weight:600}
+@media(max-width:560px){.chip-count{display:none}.chip{font-size:.85rem;padding-inline:9px}.chip.active{padding-inline:8px}.topline .brand{flex-basis:auto}.brand-title{font-size:1.35rem}}
+@media(max-width:350px){.topline .brand{flex-basis:100%}}

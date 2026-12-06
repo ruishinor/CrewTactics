@@ -15,7 +15,7 @@ const state = {cat:"all",subtype:"all",query:"",view:readPreference("ct:view","g
 let lastFocus=null, detailReturnId=null, settingsFocus=null, aboutFocus=null;
 let favorites = loadFavorites();
 const els = {
- app:document.getElementById("app"), deck:document.getElementById("deck"), topCount:document.getElementById("topCount"),
+ app:document.getElementById("app"), deck:document.getElementById("deck"),
  resultLabel:document.getElementById("resultLabel"), search:document.getElementById("searchInput"),
  clear:document.getElementById("clearSearch"), searchMeta:document.getElementById("searchMeta"), empty:document.getElementById("empty"),
  chips:document.getElementById("catChips"), subrow:document.getElementById("subtypeRow"), subchips:document.getElementById("subtypeChips"),
@@ -45,7 +45,7 @@ function visibleCards(){
 function renderCategoryChips(){
  const favCount=favorites.size;
  const specs=[["all","All",CARDS.length,""],...catOrder.map(k=>[k,CFG[k].name,fixedCounts[k],CFG[k].symbol]),["favorites","Favorites",favCount,"★"]];
- els.chips.innerHTML=specs.map(([k,n,count,sym])=>`<button class="chip ${state.cat===k?'active':''}" aria-pressed="${state.cat===k}" data-cat="${k}">${sym?`<span class="sym">${sym}</span>`:""}${n} (${count})</button>`).join("");
+ els.chips.innerHTML=specs.map(([k,n,count,sym])=>`<button class="chip ${state.cat===k?'active':''}" aria-pressed="${state.cat===k}" data-cat="${k}">${sym?`<span class="sym">${sym}</span>`:""}${n}<span class="chip-count"> (${count})</span></button>`).join("");
  els.chips.querySelectorAll(".chip").forEach(btn=>btn.addEventListener("click",()=>{
    state.cat=btn.dataset.cat; state.subtype="all"; renderAll();
    requestAnimationFrame(()=>{const replacement=document.querySelector(`.chip[data-cat="${state.cat}"]`);replacement?.focus({preventScroll:true});replacement?.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth",inline:"center",block:"nearest"})});
@@ -61,14 +61,14 @@ function renderSubtypeChips(){
  els.subchips.querySelectorAll(".subchip").forEach(b=>b.addEventListener("click",()=>{state.subtype=b.dataset.sub;renderAll();els.subchips.querySelector(`[data-sub="${state.subtype}"]`)?.focus({preventScroll:true})}));
 }
 function metaHTML(c, includeCategory=true){
- return [includeCategory?c.symbol+" "+c.category+" #"+c.number:"#"+c.number,c.duration,c.subtype?c.subtype.toLowerCase().replace(/^./,s=>s.toUpperCase()):""].filter(Boolean).map(escapeHTML).join(" · ");
+ return [includeCategory?c.symbol+" "+c.category+" #"+c.number:"#"+c.number,c.duration,c.subtype?c.subtype.toLowerCase().replace(/^./,s=>s.toUpperCase()):""].filter(Boolean).join(" · ");
 }
 function tileHTML(c){
  const fav=favorites.has(c.id);
  return `<article class="tile" data-id="${c.id}" style="--family:${c.color}">
    <div class="tile-main">
      <h2 class="tile-heading"><button class="open-card" type="button" aria-label="Open ${escapeHTML(c.title)}">${escapeHTML(c.title)}</button></h2>
-     <p class="card-meta">${metaHTML(c,!catOrder.includes(state.cat))}</p>
+     <p class="card-meta">${escapeHTML(metaHTML(c,!catOrder.includes(state.cat)))}</p>
      <p class="tile-description">${escapeHTML(c.print?.hook||c.preview||"")}</p>
    </div>
    <button class="favbtn ${fav?'isfav':''}" type="button" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove':'Add'} ${escapeHTML(c.title)} ${fav?'from':'to'} favorites">${starSVG(fav)}</button>
@@ -80,7 +80,7 @@ function renderCards(){
  els.deck.innerHTML=list.map(tileHTML).join("");
  els.empty.classList.toggle("show",list.length===0);
  els.resultLabel.textContent=`${list.length} card${list.length===1?'':'s'}`;
- els.topCount.textContent=`${CARDS.length} cards`;
+ 
  els.searchMeta.hidden=true;
  els.clear.classList.toggle("show",!!state.query); document.getElementById("randomBtn").disabled=!list.length;
  els.deck.querySelectorAll(".tile").forEach(tile=>{
@@ -103,7 +103,8 @@ function currentList(){return visibleCards()}
 function nativeTranscript(c){
  const lines=c.transcript.split(/\r?\n/);
  const first=lines.findIndex(line=>/^[“"‘]/.test(line.trim()));
- const from=first>=0?first:0;
+ const historical=lines[0].trim()==="‹"&&first>=0;
+ const from=historical?first:0;
  const tail=lines.findIndex((line,i)=>i>from&&/^Related Cards\s*$/i.test(line.trim()));
  const cleaned=lines.slice(from,tail>=0?tail:undefined).filter(line=>!/^←\s*Swipe to navigate\s*→$/i.test(line.trim()));
  const sections=[];let current={heading:"",lines:[]};sections.push(current);
@@ -116,18 +117,39 @@ function nativeTranscript(c){
    const heading=s.heading?'<h3>'+escapeHTML(s.heading)+'</h3>':'';
    const body=s.lines.join("\n").trim();
    if(!body)return heading;
-   // Join source line wraps without deleting text; preserve numbering and bullets.
-   const groups=body.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
-   return heading+groups.map(x=>'<p class="source-text">'+escapeHTML(x)+'</p>').join("");
+   const ordered=/^steps$/i.test(s.heading);
+   const bullet=/^(when to use|tips)$/i.test(s.heading);
+   if(ordered||bullet){
+     const marker=ordered?/^\d+\.\s*/:/^[-–•]\s*/;
+     const pieces=[];let current=null;
+     for(const line of body.split("\n")){
+       const t=line.trim();if(!t)continue;
+       if(marker.test(t)){current={item:true,text:t.replace(marker,"")};pieces.push(current);}
+       else if(current){current.text+=(current.text?" ":"")+t;}
+       else{current={item:false,text:t};pieces.push(current);}
+     }
+     if(pieces.some(x=>x.item)){
+       let out="",listOpen=false;const tag=ordered?"ol":"ul";
+       for(const piece of pieces){
+         if(piece.item){if(!listOpen){out+="<"+tag+">";listOpen=true;}out+="<li>"+escapeHTML(piece.text)+"</li>";}
+         else{if(listOpen){out+="</"+tag+">";listOpen=false;}out+="<p>"+escapeHTML(piece.text)+"</p>";}
+       }
+       return heading+out+(listOpen?"</"+tag+">":"");
+     }
+   }
+   return heading+body.split(/\n\s*\n/).map(x=>'<p>'+escapeHTML(x.replace(/\n/g," ").trim())+'</p>').join("");
  }).join("");
 }
 function renderDetailContent(c){
  const p=c.print;
+ const preview=c.preview||"";
+ const quotePrefix=preview.match(/^[“"](.+?)[”"]\s*/);
+ const intro=quotePrefix&&quotePrefix[1].replace(/[.!?]+$/,"")===p.hook.replace(/[.!?]+$/,"")?preview.slice(quotePrefix[0].length):preview;
  const source=document.getElementById("originalSource");
  source.open=false;els.img.removeAttribute("src");
  document.getElementById("sourceNote").textContent=c.transcript?"Archived artwork; historic navigation and counts are not live controls.":"The native text uses the available preview and print instructions. The original digital wording has not yet been fully transcribed.";
  document.getElementById("detailContent").innerHTML=c.transcript?nativeTranscript(c):
-   `<p class="card-hook">${escapeHTML(p.hook)}</p><h3>Overview</h3><p>${escapeHTML(c.preview)}</p><h3>When to use</h3><ul>${p.contexts.map(x=>`<li><strong>${escapeHTML(x.label)}:</strong> ${escapeHTML(x.text)}</li>`).join("")}</ul><h3>Steps</h3><ol>${p.steps.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ol><h3>Tips</h3><ul>${p.tips.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ul><p class="source-note">From the print edition. Full original wording is in the reference below.</p>`;
+   `<p class="card-hook">${escapeHTML(p.hook)}</p><h3>Overview</h3><p>${escapeHTML(intro)}</p><h3>When to use</h3><ul>${p.contexts.map(x=>`<li><strong>${escapeHTML(x.label)}:</strong> ${escapeHTML(x.text)}</li>`).join("")}</ul><h3>Steps</h3><ol>${p.steps.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ol><h3>Tips</h3><ul>${p.tips.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ul><p class="source-note">From the print edition. Full original wording is in the reference below.</p>`;
  if(c.catKey==="social")document.getElementById("detailContent").insertAdjacentHTML("beforeend","<p>Passing is always allowed. Keep names and details private if you prefer.</p>");
  source.ontoggle=()=>{if(source.open&&state.active===c.id){els.img.src=c.image;els.img.alt=c.title+" — archived source card";}};
 }
@@ -155,7 +177,7 @@ function navigate(delta){
 function updateDock(){
  const c=CARDS.find(x=>x.id===state.active); if(!c)return;
  const list=currentList(),i=list.findIndex(x=>x.id===c.id);
- els.dockLabel.textContent=`${c.category} #${c.number}${i>=0?` · ${i+1}/${list.length}`:""}`;
+ els.dockLabel.textContent=i>=0?`${i+1} / ${list.length}`:"Related card";
  for(const id of ["dockPrev","dockNext"])document.getElementById(id).disabled=!list.length;
 }
 function updateDetailFavorite(){

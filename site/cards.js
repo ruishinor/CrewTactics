@@ -56,7 +56,9 @@ const CARDS = [
         "Keep it close to one minute."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Get sorted before the crew has to wait for you.”\nIntroduction\nA one-minute habit before departure.\nEveryone sorts their own pack, clothing, water and essentials before the crew starts moving. Over time, readiness should need less leader prompting.\nWhen to use\n- Best with: Most sessions.\n- Good for: New participants, borrowed gear, colder weather.\n- Before: Departure.\n- Leader note: This is preparation, not an inspection.\nSteps\n1. Tell the crew: “Ready in 60.”\n2. Check load, straps, clothing, shoes, water and essentials.\n3. Fix anything obvious now.\n4. Move to the departure point when ready.\n5. Start once the crew is ready.\nTips\n- Keep it close to one minute.\n- Help newcomers where needed.\n- Do not turn it into a long checklist.\n- If something needs proper attention, take the time.\n- Aim for regulars to do this without prompting.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-2",
@@ -115,7 +117,9 @@ const CARDS = [
         "Give information people can use."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Give people enough information to start well.”\nIntroduction\nGive the crew the minimum useful picture of the session before leaving.\nPeople should know roughly what they are doing without standing through a long briefing.\nWhen to use\n- Best with: Most sessions.\n- Especially useful: New routes, new people or changed plans.\n- Avoid: Turning it into a speech.\n- After: People are mostly ready to leave.\nSteps\n1. Get the crew's attention.\n2. Give the approximate distance or duration.\n3. Explain the broad route or session shape.\n4. Mention important stops, changes or unusual features.\n5. Take any essential questions.\n6. Start together.\nTips\n- Give information people can use.\n- Leave minor details until they matter.\n- Make basic expectations clear for newcomers.\n- Do not explain every turn.\n- Update the crew if the plan changes.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-3",
@@ -174,7 +178,9 @@ const CARDS = [
         "This is not meditation."
       ],
       "source": "CoreDeck 82 PrintMaster v1.0"
-    }
+    },
+    "transcript": "“Start moving before filling the space.”\nIntroduction\nWalk the opening minutes without unnecessary conversation.\nIt gives people a simple transition from whatever came before the session into walking under load with the crew.\nWhen to use\n- Good for: Busy meeting points, noisy days, longer sessions.\n- Best with: An easy-to-follow opening section.\n- Avoid: Routes needing frequent instructions or traffic communication.\n- Frequency: Regularly if useful, not automatically.\nSteps\n1. Explain the quiet start before leaving.\n2. Start walking normally.\n3. Keep necessary route and safety communication.\n4. Let people settle into pace, load and surroundings.\n5. Return naturally to normal conversation after a few minutes.\nTips\n- This is not meditation.\n- Necessary communication always comes first.\n- Three minutes may be enough.\n- Do not police minor comments.\n- Drop the ritual if the crew consistently dislikes it.\nOrigin\nCrewTactics",
+    "transcriptSource": "Visually transcribed from owner-supplied original compiled WebP; historical controls omitted, related IDs remain canonical."
   },
   {
     "id": "ritual-4",
