@@ -123,3 +123,24 @@ button:disabled{opacity:.5;cursor:default}
 .topline h1{margin:0}.chip .chip-count{opacity:.8}.chip{font-weight:550}.tile-heading{font-weight:600}
 @media(max-width:560px){.chip-count{display:none}.chip{font-size:.85rem;padding-inline:9px}.chip.active{padding-inline:8px}.topline .brand{flex-basis:auto}.brand-title{font-size:1.35rem}}
 @media(max-width:350px){.topline .brand{flex-basis:100%}}
+
+/* One non-overlapping reader header; the content scrolls independently. */
+body.light{--accent:#915800}
+body.light .searchbox{border-color:#748295}
+.searchbox{border-color:#667187}
+.modal-inner{display:flex;flex-direction:column;min-height:0;overflow:hidden;padding:0;max-height:100%}
+.detail-header{flex:none;margin:0;padding:12px 16px 10px;border-bottom:1px solid var(--line)}
+.detail-subhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px}
+.detail-nav{margin:0;gap:6px}
+.detail-body{overflow:auto;min-height:0;padding:12px 16px 16px;overscroll-behavior:contain}
+.detail-content>p:first-child{margin-top:0}
+.related-link{display:flex;flex-direction:column;gap:2px;justify-content:center}
+.related-meta{font-size:.75rem;color:var(--muted);font-weight:400}
+.original-source{margin-bottom:4px}
+.favorite-stats summary{cursor:pointer;min-height:44px;padding-block:9px}
+.favorite-stats .stats{padding-block:8px}
+.textbtn{display:inline-flex;align-items:center;min-height:44px;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+.empty p{margin:0 0 8px}
+[hidden]{display:none!important}
+@media(max-width:560px){.detail-header{padding:10px 12px 8px}.detail-body{padding:12px}.chip,.chip.active,body.light .chip.active{font-size:.82rem;letter-spacing:0;font-weight:500;padding-inline:7px}.chip .sym{margin-right:4px}.chip.active,body.light .chip.active{padding-inline:6px}.chip-count{display:none}.topline .brand{min-width:0}}
+@media(max-height:480px){.modal-inner{display:block;overflow:auto}.detail-body{overflow:visible}.detail-header{padding-bottom:8px}}

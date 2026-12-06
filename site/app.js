@@ -45,7 +45,7 @@ function visibleCards(){
 function renderCategoryChips(){
  const favCount=favorites.size;
  const specs=[["all","All",CARDS.length,""],...catOrder.map(k=>[k,CFG[k].name,fixedCounts[k],CFG[k].symbol]),["favorites","Favorites",favCount,"★"]];
- els.chips.innerHTML=specs.map(([k,n,count,sym])=>`<button class="chip ${state.cat===k?'active':''}" aria-pressed="${state.cat===k}" data-cat="${k}">${sym?`<span class="sym">${sym}</span>`:""}${n}<span class="chip-count"> (${count})</span></button>`).join("");
+ els.chips.innerHTML=specs.map(([k,n,count,sym])=>`<button class="chip ${state.cat===k?'active':''}" aria-pressed="${state.cat===k}" aria-label="${n} (${count})" data-cat="${k}">${sym?`<span class="sym">${sym}</span>`:""}${n}<span class="chip-count"> (${count})</span></button>`).join("");
  els.chips.querySelectorAll(".chip").forEach(btn=>btn.addEventListener("click",()=>{
    state.cat=btn.dataset.cat; state.subtype="all"; renderAll();
    requestAnimationFrame(()=>{const replacement=document.querySelector(`.chip[data-cat="${state.cat}"]`);replacement?.focus({preventScroll:true});replacement?.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth",inline:"center",block:"nearest"})});
@@ -79,6 +79,7 @@ function renderCards(){
  document.body.classList.toggle("listmode",state.view==="list");
  els.deck.innerHTML=list.map(tileHTML).join("");
  els.empty.classList.toggle("show",list.length===0);
+ document.getElementById("emptyMessage").textContent=state.cat==="favorites"&&!favorites.size?"No favorites yet. Use a card’s star to save it here.":"No cards match the current filters.";
  els.resultLabel.textContent=`${list.length} card${list.length===1?'':'s'}`;
  
  els.searchMeta.hidden=true;
@@ -90,6 +91,7 @@ function renderCards(){
  els.deck.querySelectorAll(".favbtn").forEach(btn=>btn.addEventListener("click",e=>{e.stopPropagation();toggleFavorite(btn.dataset.fav)}));
 }
 function renderAll(){renderCategoryChips();renderSubtypeChips();renderCards();renderSettingsStats()}
+document.getElementById("resetFilters").onclick=()=>{state.cat="all";state.subtype="all";state.query="";els.search.value="";renderAll();els.search.focus();};
 function toggleFavorite(id){
  if(favorites.has(id))favorites.delete(id);else favorites.add(id);
  writePreference("ct:favorites",JSON.stringify([...favorites]));
@@ -147,32 +149,33 @@ function renderDetailContent(c){
  const intro=quotePrefix&&quotePrefix[1].replace(/[.!?]+$/,"")===p.hook.replace(/[.!?]+$/,"")?preview.slice(quotePrefix[0].length):preview;
  const source=document.getElementById("originalSource");
  source.open=false;els.img.removeAttribute("src");
- document.getElementById("sourceNote").textContent=c.transcript?"Archived artwork; historic navigation and counts are not live controls.":"The native text uses the available preview and print instructions. The original digital wording has not yet been fully transcribed.";
+ document.getElementById("sourceNote").textContent=(c.transcriptSource?c.transcriptSource+" ":"")+(c.transcript?"Reference artwork. Any historical navigation and counts in the image are not live controls.":"The native text uses the available preview and print instructions. The original digital wording has not yet been fully transcribed.");
  document.getElementById("detailContent").innerHTML=c.transcript?nativeTranscript(c):
    `<p class="card-hook">${escapeHTML(p.hook)}</p><h3>Overview</h3><p>${escapeHTML(intro)}</p><h3>When to use</h3><ul>${p.contexts.map(x=>`<li><strong>${escapeHTML(x.label)}:</strong> ${escapeHTML(x.text)}</li>`).join("")}</ul><h3>Steps</h3><ol>${p.steps.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ol><h3>Tips</h3><ul>${p.tips.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ul><p class="source-note">From the print edition. Full original wording is in the reference below.</p>`;
  if(c.catKey==="social")document.getElementById("detailContent").insertAdjacentHTML("beforeend","<p>Passing is always allowed. Keep names and details private if you prefer.</p>");
  source.ontoggle=()=>{if(source.open&&state.active===c.id){els.img.src=c.image;els.img.alt=c.title+" — archived source card";}};
 }
+function resetDetailScroll(){document.getElementById("detailInner").scrollTop=0;document.getElementById("detailBody").scrollTop=0;}
 function openDetail(id){
  id=resolveId(id); const c=CARDS.find(x=>x.id===id); if(!c)return;
  if(!els.modal.classList.contains("open")){lastFocus=document.activeElement;detailReturnId=lastFocus?.closest(".tile")?.dataset.id||null;}
  state.active=id; document.getElementById("detailTitle").textContent=c.title; document.getElementById("detailMeta").textContent=metaHTML(c); renderDetailContent(c);
  renderRelatedLinks(c);
  els.modal.classList.add("open"); els.app.inert=true; document.body.style.overflow="hidden"; updateDetailFavorite(); updateDock();
- document.getElementById("detailInner").scrollTop=0; if(!els.modal.contains(document.activeElement)||document.activeElement?.closest("#relatedPanel"))document.getElementById("detailTitle").focus({preventScroll:true});
+ resetDetailScroll(); if(!els.modal.contains(document.activeElement)||document.activeElement?.closest("#relatedPanel"))document.getElementById("detailTitle").focus({preventScroll:true});
 }
 function renderRelatedLinks(c){
  const box=document.getElementById("relatedLinks");
  const rel=(c.related||[]).map(r=>CARDS.find(x=>x.id===r.id)).filter(Boolean);
- if(!rel.length){box.innerHTML='<span class="related-empty">No related card in the compiled deck.</span>';return;}
- box.innerHTML=rel.map(r=>`<button class="related-link" data-related="${r.id}">#${r.number} ${escapeHTML(r.title)}</button>`).join("");
- box.querySelectorAll(".related-link").forEach(b=>b.addEventListener("click",()=>{openDetail(b.dataset.related);document.getElementById("detailInner").scrollTop=0;}));
+ document.getElementById("relatedPanel").hidden=!rel.length;
+ if(!rel.length){box.innerHTML="";return;}
+ box.innerHTML=rel.map(r=>`<button class="related-link" data-related="${r.id}" aria-label="${escapeHTML(r.title)}, ${escapeHTML(r.category)} card ${r.number}">${escapeHTML(r.title)} <span class="related-meta">${escapeHTML(r.category)} #${r.number}</span></button>`).join("");
+ box.querySelectorAll(".related-link").forEach(b=>b.addEventListener("click",()=>{openDetail(b.dataset.related);}));
 }
 function closeDetail(){els.modal.classList.remove("open");els.img.removeAttribute("src");state.active=null;els.app.inert=false;document.body.style.overflow="";const replacement=[...els.deck.querySelectorAll(".tile")].find(t=>t.dataset.id===detailReturnId)?.querySelector(".open-card");if(lastFocus&&document.contains(lastFocus))lastFocus.focus({preventScroll:true});else (replacement||els.search).focus({preventScroll:true});lastFocus=null;detailReturnId=null;}
 function navigate(delta){
  const list=currentList(); if(!list.length||!state.active)return;
  let i=list.findIndex(c=>c.id===state.active); if(i<0)i=delta>0?-1:0; i=(i+delta+list.length)%list.length; openDetail(list[i].id);
- document.getElementById("detailInner").scrollTop=0;
 }
 function updateDock(){
  const c=CARDS.find(x=>x.id===state.active); if(!c)return;
@@ -208,15 +211,17 @@ document.getElementById("aboutBtn").addEventListener("click",openAbout);
 document.getElementById("aboutClose").addEventListener("click",closeAbout);
 aboutSheet.addEventListener("click",e=>{if(e.target===aboutSheet)closeAbout()});
 els.settings.addEventListener("click",e=>{if(e.target===els.settings)closeSettings()});
-document.getElementById("clearFavs").onclick=()=>{if(!favorites.size)return;if(confirm("Clear all favorites?")){favorites.clear();writePreference("ct:favorites","[]");renderAll()}};
+document.getElementById("clearFavs").onclick=()=>{if(!favorites.size)return;if(confirm("Clear all favorites?")){favorites.clear();writePreference("ct:favorites","[]");renderAll();document.getElementById("settingsClose").focus()}};
 function renderSettingsStats(){
+ document.getElementById("favoriteTotal").textContent=`${favorites.size} saved`;
+ document.getElementById("clearFavs").disabled=!favorites.size;
  els.favStats.innerHTML=catOrder.map(k=>`<span>${CFG[k].name}</span><strong>${[...favorites].filter(id=>id.startsWith(k+"-")).length}</strong>`).join("")+`<span>Total</span><strong>${favorites.size}</strong>`;
  els.aboutCounts.textContent=`${CARDS.length} cards total: ${fixedCounts.ritual} Ritual, ${fixedCounts.leadership} Leadership, ${fixedCounts.safeguard} Safeguard, ${fixedCounts.movement} Movement, and ${fixedCounts.social} Social.`;
 }
 function applyTheme(mode){
  if(!["light","dark","system"].includes(mode))mode="system";
  writePreference("ct:theme",mode);document.querySelectorAll('input[name="theme"]').forEach(r=>r.checked=r.value===mode);
- const light=mode==="light"||(mode==="system"&&matchMedia("(prefers-color-scheme: light)").matches);document.body.classList.toggle("light",light);
+ const light=mode==="light"||(mode==="system"&&matchMedia("(prefers-color-scheme: light)").matches);document.body.classList.toggle("light",light);document.documentElement.style.colorScheme=light?"light":"dark";
 }
 document.querySelectorAll('input[name="theme"]').forEach(r=>r.addEventListener("change",()=>applyTheme(r.value)));
 matchMedia("(prefers-color-scheme: light)").addEventListener?.("change",()=>{if((readPreference("ct:theme","system"))==="system")applyTheme("system")});

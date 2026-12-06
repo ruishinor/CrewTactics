@@ -88,6 +88,65 @@ try:
                         page.locator('.tile[data-id="ritual-1"] .open-card').click()
                         page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-{view}-detail.png"))
                         page.keyboard.press("Escape")
+            # All active content must render natively, not just a representative Ritual card.
+            page.evaluate("state.cat='all';state.subtype='all';state.query='';renderAll()")
+            assert page.evaluate("""() => CARDS.every(c=>{
+                openDetail(c.id);
+                const headings=[...document.querySelectorAll('#detailContent h3')].map(x=>x.textContent.toLowerCase());
+                return document.querySelector('#detailTitle').textContent===c.title &&
+                  ['introduction','when to use','steps','tips','origin'].every(x=>headings.includes(x)) &&
+                  document.querySelectorAll('#detailContent ol li').length>0 &&
+                  !document.querySelector('#detailImg').getAttribute('src');
+            })""")
+            page.keyboard.press("Escape")
+            # Contrast: text colors against the nearest opaque ancestor, on both themes.
+            contrast_check = r"""selectors => {
+                const rgb=s=>(s.match(/[\d.]+/g)||[]).map(Number);
+                const lum=a=>a.slice(0,3).map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4)
+                  .reduce((s,x,i)=>s+x*[.2126,.7152,.0722][i],0);
+                return selectors.map(sel=>{
+                  const e=document.querySelector(sel); const fg=rgb(getComputedStyle(e).color);
+                  let p=e,bg;while(p){bg=rgb(getComputedStyle(p).backgroundColor);if(bg.length===3||bg[3]===1)break;p=p.parentElement;}
+                  if(!p)return [sel,0];
+                  const x=lum(fg),y=lum(bg);return [sel,(Math.max(x,y)+.05)/(Math.min(x,y)+.05)];
+                });
+            }"""
+            for width in (320,390,1280):
+                page.set_viewport_size({"width":width,"height":844})
+                for theme in ("dark","light"):
+                    page.evaluate("(theme)=>applyTheme(theme)",theme)
+                    page.evaluate("state.view='grid';renderCards();updateViewIcon()")
+                    for selector,ratio in page.evaluate(contrast_check,[".tile-heading",".tile .card-meta",".tile-description",".chip.active","#resultLabel"]):
+                        assert ratio>=4.5,(selector,theme,ratio)
+                    page.locator('[data-cat="social"]').click()
+                    page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-social.png"))
+                    page.locator('.tile[data-id="social-22"] .open-card').click()
+                    expect(page.locator("#detailContent")).to_contain_text("No decision about staying is required.")
+                    for selector,ratio in page.evaluate(contrast_check,["#detailTitle","#detailMeta","#detailContent","#dockLabel"]):
+                        assert ratio>=4.5,(selector,theme,ratio)
+                    page.locator("#detailBody").evaluate("(e)=>e.scrollTop=e.scrollHeight")
+                    assert page.locator("#dockClose").evaluate("(e)=>{const r=e.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight;}")
+                    page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-long-detail-bottom.png"))
+                    page.locator("#dockClose").click()
+                    page.locator("#settingsBtn").click()
+                    page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-settings.png"))
+                    page.locator("#aboutBtn").click()
+                    page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-about.png"))
+                    page.keyboard.press("Escape")
+                    page.locator("#searchInput").fill("no such card")
+                    expect(page.locator("#emptyMessage")).to_be_visible()
+                    page.locator("#resetFilters").click()
+                    expect(page.locator(".tile")).to_have_count(85)
+            # 200% root text size and 320px width: functional reflow, not zoom certification.
+            page.set_viewport_size({"width":320,"height":844})
+            page.evaluate("document.documentElement.style.fontSize='200%'")
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            page.locator('.tile[data-id="leadership-5"] .open-card').click()
+            assert page.locator("#detailInner").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+            assert page.locator("#detailBody").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+            page.screenshot(path=str(evidence/f"{engine.name}-320-200percent-detail.png"))
+            page.keyboard.press("Escape")
+            page.evaluate("document.documentElement.style.fontSize=''")
             page.set_viewport_size({"width":390,"height":844})
             page.evaluate("state.view='list';renderCards();updateViewIcon()")
             assert not errors, errors

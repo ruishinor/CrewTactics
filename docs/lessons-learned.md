@@ -14,3 +14,5 @@ These are reusable lessons adapted from previous engineering work, not claims th
 | Governance becoming its own product | Keep the ordinary path small; add infrastructure only when a real recurring need justifies it. |
 
 For new lessons, record the observed event and source, causal mechanism (or uncertainty), correction, verification and remaining limit. Prefer one durable actionable change over repeated retrospective documents. Revisit a rule when it creates unnecessary work or no longer addresses the actual problem.
+
+- CT-ENG-01: Functional CI allowed screenshot-based card UI and duplicate controls to pass. For changes to digital presentation, require actual candidate screenshot inspection at representative widths, themes, long content, and enlarged text, plus targeted measurable reflow/focus/contrast checks. Record reviewed artifact and exact revision; never use a green badge alone as visual acceptance.
