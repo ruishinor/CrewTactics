@@ -144,3 +144,16 @@ body.light .searchbox{border-color:#748295}
 [hidden]{display:none!important}
 @media(max-width:560px){.detail-header{padding:10px 12px 8px}.detail-body{padding:12px}.chip,.chip.active,body.light .chip.active{font-size:.82rem;letter-spacing:0;font-weight:500;padding-inline:7px}.chip .sym{margin-right:4px}.chip.active,body.light .chip.active{padding-inline:6px}.chip-count{display:none}.topline .brand{min-width:0}}
 @media(max-height:480px){.modal-inner{display:block;overflow:auto}.detail-body{overflow:visible}.detail-header{padding-bottom:8px}}
+
+/* Solid theme backgrounds make text contrast stable throughout the viewport. */
+body.light{background:var(--bg);--muted:#526279}
+body.light .topbar{background:transparent;border:0}
+.brand-title{overflow-wrap:anywhere}
+.topline .brand{flex-basis:auto}
+.statusrow{flex-wrap:wrap;min-height:48px;padding-block:4px;gap:6px}
+.browse-actions{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.browse-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:6px 9px;background:transparent;border:1px solid var(--line);border-radius:8px;font-size:.84rem;color:var(--text);cursor:pointer}
+.browse-btn svg{width:18px;height:18px;flex:none}
+.browse-btn:hover{background:var(--panel2)}
+.detail-body:focus-visible{outline:2px solid var(--focus);outline-offset:-3px}
+@media(max-width:350px){.topline .brand{flex-basis:auto;min-width:0}.brand-title{font-size:1.25rem}}

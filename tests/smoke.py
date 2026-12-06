@@ -43,6 +43,7 @@ try:
             for ident in ("social-15","ritual-11","safeguard-2"):
                 expect(page.locator(f'.tile[data-id="{ident}"]')).to_have_count(1)
             page.locator("#viewBtn").click()
+            expect(page.locator("#viewLabel")).to_have_text("Grid")
             expect(page.locator("body")).to_have_class(__import__("re").compile("listmode"))
             page.locator('[data-cat="social"]').click()
             expect(page.locator(".tile")).to_have_count(18)
@@ -124,6 +125,8 @@ try:
                     expect(page.locator("#detailContent")).to_contain_text("No decision about staying is required.")
                     for selector,ratio in page.evaluate(contrast_check,["#detailTitle","#detailMeta","#detailContent","#dockLabel"]):
                         assert ratio>=4.5,(selector,theme,ratio)
+                    page.locator("#detailBody").focus()
+                    page.keyboard.press("End")
                     page.locator("#detailBody").evaluate("(e)=>e.scrollTop=e.scrollHeight")
                     assert page.locator("#dockClose").evaluate("(e)=>{const r=e.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight;}")
                     page.screenshot(path=str(evidence/f"{engine.name}-{width}-{theme}-long-detail-bottom.png"))

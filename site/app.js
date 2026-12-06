@@ -149,7 +149,7 @@ function renderDetailContent(c){
  const intro=quotePrefix&&quotePrefix[1].replace(/[.!?]+$/,"")===p.hook.replace(/[.!?]+$/,"")?preview.slice(quotePrefix[0].length):preview;
  const source=document.getElementById("originalSource");
  source.open=false;els.img.removeAttribute("src");
- document.getElementById("sourceNote").textContent=(c.transcriptSource?c.transcriptSource+" ":"")+(c.transcript?"Reference artwork. Any historical navigation and counts in the image are not live controls.":"The native text uses the available preview and print instructions. The original digital wording has not yet been fully transcribed.");
+ document.getElementById("sourceNote").textContent=c.transcriptSource?.startsWith("OCR")?"Text recovered from this source image. Please report any difference you notice. The image may show historical controls and counts.":c.transcript?"Reference artwork. Any controls or counts inside the image are historical.":"The text above is from the print edition; full original wording is in this image.";
  document.getElementById("detailContent").innerHTML=c.transcript?nativeTranscript(c):
    `<p class="card-hook">${escapeHTML(p.hook)}</p><h3>Overview</h3><p>${escapeHTML(intro)}</p><h3>When to use</h3><ul>${p.contexts.map(x=>`<li><strong>${escapeHTML(x.label)}:</strong> ${escapeHTML(x.text)}</li>`).join("")}</ul><h3>Steps</h3><ol>${p.steps.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ol><h3>Tips</h3><ul>${p.tips.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ul><p class="source-note">From the print edition. Full original wording is in the reference below.</p>`;
  if(c.catKey==="social")document.getElementById("detailContent").insertAdjacentHTML("beforeend","<p>Passing is always allowed. Keep names and details private if you prefer.</p>");
@@ -199,7 +199,12 @@ document.addEventListener("keydown",e=>{if(document.getElementById("aboutSheet")
 els.search.addEventListener("input",()=>{state.query=els.search.value;renderCards()});els.clear.onclick=()=>{els.search.value="";state.query="";els.search.focus();renderCards()};
 document.getElementById("randomBtn").onclick=()=>{const list=currentList();if(list.length)openDetail(list[Math.floor(Math.random()*list.length)].id)};
 document.getElementById("viewBtn").onclick=()=>{state.view=state.view==="grid"?"list":"grid";writePreference("ct:view",state.view);renderCards();updateViewIcon()};
-function updateViewIcon(){const btn=document.getElementById("viewBtn");btn.setAttribute("aria-label",state.view==="grid"?"Switch to list view":"Switch to grid view");btn.title=btn.getAttribute("aria-label");els.viewIcon.innerHTML=state.view==="grid"?'<rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/>':'<rect x="4" y="5" width="16" height="5" rx="1.3"/><rect x="4" y="14" width="16" height="5" rx="1.3"/>'}
+function updateViewIcon(){
+ const btn=document.getElementById("viewBtn"),grid=state.view==="grid";
+ btn.setAttribute("aria-label",grid?"Switch to list view":"Switch to grid view");btn.title=btn.getAttribute("aria-label");
+ document.getElementById("viewLabel").textContent=grid?"List":"Grid";
+ els.viewIcon.innerHTML=grid?'<rect x="4" y="5" width="16" height="5" rx="1.3"/><rect x="4" y="14" width="16" height="5" rx="1.3"/>':'<rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/>';
+}
 function openSettings(){settingsFocus=document.activeElement;els.settings.classList.add("open");els.app.inert=true;document.body.style.overflow="hidden";renderSettingsStats();document.getElementById("settingsClose").focus()}
 function closeSettings(){els.settings.classList.remove("open");els.app.inert=false;document.body.style.overflow="";if(settingsFocus&&document.contains(settingsFocus))settingsFocus.focus({preventScroll:true});settingsFocus=null}
 document.getElementById("settingsBtn").addEventListener("click",openSettings);document.getElementById("settingsClose").addEventListener("click",closeSettings);

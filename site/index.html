@@ -13,12 +13,6 @@
     <div class="topline">
       <h1 class="brand"><button id="brandBtn" class="brand-button" type="button" aria-label="About CrewTactics"><span class="brand-title"><span class="crew">CREW</span>TACTICS</span></button></h1>
       <div class="actions">
-        <button id="randomBtn" class="iconbtn" aria-label="Open a random visible card" title="Random card">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/><circle cx="16" cy="8" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8" cy="16" r="1.2" fill="currentColor"/><circle cx="16" cy="16" r="1.2" fill="currentColor"/></svg>
-        </button>
-        <button id="viewBtn" class="iconbtn" aria-label="Switch between grid and list view" title="Grid/List view">
-          <svg id="viewIcon" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="5" width="16" height="5" rx="1.3"/><rect x="4" y="14" width="16" height="5" rx="1.3"/></svg>
-        </button>
         <button id="settingsBtn" class="iconbtn" aria-label="Open settings and help" title="Settings">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.8 1.8 0 0 0 .36 1.98l.06.06-2.83 2.83-.06-.06A1.8 1.8 0 0 0 15 19.45a1.8 1.8 0 0 0-1.08 1.64V21h-4v-.09A1.8 1.8 0 0 0 8.85 19.3a1.8 1.8 0 0 0-1.98.36l-.06.06-2.83-2.83.06-.06A1.8 1.8 0 0 0 4.4 14.9a1.8 1.8 0 0 0-1.64-1.08H2.7v-4h.09A1.8 1.8 0 0 0 4.4 8.75a1.8 1.8 0 0 0-.36-1.98l-.06-.06 2.83-2.83.06.06a1.8 1.8 0 0 0 1.98.36A1.8 1.8 0 0 0 9.93 2.7h4v.09A1.8 1.8 0 0 0 15 4.4a1.8 1.8 0 0 0 1.98-.36l.06-.06 2.83 2.83-.06.06a1.8 1.8 0 0 0-.36 1.98 1.8 1.8 0 0 0 1.64 1.08h.09v4h-.09A1.8 1.8 0 0 0 19.4 15Z"/></svg>
         </button>
@@ -36,7 +30,13 @@
     <div id="searchMeta" class="searchmeta" hidden></div>
     <div id="catScroller" class="chipscroll"><div id="catChips" class="chips"></div></div>
     <div id="subtypeRow" class="subtype-row"><div id="subtypeChips" class="subchips"></div></div>
-    <div class="statusrow"><span id="resultLabel" aria-live="polite">85 cards</span></div>
+    <div class="statusrow"><span id="resultLabel" aria-live="polite">85 cards</span><div class="browse-actions">        <button id="randomBtn" class="browse-btn" aria-label="Open a random visible card" title="Random card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/><circle cx="16" cy="8" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8" cy="16" r="1.2" fill="currentColor"/><circle cx="16" cy="16" r="1.2" fill="currentColor"/></svg><span>Random</span>
+        </button>
+        <button id="viewBtn" class="browse-btn" aria-label="Switch between grid and list view" title="Grid/List view">
+          <svg id="viewIcon" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="5" width="16" height="5" rx="1.3"/><rect x="4" y="14" width="16" height="5" rx="1.3"/></svg><span id="viewLabel">List</span>
+        </button>
+</div></div>
   </section>
 
   <main id="deck" class="deck"></main>
@@ -46,7 +46,7 @@
 <div id="detailModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
   <div id="detailInner" class="modal-inner">
     <header class="detail-header">
-      <div class="detail-title-row"><h2 id="detailTitle" tabindex="-1"></h2><button id="detailFav" class="favbtn" type="button" aria-label="Toggle favorite"></button><button id="dockClose" class="iconbtn detail-close" type="button" aria-label="Close card">×</button></div>
+      <div class="detail-title-row"><h2 id="detailTitle" tabindex="-1" aria-live="polite" aria-atomic="true"></h2><button id="detailFav" class="favbtn" type="button" aria-label="Toggle favorite"></button><button id="dockClose" class="iconbtn detail-close" type="button" aria-label="Close card">×</button></div>
       <div class="detail-subhead"><p id="detailMeta" class="card-meta"></p>
       <nav class="detail-nav" aria-label="Card navigation">
         <button id="dockPrev" type="button" aria-label="Previous card">‹</button>
@@ -54,7 +54,7 @@
         <button id="dockNext" type="button" aria-label="Next card">›</button>
       </nav></div>
     </header>
-    <div id="detailBody" class="detail-body"><div id="detailContent" class="detail-content"></div>
+    <div id="detailBody" class="detail-body" tabindex="0" role="region" aria-label="Card instructions"><div id="detailContent" class="detail-content"></div>
     <section id="relatedPanel" class="related-panel" aria-labelledby="relatedTitle"><h3 id="relatedTitle">Related cards</h3><div id="relatedLinks" class="related-list"></div></section>
     <details id="originalSource" class="original-source"><summary>Source artwork</summary><p id="sourceNote"></p><img id="detailImg" class="detailimg" alt=""></details></div>
   </div>
