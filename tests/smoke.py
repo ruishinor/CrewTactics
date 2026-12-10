@@ -170,6 +170,15 @@ try:
                     expect(page.locator("#emptyMessage")).to_be_visible()
                     page.locator("#resetFilters").click()
                     expect(page.locator(".tile")).to_have_count(85)
+            # Category focus restoration must not steal focus from a subsequent interaction.
+            assert page.evaluate("""async()=> {
+                document.querySelector('[data-cat="social"]').click();
+                const title=document.querySelector('[data-id="social-1"] .open-card');
+                title.focus();
+                const initial=document.activeElement===title;
+                await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+                return initial && document.activeElement===title;
+            }""")
             # Small filtered sets retain track width; Social focus and list/grid share the same containment.
             for width in (320,390,768,1280):
                 page.set_viewport_size({"width":width,"height":844})
@@ -204,6 +213,26 @@ try:
             page.screenshot(path=str(evidence/f"{engine.name}-320-200percent-detail.png"))
             page.keyboard.press("Escape")
             page.evaluate("document.documentElement.style.fontSize=''")
+            # Text spacing override and category surface contrast (actual rendered colors).
+            spacing=page.add_style_tag(content="*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}")
+            assert page.evaluate("""()=>[...document.querySelectorAll('.tile,.tile-header,.open-card,.card-meta,.tile-description,.chip,.browse-btn')].every(e=>e.scrollWidth<=e.clientWidth+1)""")
+            page.locator('.tile[data-id="social-1"] .open-card').click()
+            assert page.locator("#detailInner").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+            assert page.locator("#detailBody").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+            page.screenshot(path=str(evidence/f"{engine.name}-320-text-spacing.png"))
+            page.keyboard.press("Escape")
+            spacing.evaluate("(e)=>e.remove()")
+            for theme in ("dark","light"):
+                page.evaluate("(theme)=>applyTheme(theme)",theme)
+                for cat in ("ritual","leadership","safeguard","movement","social"):
+                    page.locator(f'[data-cat="{cat}"]').click()
+                    for selector,ratio in page.evaluate(contrast_check,[".tile .open-card",".tile .card-meta",".tile-description",".tile .favbtn"]):
+                        assert ratio>=4.5,(selector,cat,theme,ratio)
+                    page.locator(".tile .open-card").first.click()
+                    for selector,ratio in page.evaluate(contrast_check,["#detailTitle","#detailMeta","#detailContent","#dockLabel","#detailFav","#dockClose"]):
+                        assert ratio>=4.5,(selector,cat,theme,ratio)
+                    page.keyboard.press("Escape")
+            page.locator('[data-cat="all"]').click()
             page.set_viewport_size({"width":390,"height":844})
             page.evaluate("state.view='list';renderCards();updateViewIcon()")
             assert not errors, errors

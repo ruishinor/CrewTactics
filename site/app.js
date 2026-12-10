@@ -48,7 +48,9 @@ function renderCategoryChips(){
  els.chips.innerHTML=specs.map(([k,n,count,sym])=>`<button class="chip ${state.cat===k?'active':''}" aria-pressed="${state.cat===k}" aria-label="${n} (${count})" data-cat="${k}">${sym?`<span class="sym">${sym}</span>`:""}${n}<span class="chip-count"> (${count})</span></button>`).join("");
  els.chips.querySelectorAll(".chip").forEach(btn=>btn.addEventListener("click",()=>{
    state.cat=btn.dataset.cat; state.subtype="all"; renderAll();
-   requestAnimationFrame(()=>{const replacement=document.querySelector(`.chip[data-cat="${state.cat}"]`);replacement?.focus({preventScroll:true});replacement?.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth",inline:"center",block:"nearest"})});
+   const replacement=document.querySelector(`.chip[data-cat="${state.cat}"]`);
+   replacement?.focus({preventScroll:true});
+   replacement?.scrollIntoView({behavior:"instant",inline:"nearest",block:"nearest"});
  }));
 }
 function renderSubtypeChips(){
