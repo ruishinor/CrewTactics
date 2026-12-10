@@ -12,3 +12,13 @@ Content recovery and final candidate: all 44 remaining raster texts recovered th
 Contrast failure on b53915e1 traced to inherited light gradient; fixed the actual visual surface, not the assertion. Added visible Random and List/Grid actions beside the result count, action-oriented view icon, and keyboard focusable reader scroll region. Source provenance remains in data; plain-language reference note in UI.
 
 Inspection of 320px dark Social, long-reader, settings and About screenshots (artifact 15996129201) identified four rows of subtype chips and an orphan letter in the About wordmark. Replaced mobile subtype chips with a labelled native select sharing the same filter state and changed the wordmark to wrap only between words. Added mobile/desktop subtype and About reflow checks. No new runtime dependencies.
+
+## CT-UX-02 amendment – card presentation correction (candidate)
+
+Supersedes the title/hook-only overview direction. Live main a062a7a70eba6e70e7cbac03e587a6fea5cb2b8d confirmed. Source confirms start-aligned auto-fit rows, partial category stripe and full-height favorite column. Local baseline checks did not reproduce actual social-1 horizontal overflow at 320/390 CSS px, including enlarged root text; treat the reported outline concern as presentation, not confirmed overflow. Baseline screenshots support a compact native card rather than returning to raster thumbnails.
+
+Use auto-fill/stretch with a 270px minimum track constrained to available width. Keep per-row natural height, header-only favorite allocation and full-width metadata/excerpt. Use the canonical transcript section parser for both reader and preview: complete short introductions; longer complete-sentence prefixes using a soft 240-character budget with context allowance. Social retains its canonical opening question/hook where not repeated, to identify the actual conversation. No generated paraphrases or clipped text. Grid shows preview; list hides it. Preserve all content records and artwork.
+
+Use category registry base colors in grid/list; existing per-card category-derived dark tokens for sustained reader surfaces. White foregrounds, filled/unfilled white star, focus outlines and forced-colors adaptation; semantic category names retained even in filtered results. Prefer existing independently scrollable reader with a whole-reader scroll fallback below 600px viewport height. No new setting, dependency or runtime service.
+
+Local Chromium inline build inspected and geometry-checked; this is structured self-review, not independent testing or full WCAG qualification. Hosted exact-candidate tests, screenshot inspection and safe release qualification remain mandatory. No Vercel intermediate deployment.

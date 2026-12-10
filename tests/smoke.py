@@ -78,6 +78,22 @@ try:
                         assert page.locator(".tile .favbtn").count()==85
                         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                         assert page.locator(".tile").first.locator(".favbtn").evaluate("(b)=>b.offsetWidth>=44&&b.offsetHeight>=44")
+                        assert page.evaluate("""() => {
+                            const rows=new Map();
+                            return [...document.querySelectorAll('.tile')].every(e=>{
+                                const r=e.getBoundingClientRect(), h=e.querySelector('.tile-header'), a=h.querySelector('.open-card'), f=h.querySelector('.favbtn'), m=e.querySelector('.card-meta'), d=e.querySelector('.tile-description');
+                                const A=a.getBoundingClientRect(),F=f.getBoundingClientRect(),H=h.getBoundingClientRect();
+                                const k=Math.round(r.top), equal=!rows.has(k)||Math.abs(rows.get(k)-r.bottom)<=1;
+                                rows.set(k,r.bottom);
+                                const c=CARDS.find(c=>c.id===e.dataset.id), color=getComputedStyle(e).backgroundColor;
+                                const expected=c.color.slice(1).match(/../g).map(x=>parseInt(x,16)).join(', ');
+                                return equal&&A.right<=F.left+1&&F.width>=44&&F.height>=44&&
+                                  Math.abs(m.getBoundingClientRect().width-H.width)<=1&&
+                                  (state.view==='list'?getComputedStyle(d).display==='none':Math.abs(d.getBoundingClientRect().width-H.width)<=1)&&
+                                  [e,h,a,m,d].every(x=>x.scrollWidth<=x.clientWidth+1)&&
+                                  color==='rgb('+expected+')'&&d.textContent===cardPreview(c)&&d.textContent.length>0;
+                            });
+                        }"""), (engine.name,width,theme,view)
                         page.locator('.tile[data-id="ritual-1"] .open-card').click()
                         expect(page.locator("#detailTitle")).to_have_text("Ready in 60")
                         expect(page.locator("#detailContent")).to_contain_text("Aim for regulars to do this without prompting.")
@@ -99,7 +115,10 @@ try:
             assert page.evaluate("""() => CARDS.every(c=>{
                 openDetail(c.id);
                 const headings=[...document.querySelectorAll('#detailContent h3')].map(x=>x.textContent.toLowerCase());
-                return document.querySelector('#detailTitle').textContent===c.title &&
+                const reader=document.querySelector('#detailInner'), body=document.querySelector('#detailBody');
+                const expected=c.dark.slice(1).match(/../g).map(x=>parseInt(x,16)).join(', ');
+                return getComputedStyle(reader).backgroundColor==='rgb('+expected+')' && reader.scrollWidth<=reader.clientWidth+1 && body.scrollWidth<=body.clientWidth+1 &&
+                  document.querySelector('#detailTitle').textContent===c.title &&
                   ['introduction','when to use','steps','tips','origin'].every(x=>headings.includes(x)) &&
                   document.querySelectorAll('#detailContent ol li').length>0 &&
                   !document.querySelector('#detailImg').getAttribute('src');
@@ -151,6 +170,30 @@ try:
                     expect(page.locator("#emptyMessage")).to_be_visible()
                     page.locator("#resetFilters").click()
                     expect(page.locator(".tile")).to_have_count(85)
+            # Small filtered sets retain track width; Social focus and list/grid share the same containment.
+            for width in (320,390,768,1280):
+                page.set_viewport_size({"width":width,"height":844})
+                page.evaluate("state.cat='all';state.subtype='all';state.query='';state.view='grid';renderAll();updateViewIcon()")
+                ordinary=page.locator(".tile").first.bounding_box()["width"]
+                page.locator("#searchInput").fill("Put the Glass Down")
+                expect(page.locator(".tile")).to_have_count(1)
+                assert abs(page.locator(".tile").first.bounding_box()["width"]-ordinary)<=1
+                page.locator("#searchInput").fill("")
+                page.locator('[data-cat="social"]').click()
+                if width<=560:
+                    page.locator("#subtypeSelect").select_option("reflection")
+                else:
+                    page.locator('[data-sub="reflection"]').click()
+                tile=page.locator('.tile[data-id="social-1"]')
+                for view in ("grid","list"):
+                    page.evaluate("(view)=>{state.view=view;renderCards();updateViewIcon()}",view)
+                    tile.locator(".open-card").focus()
+                    expect(tile.locator(".open-card")).to_be_focused()
+                    assert tile.evaluate("(e)=>[e,...e.querySelectorAll('.tile-header,.open-card,.card-meta')].every(x=>x.scrollWidth<=x.clientWidth+1)")
+                page.evaluate("state.view='grid';renderCards();updateViewIcon()")
+                tile.locator(".open-card").focus()
+                page.screenshot(path=str(evidence/f"{engine.name}-{width}-social-focus.png"))
+            page.evaluate("state.cat='all';state.subtype='all';state.query='';renderAll()")
             # 200% root text size and 320px width: functional reflow, not zoom certification.
             page.set_viewport_size({"width":320,"height":844})
             page.evaluate("document.documentElement.style.fontSize='200%'")

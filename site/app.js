@@ -67,15 +67,36 @@ document.getElementById("subtypeSelect").onchange=e=>{state.subtype=e.target.val
 function metaHTML(c, includeCategory=true){
  return [includeCategory?c.symbol+" "+c.category+" #"+c.number:"#"+c.number,c.duration,c.subtype?c.subtype.toLowerCase().replace(/^./,s=>s.toUpperCase()):""].filter(Boolean).join(" · ");
 }
+// Select complete sentences from the canonical digital introduction, not print copy.
+function cardPreview(c){
+ if(!c.transcript)return c.preview||c.print?.hook||"";
+ const sections=nativeSections(c);
+ const intro=sections.find(s=>/^introduction$/i.test(s.heading))?.lines.join(" ").replace(/\s+/g," ").trim()||"";
+ if(!intro)return c.preview||c.print?.hook||"";
+ const hook=c.catKey==="social"?sections[0].lines.join(" ").replace(/\s+/g," ").trim().replace(/^[“"‘]|[”"’]$/g,""):"";
+ const normalize=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+ const prefix=hook&&!normalize(intro).includes(normalize(hook))?hook:"";
+ if(intro.length<=200)return [prefix,intro].filter(Boolean).join(" ");
+ const sentences=intro.match(/.+?(?:[.!?]+[”’"']?(?=\s|$)|$)/g)||[intro];
+ let excerpt="";
+ for(const sentence of sentences){
+   const part=sentence.trim();if(!part)continue;
+   const next=[excerpt,part].filter(Boolean).join(" ");
+   const length=next.length+(prefix?prefix.length+1:0);
+   if(excerpt&&length>240&&(excerpt.length>=90||length>320))break;
+   excerpt=next;
+ }
+ return [prefix,excerpt||intro].filter(Boolean).join(" ");
+}
 function tileHTML(c){
  const fav=favorites.has(c.id);
- return `<article class="tile" data-id="${c.id}" style="--family:${c.color}">
-   <div class="tile-main">
+ return `<article class="tile" data-id="${c.id}" style="--family:${CFG[c.catKey].color}">
+   <header class="tile-header">
      <h2 class="tile-heading"><button class="open-card" type="button" aria-label="Open ${escapeHTML(c.title)}">${escapeHTML(c.title)}</button></h2>
-     <p class="card-meta">${escapeHTML(metaHTML(c,!catOrder.includes(state.cat)))}</p>
-     <p class="tile-description">${escapeHTML(c.print?.hook||c.preview||"")}</p>
-   </div>
-   <button class="favbtn ${fav?'isfav':''}" type="button" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove':'Add'} ${escapeHTML(c.title)} ${fav?'from':'to'} favorites">${starSVG(fav)}</button>
+     <button class="favbtn ${fav?'isfav':''}" type="button" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav?'Remove':'Add'} ${escapeHTML(c.title)} ${fav?'from':'to'} favorites">${starSVG(fav)}</button>
+   </header>
+   <p class="card-meta">${escapeHTML(metaHTML(c))}</p>
+   <p class="tile-description">${escapeHTML(cardPreview(c))}</p>
  </article>`;
 }
 function renderCards(){
@@ -106,7 +127,7 @@ function toggleFavorite(id){
 function escapeHTML(s){return String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}
 function currentList(){return visibleCards()}
 // Present complete digital text when available. Only known historical UI chrome is removed.
-function nativeTranscript(c){
+function nativeSections(c){
  const lines=c.transcript.split(/\r?\n/);
  const first=lines.findIndex(line=>/^[“"‘]/.test(line.trim()));
  const historical=lines[0].trim()==="‹"&&first>=0;
@@ -119,7 +140,10 @@ function nativeTranscript(c){
    if(match){current={heading:match[1],lines:match[2]?[match[2]]:[]};sections.push(current);}
    else current.lines.push(line);
  }
- return sections.map(s=>{
+ return sections;
+}
+function nativeTranscript(c){
+ return nativeSections(c).map(s=>{
    const heading=s.heading?'<h3>'+escapeHTML(s.heading)+'</h3>':'';
    const body=s.lines.join("\n").trim();
    if(!body)return heading;
@@ -163,7 +187,7 @@ function resetDetailScroll(){document.getElementById("detailInner").scrollTop=0;
 function openDetail(id){
  id=resolveId(id); const c=CARDS.find(x=>x.id===id); if(!c)return;
  if(!els.modal.classList.contains("open")){lastFocus=document.activeElement;detailReturnId=lastFocus?.closest(".tile")?.dataset.id||null;}
- state.active=id; document.getElementById("detailTitle").textContent=c.title; document.getElementById("detailMeta").textContent=metaHTML(c); renderDetailContent(c);
+ state.active=id; const reader=document.getElementById("detailInner"); reader.style.setProperty("--family",CFG[c.catKey].color); reader.style.setProperty("--reading",c.dark); document.getElementById("detailTitle").textContent=c.title; document.getElementById("detailMeta").textContent=metaHTML(c); renderDetailContent(c);
  renderRelatedLinks(c);
  els.modal.classList.add("open"); els.app.inert=true; document.body.style.overflow="hidden"; updateDetailFavorite(); updateDock();
  resetDetailScroll(); if(!els.modal.contains(document.activeElement)||document.activeElement?.closest("#relatedPanel"))document.getElementById("detailTitle").focus({preventScroll:true});
