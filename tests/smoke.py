@@ -87,8 +87,13 @@ try:
                                 rows.set(k,r.bottom);
                                 const c=CARDS.find(c=>c.id===e.dataset.id), color=getComputedStyle(e).backgroundColor;
                                 const expected=c.color.slice(1).match(/../g).map(x=>parseInt(x,16)).join(', ');
+                                const M=m.getBoundingClientRect(), compactList=state.view==='list'&&innerWidth>560;
                                 return equal&&A.right<=F.left+1&&F.width>=44&&F.height>=44&&
-                                  Math.abs(m.getBoundingClientRect().width-H.width)<=1&&
+                                  // Established column structure: tracks never fall below 270px unless the viewport is narrower.
+                                  (r.width>=Math.min(270,e.parentElement.clientWidth)-1)&&
+                                  // Compact list: title, metadata column and favorite share one row without overlap.
+                                  (compactList?A.right<=M.left+1&&M.right<=F.left+1&&r.height<=Math.max(A.height,M.height,F.height)+12:
+                                    Math.abs(M.width-H.width)<=1)&&
                                   (state.view==='list'?getComputedStyle(d).display==='none':Math.abs(d.getBoundingClientRect().width-H.width)<=1)&&
                                   [e,h,a,m,d].every(x=>x.scrollWidth<=x.clientWidth+1)&&
                                   color==='rgb('+expected+')'&&d.textContent===cardPreview(c)&&d.textContent.length>0;
@@ -120,6 +125,8 @@ try:
                 return getComputedStyle(reader).backgroundColor==='rgb('+expected+')' && reader.scrollWidth<=reader.clientWidth+1 && body.scrollWidth<=body.clientWidth+1 &&
                   document.querySelector('#detailTitle').textContent===c.title &&
                   ['introduction','when to use','steps','tips','origin'].every(x=>headings.includes(x)) &&
+                  document.querySelector('#detailContent > :first-child').matches('p.card-hook') &&
+                  document.querySelectorAll('#detailContent .card-hook').length===1 &&
                   document.querySelectorAll('#detailContent ol li').length>0 &&
                   !document.querySelector('#detailImg').getAttribute('src');
             })""")
@@ -199,6 +206,8 @@ try:
                     tile.locator(".open-card").focus()
                     expect(tile.locator(".open-card")).to_be_focused()
                     assert tile.evaluate("(e)=>[e,...e.querySelectorAll('.tile-header,.open-card,.card-meta')].every(x=>x.scrollWidth<=x.clientWidth+1)")
+                    # The focused title control (and so its focus ring) hugs the one-line title rather than spanning the header.
+                    assert tile.locator(".open-card").evaluate("(a)=>{const t=document.createRange();t.selectNodeContents(a);return a.getBoundingClientRect().width<=t.getBoundingClientRect().width+1}"),(width,view)
                 page.evaluate("state.view='grid';renderCards();updateViewIcon()")
                 tile.locator(".open-card").focus()
                 page.screenshot(path=str(evidence/f"{engine.name}-{width}-social-focus.png"))
@@ -207,6 +216,11 @@ try:
             page.set_viewport_size({"width":320,"height":844})
             page.evaluate("document.documentElement.style.fontSize='200%'")
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            # Enlarged text keeps the established desktop column structure without clipping or overflow.
+            page.set_viewport_size({"width":1280,"height":844})
+            assert page.evaluate("new Set([...document.querySelectorAll('.tile')].map(e=>Math.round(e.getBoundingClientRect().left))).size")==3
+            assert page.evaluate("[...document.querySelectorAll('.tile,.open-card,.card-meta,.tile-description')].every(e=>e.scrollWidth<=e.clientWidth+1)")
+            page.set_viewport_size({"width":320,"height":844})
             page.locator('.tile[data-id="leadership-5"] .open-card').click()
             assert page.locator("#detailInner").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
             assert page.locator("#detailBody").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")

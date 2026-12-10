@@ -73,7 +73,7 @@ body{background:var(--bg);line-height:1.5}
 .tile:hover{border-color:var(--focus)}
 .tile-header{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:start;gap:6px;min-width:0}
 .tile-heading{font-size:1.1rem;line-height:1.3;margin:0;font-weight:650;min-width:0}
-.open-card{display:block;width:100%;max-width:100%;background:transparent;color:inherit;font:inherit;text-align:left;padding:5px 0;min-height:44px;cursor:pointer;overflow-wrap:anywhere}
+.open-card{display:block;width:fit-content;max-width:100%;background:transparent;color:inherit;font:inherit;text-align:left;padding:5px 0;min-height:44px;cursor:pointer;overflow-wrap:anywhere}
 .card-meta{color:var(--muted);font-size:.85rem;line-height:1.45;margin:0;min-width:0;overflow-wrap:anywhere}
 .tile-description{font-size:.95rem;line-height:1.5;margin:3px 0 0;color:var(--soft);overflow-wrap:anywhere}
 .favbtn{display:grid;place-items:center;width:44px;height:44px;padding:0;background:transparent;color:var(--soft);border-radius:8px;cursor:pointer;flex:none}
@@ -82,17 +82,24 @@ body{background:var(--bg);line-height:1.5}
 .favbtn:hover,.iconbtn:hover{background:var(--panel2)}
 .tile .favbtn:hover,.modal-inner .favbtn:hover,.modal-inner .iconbtn:hover{box-shadow:inset 0 0 0 1px currentColor}
 .tile :focus-visible,.modal-inner :focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
-.tile .open-card:focus-visible,#detailTitle:focus-visible{outline-offset:2px;border-radius:3px}
+.tile .open-card:focus-visible,#detailTitle:focus-visible{outline-offset:2px;border-radius:4px}
 .listmode .deck{grid-template-columns:1fr;gap:6px}
-.listmode .tile{padding:5px 12px 9px;gap:0}
+.listmode .tile{padding:2px 4px 6px 12px;gap:0}
 .listmode .tile-description{display:none}
+@media(min-width:561px){
+ .listmode .tile{display:grid;grid-template-columns:minmax(0,1fr) min(17rem,40%) 44px;align-items:center;column-gap:16px;padding:2px 4px 2px 14px}
+ .listmode .tile-header{display:contents}
+ .listmode .tile-heading{grid-area:1/1}
+ .listmode .card-meta{grid-area:1/2}
+ .listmode .favbtn{grid-area:1/3}
+}
 .empty{display:none;border:1px solid var(--line);border-radius:10px;padding:18px;color:var(--muted)}.empty.show{display:block}
 .modal{display:none;position:fixed;inset:0;z-index:80;background:rgba(2,7,14,.78);padding:12px;overflow:hidden}
 .modal.open{display:flex}
 .modal-inner{width:min(100%,42rem);max-height:100%;overflow:auto;overscroll-behavior:contain;margin:auto;background:var(--reading,var(--family));color:var(--text);border:1px solid transparent;border-radius:14px;padding:16px;overflow-wrap:anywhere}
 .detail-header{margin-bottom:16px}
 .detail-title-row{display:flex;align-items:flex-start;gap:8px}
-.detail-title-row h2{font-size:1.4rem;line-height:1.25;flex:1;min-width:0;margin:7px 0 4px;overflow-wrap:anywhere}
+.detail-title-row h2{font-size:1.4rem;line-height:1.25;flex:0 1 auto;min-width:0;margin:7px auto 4px 0;overflow-wrap:anywhere}
 .detail-close{font-size:1.55rem;line-height:1}
 .detail-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;max-width:100%;min-width:0}
 .detail-nav button{min-width:44px;min-height:44px;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;font-size:1.4rem;cursor:pointer}
@@ -103,6 +110,7 @@ body{background:var(--bg);line-height:1.5}
 .detail-content ul,.detail-content ol{margin:.4em 0 .75em;padding-inline-start:1.4em}
 .detail-content li{margin:.45em 0}
 .card-hook{font-weight:600}
+.detail-content .card-hook{font-size:1.125rem;line-height:1.5;margin-bottom:1em}
 .source-text{white-space:pre-line}
 .source-note,#sourceNote{font-size:.85rem;color:var(--muted)}
 .related-panel{border:0;background:transparent;padding:0;margin:18px 0}
@@ -147,7 +155,7 @@ body.light .searchbox{border-color:#748295}
 .empty p{margin:0 0 8px}
 [hidden]{display:none!important}
 @media(max-width:560px){.detail-header{padding:10px 12px 8px}.detail-body{padding:12px}.chip,.chip.active,body.light .chip.active{font-size:.82rem;letter-spacing:0;font-weight:500;padding-inline:7px}.chip .sym{margin-right:4px}.chip.active,body.light .chip.active{padding-inline:6px}.chip-count{display:none}.topline .brand{min-width:0}}
-@media(max-height:600px){.modal-inner{display:block;overflow:auto}.detail-body{overflow:visible}.detail-header{padding-bottom:8px}}
+@media(max-height:37.5em){.modal-inner{display:block;overflow:auto}.detail-body{overflow:visible}.detail-header{padding-bottom:8px}}
 
 /* Solid theme backgrounds make text contrast stable throughout the viewport. */
 body.light{background:var(--bg);--muted:#526279}

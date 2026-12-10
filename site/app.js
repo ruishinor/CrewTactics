@@ -145,8 +145,9 @@ function nativeSections(c){
  return sections;
 }
 function nativeTranscript(c){
- return nativeSections(c).map(s=>{
+ return nativeSections(c).map((s,index)=>{
    const heading=s.heading?'<h3>'+escapeHTML(s.heading)+'</h3>':'';
+   const opening=index===0&&!s.heading; // the card's own hook line, before Introduction
    const body=s.lines.join("\n").trim();
    if(!body)return heading;
    const ordered=/^steps$/i.test(s.heading);
@@ -169,7 +170,7 @@ function nativeTranscript(c){
        return heading+out+(listOpen?"</"+tag+">":"");
      }
    }
-   return heading+body.split(/\n\s*\n/).map(x=>'<p>'+escapeHTML(x.replace(/\n/g," ").trim())+'</p>').join("");
+   return heading+body.split(/\n\s*\n/).map(x=>(opening?'<p class="card-hook">':'<p>')+escapeHTML(x.replace(/\n/g," ").trim())+'</p>').join("");
  }).join("");
 }
 function renderDetailContent(c){
